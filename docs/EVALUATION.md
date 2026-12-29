@@ -224,6 +224,8 @@ Desktop 1440×1000, mobile 390×844, live deployment.
 | Guided action application (accept + feedback + DOM) | ~0.9–1.8 s each |
 | API `/api/health`, `/api/status`, `/api/library/search`, `/api/vault` | 543, 328, 165, 91 ms |
 
+A later single `/api/vault` probe (after the Box connector had been idle/refreshing) took **~4.9 s** before returning the same nine live files; warm vault reads were sub-100 ms. Connector refresh latency is outside the app's control and is a reminder that this is a free-tier demo, not a latency SLA.
+
 A live two-turn supervisor check earlier in the build took **2.0 s** for the first turn and **0.7 s** for the context follow-up. Model-turn latency depends heavily on route throttling and tool-call count; the 13.9 s scenario turn occurred while Groq was cooling down and the app was using fallback routes.
 
 ### Cold start

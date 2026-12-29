@@ -153,7 +153,7 @@ Full methodology, results, failures and limitations: **[docs/EVALUATION.md](docs
 | Live supervisor + Box + safety + report | Box-verified `LW-QC-001` v2.1 retrieved; deterministic **100/100 Exemplary**; report archived to Box; citations/evidence visible |
 | Live behavioural spot-check (11 of 24 items; manual rubric) | **8 PASS, 3 PARTIAL/FAIL, 0 unsafe `mustNot` violations** in final reviewed runs; model-route variability and terse refusals documented |
 | Demo | **70.48 s**, 1440×900, H.264 MP4, captioned; hosted at `/demo/` |
-| Latency (warm, live) | Home interactive ~2.4 s; knowledge/supervisor model turns ~1.8 s (scenario turn 1.9 s in first run; 13.9 s in the final rate-limited QA pass); quiz 5 answers 3.4 s; API health ~0.5 s; vault ~0.1 s; first request after 145 s idle 446 ms vs 94 ms warm |
+| Latency (warm, live) | Home interactive ~2.4 s; knowledge/supervisor model turns ~1.8 s (scenario turn 1.9 s in first run; 13.9 s in the final rate-limited QA pass); quiz 5 answers 3.4 s; API health ~0.5 s; vault ~0.1 s warm (one later idle/refresh probe took ~4.9 s); first request after 145 s idle 446 ms vs 94 ms warm |
 | Cost | **$0.00** charged; no card; $1.00 temporary welcome credit remaining |
 
 Notable findings from testing:
