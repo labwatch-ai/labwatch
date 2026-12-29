@@ -271,7 +271,7 @@ No Docker image, build step, npm install on the Sprite, environment secret or da
 ## Licence
 
 - Code: **MIT** — see [LICENSE](LICENSE).
-- Educational content: original teaching material © 2026 LABWATCH contributors, provided for education under the same repository terms. It is **not** a clinical SOP, accreditation standard or validated assessment. Qualified educator review and local validation are required before any institutional use. See the educational notice in [LICENSE](LICENSE).
+- Educational content: original teaching material © 2026 LABWATCH contributors, provided for education under the same repository terms. It is **not** a clinical SOP, accreditation standard or validated assessment. Qualified educator review and local validation are required before any institutional use. See the [educational content notice](CONTENT-NOTICE.md).
 
 ---
 
