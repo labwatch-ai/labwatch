@@ -40,6 +40,12 @@
     .chip.violet { color:#ddd6fe; border-color:rgba(167,139,250,.28); background:rgba(76,29,149,.18); }
     .player { border:1px solid rgba(148,197,255,.2); border-radius:20px; overflow:hidden; background:#06111c; box-shadow: 0 30px 90px rgba(0,0,0,.55), 0 0 0 1px rgba(94,234,212,.05); margin:8px 0 12px; }
     video { display:block; width:100%; height:auto; aspect-ratio: 1440 / 900; background:#050d15; }
+    .player-frame { position:relative; background:#050d15; }
+    .play-cover { position:absolute; inset:0; display:flex; flex-direction:column; align-items:center; justify-content:center; gap:14px; width:100%; height:100%; border:0; cursor:pointer; color:#f2f7ff; background:linear-gradient(180deg, rgba(4,12,22,.12) 0%, rgba(4,12,22,.28) 55%, rgba(4,12,22,.86) 100%); font-family:inherit; transition:opacity .3s ease, visibility .3s ease; }
+    .play-cover:hover .play-btn { transform:scale(1.06); border-color:rgba(94,234,212,.65); }
+    .play-cover.hidden { opacity:0; visibility:hidden; pointer-events:none; }
+    .play-btn { display:inline-flex; align-items:center; justify-content:center; width:86px; height:86px; border-radius:50%; background:rgba(6,17,28,.82); border:1px solid rgba(94,234,212,.45); box-shadow:0 18px 60px rgba(0,0,0,.55), 0 0 42px rgba(45,212,191,.18); font-size:1.6rem; padding-left:5px; transition:transform .18s ease, border-color .18s ease; }
+    .play-label { font-size:.86rem; font-weight:750; letter-spacing:.01em; background:rgba(6,17,28,.82); border:1px solid var(--line); padding:8px 13px; border-radius:999px; }
     .player-note { display:flex; flex-wrap:wrap; align-items:center; justify-content:space-between; gap:10px; padding:10px 14px; color:var(--muted); font-size:.76rem; background:rgba(6,17,28,.9); }
     .player-note strong { color:var(--soft); }
     .grid { display:grid; grid-template-columns: repeat(3, 1fr); gap:14px; margin:26px 0 8px; }
@@ -89,10 +95,16 @@
     </section>
 
     <div class="player">
-      <video controls playsinline preload="metadata" poster="/demo/poster.png" width="1440" height="900" aria-label="LabWatch 70-second captioned screen-recorded demo">
-        <source src="/demo/labwatch-demo.mp4" type="video/mp4" />
-        Your browser does not support embedded MP4 video. <a href="/demo/labwatch-demo.mp4">Download the 70-second demo (MP4, 9.9 MB)</a>.
-      </video>
+      <div class="player-frame">
+        <video id="demo-video" controls playsinline preload="metadata" poster="/demo/poster.png" width="1440" height="900" aria-label="LabWatch 70-second captioned screen-recorded demo">
+          <source src="/demo/labwatch-demo.mp4" type="video/mp4" />
+          Your browser does not support embedded MP4 video. <a href="/demo/labwatch-demo.mp4">Download the 70-second demo (MP4, 9.9 MB)</a>.
+        </video>
+        <button type="button" class="play-cover" id="demo-play" aria-label="Play the 70-second LabWatch demo">
+          <span class="play-btn" aria-hidden="true">▶</span>
+          <span class="play-label">Watch the 70-second demo</span>
+        </button>
+      </div>
       <div class="player-note">
         <span><strong>Silent, captioned demo.</strong> Recorded against the live Sprite at labwatch-caqrw.sprites.app on 28 Dec 2026.</span>
         <span>1:10 · 1440 × 900 · H.264 MP4</span>
@@ -134,7 +146,7 @@
       </div>
       <div class="card">
         <h3>Source &amp; evidence</h3>
-        <p><a href="https://github.com/labwatch-ai/labwatch">github.com/labwatch-ai/labwatch</a> (MIT)<br />README, <a href="https://github.com/labwatch-ai/labwatch/blob/main/docs/ARCHITECTURE.md">architecture</a>, <a href="https://github.com/labwatch-ai/labwatch/blob/main/docs/EVALUATION.md">evaluation</a>, <a href="https://github.com/labwatch-ai/labwatch/blob/main/docs/SECURITY.md">security notes</a>, tests and the full benchmark are in the repository.</p>
+        <p><a href="https://github.com/labwatch-ai/labwatch">github.com/labwatch-ai/labwatch</a> (MIT)<br />README, <a href="https://github.com/labwatch-ai/labwatch/blob/main/docs/ARCHITECTURE.md">architecture</a>, <a href="https://github.com/labwatch-ai/labwatch/blob/main/docs/EVALUATION.md">evaluation</a>, <a href="https://github.com/labwatch-ai/labwatch/blob/main/docs/SECURITY.md">security notes</a>, tests and the full benchmark are in the repository. <a href="https://bsky.app/profile/labwatch.bsky.social/post/3n5rmmdqnub23">Launch thread on Bluesky →</a></p>
       </div>
     </div>
 
@@ -144,5 +156,6 @@
       <strong>LabWatch</strong> · Fly.io Hack-mas 2026 · Built on Fly.io Sprites with Box, Groq and OpenRouter connectors · No provider keys are stored on the Sprite. <a href="/">Return to the app</a>.
     </footer>
   </div>
+  <script src="/demo/demo.js" defer></script>
 </body>
 </html>

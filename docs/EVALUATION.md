@@ -148,7 +148,7 @@ Run: `node scripts/browser-qa.js` against the public Sprite on 29 Dec 2026; **35
 - **Archive:** **Report archived to Box** in **1.7 s**; toast contained the generated filename and `Shift Reports — Synthetic` folder. Box folder inspection from inside the Sprite independently showed archived Markdown reports.
 - **Box token refresh:** after the one-hour OAuth access token expiry, live vault/Box reads continued to succeed through the gateway. The connection policy remains name-prefix + endpoint allowlist.
 - **Second live run (earlier in development):** first turn 2.0 s, follow-up 0.7 s with conversation context and citation; the tool loop called `get_simulator_state` and `propose_action`; the evidence gate was satisfied from Box.
-- **Final QA route:** Groq was throttled during the final QA pass; the app used the OpenRouter fallback and ended on `OpenRouter · NVIDIA Nemotron 3.5 Lightning (free)` while still completing every check. The scenario supervisor answer badge recorded Groq for the answer that was generated; the topbar reflected the then-active route. This is the intended waterfall, but it means latency/quality varies by route.
+- **Final QA route:** Groq was throttled during the final QA pass; the app used the OpenRouter fallback and ended on `OpenRouter · NVIDIA Nemotron 3.5 Lightning (free)` while still completing every check. The scenario supervisor answer badge recorded Groq for the answer that was generated; the topbar reflected the then-active route. This is the intended waterfall, but it means latency/quality varies by route. By the final status check at 02:30 UTC, Groq had recovered; the day's usage was **91 calls, 15 failed route attempts, 89 remaining of 180**, Box connected and gateway reachable.
 
 ### Fault and abuse handling verified
 
@@ -228,7 +228,7 @@ A live two-turn supervisor check earlier in the build took **2.0 s** for the fir
 
 ### Cold start
 
-The registered service has `restart: always` and a 2-minute idle sleep setting. `[COLD_START_PLACEHOLDER]`
+The registered service has `restart: always` and a 2-minute idle setting. After **145 s with no public requests**, the first `/api/health` request returned HTTP 200 in **446 ms**, versus **94 ms** for the next request (and 79–197 ms in other warm probes). The Node process kept running (uptime continued to 835 s), so this measures Sprite resume/network wake plus a cold browser/TLS connection rather than a full OS reboot. A hard machine reboot/cold boot was **not** separately measured; in this run the service resumed well under one second. The deployed app also has a branded loading screen for the browser's first paint; `/api/health` is cheap and makes no connector calls.
 
 ### Usability and accessibility scope
 

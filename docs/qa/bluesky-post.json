@@ -1,0 +1,78 @@
+{
+  "postedAt": "2026-12-29T02:35:28.458Z",
+  "did": "did:plc:ipscel4ilskg4qtlny4gvejr",
+  "handle": "labwatch.bsky.social",
+  "profileUrl": "https://bsky.app/profile/labwatch.bsky.social",
+  "rootUri": "at://did:plc:ipscel4ilskg4qtlny4gvejr/app.bsky.feed.post/3n5rmmdqnub23",
+  "rootCid": "bafyreighgefgxiqxl5ccbufag2bfj4bwvn7iavtgccgikoq6v7ca6n27q4",
+  "rootUrl": "https://bsky.app/profile/labwatch.bsky.social/post/3n5rmmdqnub23",
+  "replies": [
+    {
+      "uri": "at://did:plc:ipscel4ilskg4qtlny4gvejr/app.bsky.feed.post/3n5rmmefqc72h",
+      "cid": "bafyreif2l37wccr6ikiftwg3x4sbajsihkhbn2q57ar3c3e7f6qqif7die",
+      "url": "https://bsky.app/profile/labwatch.bsky.social/post/3n5rmmefqc72h",
+      "text": "Source + evaluation (MIT): https://github.com/labwatch-ai/labwatch\n\n66 teaching docs · 11 disciplines · 220 MCQs + 24 behavioural items · 27 automated tests · retrieval, model and live browser QA results in docs/EVALUATION.md.\n\nEducational training only; synthetic data only."
+    },
+    {
+      "uri": "at://did:plc:ipscel4ilskg4qtlny4gvejr/app.bsky.feed.post/3n5rmmel7iy2s",
+      "cid": "bafyreibdsjryunj3qa6bcqf6o7445ahg5uqfnnkbnmbeodlxvtix2lccuy",
+      "url": "https://bsky.app/profile/labwatch.bsky.social/post/3n5rmmel7iy2s",
+      "text": "Box is doing real work: the supervisor retrieves a versioned procedure through a Fly.io Sprites Box connector, shows filename/version/verification, and archives the completed report back to Box. If Box is unavailable it labels the local mirror as not Box-verified. No provider keys on the Sprite."
+    }
+  ],
+  "rootText": "LABWATCH — an AI lab supervisor for med-lab training on Fly.io Sprites (#Hackmas 2026).\n\nReal Box procedures via a Sprites connector → cited evidence, hard release gates, reports archived to Box.\n\nDemo: https://labwatch-caqrw.sprites.app/demo/\n\nSynthetic training only. Tagging @fly.io (@flydotio)",
+  "facets": [
+    {
+      "index": {
+        "byteStart": 282,
+        "byteEnd": 289
+      },
+      "features": [
+        {
+          "$type": "app.bsky.richtext.facet#mention",
+          "did": "did:plc:j7herf6n4xiig2yg7fqdmkci"
+        }
+      ]
+    },
+    {
+      "index": {
+        "byteStart": 207,
+        "byteEnd": 247
+      },
+      "features": [
+        {
+          "$type": "app.bsky.richtext.facet#link",
+          "uri": "https://labwatch-caqrw.sprites.app/demo/"
+        }
+      ]
+    }
+  ],
+  "embed": {
+    "uri": "https://labwatch-caqrw.sprites.app/demo/",
+    "title": "LABWATCH — 70-second demo"
+  },
+  "verification": {
+    "thread": {
+      "status": 200,
+      "postText": "LABWATCH — an AI lab supervisor for med-lab training on Fly.io Sprites (#Hackmas 2026).\n\nReal Box procedures via a Sprites connector → cited evidence, hard release gates, reports archived to Box.\n\nDemo: https://labwatch-caqrw.sprites.app/demo/\n\nSynthetic training only. Tagging @fly.io (@flydotio)",
+      "replyCount": 1,
+      "likeCount": 0,
+      "replies": [
+        {
+          "uri": "at://did:plc:ipscel4ilskg4qtlny4gvejr/app.bsky.feed.post/3n5rmmefqc72h",
+          "text": "Source + evaluation (MIT): https://github.com/labwatch-ai/labwatch\n\n66 teaching docs · 11 disciplines · 220 MCQs + 24 be",
+          "replyCount": 1
+        }
+      ]
+    },
+    "profile": {
+      "status": 200,
+      "handle": "labwatch.bsky.social",
+      "displayName": "LABWATCH",
+      "description": "AI lab supervisor for simulated medical-laboratory training. Box-grounded evidence, deterministic safety gates, competency reports. Built on Fly.io Sprites for Hack-mas 2026. Educational; synthetic data only. labwatch-caqrw.sprites.app",
+      "followersCount": 0,
+      "postsCount": 3,
+      "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:ipscel4ilskg4qtlny4gvejr/bafkreicicmvudhleh7xdnt6mtj3rtqy2l5bgy7ejft2ypxywg7ljkl6rqq"
+    }
+  }
+}

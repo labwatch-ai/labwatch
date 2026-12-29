@@ -1,0 +1,28 @@
+{
+  "hackathon": "Fly.io Hack-mas 2026",
+  "form": "Hackmas: submit your agent",
+  "formUrl": "https://docs.google.com/forms/d/e/1FAIpQLSfyfa0GMCBakU0rt54H54aFKYaVroS7R0yL96fNtbItREuRxg/viewform",
+  "submittedAt": "2026-12-29T02:37:14.554Z",
+  "submittedAtLocal": "2026-12-28T22:37:14-04:00 (America/Antigua)",
+  "confirmation": "Your response has been recorded.",
+  "postSubmitUrl": "https://docs.google.com/forms/u/0/d/e/1FAIpQLSfyfa0GMCBakU0rt54H54aFKYaVroS7R0yL96fNtbItREuRxg/formResponse",
+  "confirmationScreenshot": "docs/qa/submission-confirmation.png",
+  "entrant": "Adriel Joseph",
+  "agent": "LABWATCH",
+  "linksSubmitted": {
+    "code": "https://github.com/labwatch-ai/labwatch",
+    "demo": "https://labwatch-caqrw.sprites.app/demo/",
+    "liveApp": "https://labwatch-caqrw.sprites.app/",
+    "socialPost": "https://bsky.app/profile/labwatch.bsky.social/post/3n5rmmdqnub23"
+  },
+  "social": {
+    "platform": "Bluesky",
+    "account": "@labwatch.bsky.social",
+    "postUrl": "https://bsky.app/profile/labwatch.bsky.social/post/3n5rmmdqnub23",
+    "tagged": "Fly.io's official Bluesky account @fly.io (DID did:plc:j7herf6n4xiig2yg7fqdmkci); @flydotio referenced in text because no Bluesky handle flydotio exists",
+    "proofScreenshot": "docs/qa/bluesky-post-public.png",
+    "verifiedVia": "app.bsky.feed.getPostThread HTTP 200 and logged-out browser"
+  },
+  "connectors": ["Box (OAuth; name_prefix labwatch + endpoint allowlist)", "Groq (custom API, /chat/completions)", "OpenRouter (custom API, /chat/completions)"],
+  "note": "Personal email address was submitted only through the official form and is intentionally not stored in this public repository."
+}

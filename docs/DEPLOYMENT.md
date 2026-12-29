@@ -111,11 +111,18 @@ The Sprite runs the repository directly from `/home/sprite/labwatch`.
 
 ### 4.1 Build a clean release archive (do this outside the Sprite)
 
-Include `server.js`, `package.json`, `src/`, `public/`, `content/`, `scripts/`, `tests/`, `LICENSE` and (optionally) `README.md`/`docs/`. Exclude `data/*.sqlite*`, `.env`, `.git`, `.tools`, `node_modules`, and any credentials. The release tar used for this build was ~10.6 MB, dominated by the hosted demo video.
+Include `server.js`, `package.json`, `src/`, `public/`, `content/`, `scripts/`, `tests/`, `LICENSE`, `README.md` and `docs/`. Exclude `data/*.sqlite*`, `.env`, `.git`, `.tools`, `node_modules`, and any credentials. The release tar used for this build was ~10.6 MB, dominated by the hosted demo video.
 
 ```powershell
-# from the repository root
-tar -czf labwatch-release.tar.gz server.js package.json src public content scripts tests LICENSE README.md docs
+# from the repository root; stage a top-level labwatch/ folder so extraction is predictable
+$stage = 'C:\temp\lw-release\labwatch'
+if (Test-Path $stage) { Remove-Item $stage -Recurse -Force }
+New-Item -ItemType Directory -Force $stage | Out-Null
+foreach ($item in 'server.js','package.json','src','public','content','scripts','tests','LICENSE','README.md','docs') {
+  Copy-Item $item (Join-Path $stage $item) -Recurse -Force
+}
+New-Item -ItemType Directory -Force (Join-Path $stage 'data') | Out-Null
+tar -czf labwatch-release.tar.gz -C (Split-Path $stage) labwatch
 ```
 
 ### 4.2 Push and extract
@@ -123,10 +130,10 @@ tar -czf labwatch-release.tar.gz server.js package.json src public content scrip
 ```bash
 fly sprites file push -o personal -s labwatch labwatch-release.tar.gz /tmp/labwatch-release.tar.gz
 fly sprites exec -o personal -s labwatch --timeout 2m -- sh -lc \
-  'mkdir -p /home/sprite/labwatch && tar -xzf /tmp/labwatch-release.tar.gz -C /home/sprite && mkdir -p /home/sprite/labwatch/data'
+  'tar -xzf /tmp/labwatch-release.tar.gz -C /home/sprite && mkdir -p /home/sprite/labwatch/data'
 ```
 
-If the archive was built with top-level paths (as in the original release), extract to `/home/sprite` and ensure `/home/sprite/labwatch` exists; confirm with `ls /home/sprite/labwatch`.
+The archive contains a top-level `labwatch/` directory, so extraction into `/home/sprite` produces `/home/sprite/labwatch/...`. The existing `/home/sprite/labwatch/data` directory is left in place by extraction. Confirm with `ls /home/sprite/labwatch`.
 
 ### 4.3 Register the service
 

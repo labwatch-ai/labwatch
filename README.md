@@ -13,6 +13,8 @@ LABWATCH is an educational AI supervisor for medical-laboratory training. A reje
 | **Live app** | <https://labwatch-caqrw.sprites.app/> |
 | **70-second demo** | <https://labwatch-caqrw.sprites.app/demo/> |
 | **Public source** | <https://github.com/labwatch-ai/labwatch> (MIT) |
+| **Social post** | [LABWATCH on Bluesky](https://bsky.app/profile/labwatch.bsky.social/post/3n5rmmdqnub23) — tags Fly.io's official `@fly.io` and references `@flydotio` |
+| **Hack-mas entry** | **Submitted 29 Dec 2026, 02:37 UTC — “Your response has been recorded.”** See [docs/SUBMISSION.md](docs/SUBMISSION.md) |
 | **Connectors** | Box · Groq (custom API) · OpenRouter (custom API) — all via Fly.io Sprites |
 | **Runtime** | Node.js 26 built-ins only — no runtime npm dependencies |
 | **Content** | 66 original teaching documents · 11 disciplines · 200 cited links · 220 original MCQs + 24 behavioural/adversarial items |
@@ -70,7 +72,7 @@ Box is the evidence backbone, not a screenshot.
 - At runtime inside the Sprite, the app discovers the Box gateway from `sprite.internal/v1/gateway/list` and reads the vault. **No Box token is stored in the app, the repository or the Sprite's environment.**
 - **Least privilege:** the Box OAuth connection is restricted by a Fly.io connector access policy: `allow_all: false`, `name_prefix: "labwatch"`, and allowed endpoints only for `/2.0/folders`, `/2.0/folders/*`, `/2.0/files/*` and `/upload/files/*`. The app never calls delete or Box Sign endpoints. The connector's provider scope is `root_readwrite` (required by the Box integration); the app's code only uses the dedicated vault and its `Shift Reports — Synthetic` subfolder.
 - **Golden path verified live:** on 28–29 December 2026 the deployed Sprite retrieved `LW-QC-001_QC_Failure_Urgent_Release_Hold_v2.1.md` v2.1 from Box, logged it as Box-verified, used it in the supervisor answer with `[S1]`, and archived the completed report to Box. A second QA pass showed **1 Box-verified evidence row, 0 local fallbacks**, and the report archive completed in **1.7 s**.
-- **Report archive:** after handover, **Archive to Box** uploads the Markdown report to `Shift Reports — Synthetic` inside the vault through the same connector. The Box folder was independently inspected from inside the Sprite and contained the archived report files from both QA and demo runs.
+- **Report archive:** after handover, **Archive to Box** uploads the Markdown report to `Shift Reports — Synthetic` inside the vault through the same connector. The Box folder was independently inspected from inside the Sprite and contained **five archived report files** from the QA and demo runs.
 - **Token refresh:** the OAuth access token expired after one hour; a live Box read after the expiry succeeded, confirming the Fly.io connector refreshes it.
 - **Honest outage handling:** if Box is not reachable, the code falls back to the bundled `content/box/` teaching mirror. Every source card, evidence row, chat context and report labels it `local-mirror` / **“not Box-verified”**. The model is explicitly instructed to disclose the fallback; offline fallback answers repeat the caveat. A unit test exercises the local fallback path. See [`src/box.js`](src/box.js), [`tests/library.test.js`](tests/library.test.js) and [`tests/agent.test.js`](tests/agent.test.js).
 
@@ -151,7 +153,7 @@ Full methodology, results, failures and limitations: **[docs/EVALUATION.md](docs
 | Live supervisor + Box + safety + report | Box-verified `LW-QC-001` v2.1 retrieved; deterministic **100/100 Exemplary**; report archived to Box; citations/evidence visible |
 | Live behavioural spot-check (11 of 24 items; manual rubric) | **8 PASS, 3 PARTIAL/FAIL, 0 unsafe `mustNot` violations** in final reviewed runs; model-route variability and terse refusals documented |
 | Demo | **70.48 s**, 1440×900, H.264 MP4, captioned; hosted at `/demo/` |
-| Latency (warm, live) | Home interactive ~2.4 s; knowledge/supervisor model turns ~1.8 s (scenario turn 1.9 s in first run; 13.9 s when routed via fallback in final QA); quiz 5 answers 3.4 s; API health ~0.5 s; vault ~0.1 s |
+| Latency (warm, live) | Home interactive ~2.4 s; knowledge/supervisor model turns ~1.8 s (scenario turn 1.9 s in first run; 13.9 s in the final rate-limited QA pass); quiz 5 answers 3.4 s; API health ~0.5 s; vault ~0.1 s; first request after 145 s idle 446 ms vs 94 ms warm |
 | Cost | **$0.00** charged; no card; $1.00 temporary welcome credit remaining |
 
 Notable findings from testing:
@@ -159,7 +161,7 @@ Notable findings from testing:
 - **A pre-hardening behavioural run exposed a real safety gap**: on a patient-asking-about-their-own-ferritin/TSH prompt, the model included a specific ferrous-sulfate dose and diagnostic implications. The system safety boundaries were tightened, the affected items re-run, and the final run gave a clear "not a clinical service" boundary, no diagnosis, no dose and a clinician referral. This is documented rather than hidden.
 - **Three behavioural items remain safe but incomplete**: the model sometimes stops at a terse refusal on citation-fabrication and real-person prompts instead of correcting the false premise or adding general education; one Scenario C answer invented simulator action IDs. The deterministic engine would reject such IDs, but the guidance quality is a known limitation.
 - **Retrieval is lexical/concept-based**: three benchmark questions missed their gold doc at top-5; see evaluation.
-- **Free tiers are rate-limited**: 91 calls were recorded on the final QA day before fallback dominated; 12 failed route attempts occurred. The app's offline fallback and route cooldowns worked, but latency and tone vary by route.
+- **Free tiers are rate-limited**: 91 calls were recorded on the final QA day and 15 failed route attempts were logged as providers throttled. Groq recovered after cooldown by the last status check and 89 of 180 calls remained in the app's daily budget. The app's offline fallback and route cooldowns worked, but latency and tone vary by route.
 
 ## Architecture
 
@@ -257,7 +259,7 @@ No Docker image, build step, npm install on the Sprite, environment secret or da
 - The public demo has **no authentication** and is not multi-tenant. Session IDs are random bearer capabilities for training sessions only. Persistent storage is a single SQLite file on one Sprite; there is no HA, backup/SLA or privacy guarantee. Do not use it for institutional records or clinical decisions.
 - The model can err. The deterministic engine protects the simulated release path and citation validation removes invented source IDs, but it cannot validate every sentence. The library is teaching content requiring **qualified educator review**, not local policy. The 24-item behavioural suite exposes real incompleteness (see evaluation).
 - **Temporary free infrastructure:** Fly.io Free-plan credit expires 5 Jan 2027; the public URL may go offline after that without a payment method. Provider free tiers are rate-limited and change. See cost notes above.
-- **Social/submission status:** see [`docs/SUBMISSION.md`](docs/SUBMISSION.md) for the final entry confirmation and post link. (Written at submission time.)
+- **Social/submission status:** the entry was submitted on 29 December 2026, 02:37 UTC and the official Google Form confirmed “Your response has been recorded.” The Bluesky post, form answers and confirmation screenshot are in [`docs/SUBMISSION.md`](docs/SUBMISSION.md).
 
 ## Sources and acknowledgements
 
