@@ -1,0 +1,612 @@
+{
+  "version": "1.0",
+  "questions": [
+    {
+      "id": "q-imm-001",
+      "discipline": "Immunology & Serology",
+      "type": "mcq",
+      "difficulty": "foundational",
+      "question": "Which antibody class is the first to appear in a primary immune response and is especially efficient at agglutination and complement activation?",
+      "options": [
+        "IgG",
+        "IgA",
+        "IgM",
+        "IgE"
+      ],
+      "answerIndex": 2,
+      "explanation": "IgM is produced early in the primary immune response and circulates as a pentamer, which makes it efficient at agglutination and complement activation. IgG appears later, has higher affinity after class switching and provides long-term immunity; IgA is important at mucosal surfaces; IgE mediates type I hypersensitivity and defense against parasites. The presence of IgM therefore tends to suggest a more recent or primary response, although IgM can persist and can be non-specific.",
+      "sourceUrls": [
+        "https://www.immunology.org/public-information/bitesized-immunology/cells/b-cells",
+        "https://medlineplus.gov/immunesystemanddisorders.html"
+      ],
+      "docIds": [
+        "imm-innate-adaptive"
+      ],
+      "tags": [
+        "antibodies",
+        "igm",
+        "recall",
+        "immunology"
+      ],
+      "verified": true,
+      "verificationNote": "Antibody class roles checked against British Society for Immunology B Cells and MedlinePlus Immune System and Disorders; aligns with imm-innate-adaptive."
+    },
+    {
+      "id": "q-imm-002",
+      "discipline": "Immunology & Serology",
+      "type": "mcq",
+      "difficulty": "foundational",
+      "question": "After activation and differentiation, which cells are the main producers of circulating antibodies?",
+      "options": [
+        "Plasma cells",
+        "Neutrophils",
+        "Cytotoxic T cells",
+        "Natural killer cells"
+      ],
+      "answerIndex": 0,
+      "explanation": "Activated B cells differentiate into antibody-secreting plasma cells and memory B cells, and plasma cells are the main source of circulating antibodies. Neutrophils are innate phagocytes, cytotoxic T cells kill infected or abnormal cells, and natural killer cells provide innate cytotoxicity. The distinction matters when interpreting humoral immunodeficiencies, in which antibody production can be impaired even when lymphocyte numbers appear normal.",
+      "sourceUrls": [
+        "https://www.immunology.org/public-information/bitesized-immunology/cells/b-cells",
+        "https://medlineplus.gov/immunesystemanddisorders.html"
+      ],
+      "docIds": [
+        "imm-innate-adaptive"
+      ],
+      "tags": [
+        "b-cells",
+        "plasma-cells",
+        "recall",
+        "immunology"
+      ],
+      "verified": true,
+      "verificationNote": "B-cell differentiation and antibody production checked against British Society for Immunology B Cells and MedlinePlus immune system overview; aligns with imm-innate-adaptive."
+    },
+    {
+      "id": "q-imm-003",
+      "discipline": "Immunology & Serology",
+      "type": "mcq",
+      "difficulty": "foundational",
+      "question": "Which immunoglobulin is central to type I (immediate) hypersensitivity?",
+      "options": [
+        "IgM",
+        "IgA",
+        "IgG",
+        "IgE"
+      ],
+      "answerIndex": 3,
+      "explanation": "IgE binds to mast cells and basophils, and allergen cross-linking of cell-bound IgE triggers release of histamine, tryptase, leukotrienes and cytokines, producing immediate hypersensitivity. IgM is the early antibody efficient at agglutination and complement activation, IgA is important at mucosal surfaces, and IgG mediates long-term immunity and crosses the placenta. Sensitization with allergen-specific IgE does not by itself prove clinical allergy; the history is essential.",
+      "sourceUrls": [
+        "https://www.aaaai.org/tools-for-the-public/allergy,-asthma-immunology-glossary/allergy-testing-defined",
+        "https://medlineplus.gov/immunesystemanddisorders.html"
+      ],
+      "docIds": [
+        "imm-complement-allergy"
+      ],
+      "tags": [
+        "ige",
+        "allergy",
+        "hypersensitivity",
+        "recall"
+      ],
+      "verified": true,
+      "verificationNote": "IgE role in type I hypersensitivity checked against AAAAI allergy testing and MedlinePlus immune system overview; aligns with imm-complement-allergy."
+    },
+    {
+      "id": "q-imm-004",
+      "discipline": "Immunology & Serology",
+      "type": "mcq",
+      "difficulty": "foundational",
+      "question": "Which reaction is the basis of ABO and Rh typing, antibody screening and the direct antiglobulin test in the transfusion service?",
+      "options": [
+        "Enzyme-linked immunosorbent assay",
+        "Agglutination of red cells or particles by antibody",
+        "Nucleic acid amplification",
+        "Flow cytometric immunophenotyping"
+      ],
+      "answerIndex": 1,
+      "explanation": "Agglutination, the visible clumping of red cells or particles by antibody, underlies ABO and Rh typing, antibody screening, crossmatching and the direct antiglobulin test. IgM antibodies agglutinate efficiently in saline, whereas IgG antibodies usually require an antiglobulin reagent or enhancement media to produce visible agglutination. ELISA, nucleic acid amplification and flow cytometry answer different questions and are not the reaction that produces the visible red cell clumping used in compatibility testing.",
+      "sourceUrls": [
+        "https://www.aabb.org/docs/default-source/default-document-library/resources/circular-of-information-watermark.pdf"
+      ],
+      "docIds": [
+        "imm-serology-principles"
+      ],
+      "tags": [
+        "agglutination",
+        "transfusion",
+        "dat",
+        "recall"
+      ],
+      "verified": true,
+      "verificationNote": "Agglutination-based compatibility testing and antiglobulin principles checked against the AABB Circular of Information; aligns with imm-serology-principles."
+    },
+    {
+      "id": "q-imm-005",
+      "discipline": "Immunology & Serology",
+      "type": "mcq",
+      "difficulty": "foundational",
+      "question": "What does a fourth-generation HIV screening assay detect?",
+      "options": [
+        "HIV p24 antigen and antibodies to HIV-1 and HIV-2",
+        "HIV RNA only",
+        "Antibodies to HIV-1 only",
+        "HIV-2 antigen only"
+      ],
+      "answerIndex": 0,
+      "explanation": "A fourth-generation HIV screening assay detects the p24 antigen in addition to antibodies to HIV-1 and HIV-2, which shortens the window period compared with antibody-only assays. HIV RNA is measured by a nucleic acid test rather than by the screening immunoassay, and antibody-only or HIV-1-only assays do not describe the fourth-generation format. A reactive screen still requires the appropriate supplemental testing sequence.",
+      "sourceUrls": [
+        "https://medlineplus.gov/lab-tests/hiv-screening-test/"
+      ],
+      "docIds": [
+        "imm-infectious-serology"
+      ],
+      "tags": [
+        "hiv",
+        "fourth-generation",
+        "recall",
+        "serology"
+      ],
+      "verified": true,
+      "verificationNote": "Fourth-generation HIV assay targets and window-period principle checked against MedlinePlus HIV screening test; aligns with imm-infectious-serology."
+    },
+    {
+      "id": "q-imm-006",
+      "discipline": "Immunology & Serology",
+      "type": "mcq",
+      "difficulty": "foundational",
+      "question": "What does a positive direct antiglobulin test (DAT) demonstrate?",
+      "options": [
+        "Free antibody in the patient's serum",
+        "Antigen in the patient's plasma",
+        "Antibody or complement bound to red cells in vivo",
+        "Platelet-associated antibodies"
+      ],
+      "answerIndex": 2,
+      "explanation": "The direct antiglobulin test detects antibody or complement already bound to red cells in vivo, which is why it is used in the investigation of hemolytic transfusion reactions, autoimmune hemolysis and hemolytic disease of the newborn. An antibody screen detects free antibody in serum, antigen tests detect microbial or other antigens, and platelet antibody testing is a separate investigation. A positive DAT is a laboratory finding that requires interpretation with the clinical and transfusion context.",
+      "sourceUrls": [
+        "https://www.aabb.org/docs/default-source/default-document-library/resources/circular-of-information-watermark.pdf"
+      ],
+      "docIds": [
+        "imm-serology-principles"
+      ],
+      "tags": [
+        "dat",
+        "transfusion",
+        "hemolysis",
+        "recall"
+      ],
+      "verified": true,
+      "verificationNote": "DAT principle and interpretation checked against the AABB Circular of Information; aligns with imm-serology-principles."
+    },
+    {
+      "id": "q-imm-007",
+      "discipline": "Immunology & Serology",
+      "type": "mcq",
+      "difficulty": "intermediate",
+      "question": "A screening test has 95% sensitivity and 98% specificity. In a population with a disease prevalence of 1%, what is the approximate positive predictive value?",
+      "options": [
+        "About 98%",
+        "About 32%",
+        "About 65%",
+        "About 95%"
+      ],
+      "answerIndex": 1,
+      "explanation": "Positive predictive value equals true positives divided by all positives. With prevalence 1%, 10,000 people yield 100 true cases, of whom 95 test positive, and 9,900 unaffected people, of whom 2% (198) test positive. PPV is therefore 95/(95 + 198), approximately 32%. The 95% figure is sensitivity and 98% is specificity, neither of which is the PPV; 65% does not follow from the calculation. The low prevalence is why even a specific test produces many false positives as a proportion of positives.",
+      "sourceUrls": [
+        "https://medlineplus.gov/lab-tests/hiv-screening-test/",
+        "https://www.cdc.gov/std/treatment-guidelines/syphilis.htm"
+      ],
+      "docIds": [
+        "imm-serology-principles"
+      ],
+      "tags": [
+        "ppv",
+        "sensitivity",
+        "specificity",
+        "calculation",
+        "interpretation"
+      ],
+      "verified": true,
+      "verificationNote": "PPV independently verified (95/(95+198) = 32.4%); prevalence effect and two-step confirmatory logic checked against MedlinePlus HIV screening and CDC syphilis guidance; aligns with imm-serology-principles."
+    },
+    {
+      "id": "q-imm-008",
+      "discipline": "Immunology & Serology",
+      "type": "mcq",
+      "difficulty": "intermediate",
+      "question": "A 33-year-old adult (synthetic case) has a reactive treponemal enzyme immunoassay on routine screening and a negative RPR; the patient has no symptoms and no history of syphilis. Which is the best interpretation?",
+      "options": [
+        "Active syphilis is confirmed and treatment should start immediately",
+        "Syphilis is excluded because the RPR is negative",
+        "The treponemal result must be a laboratory error",
+        "This can occur with treated, early or late syphilis or a false-positive treponemal result and requires follow-up per the local algorithm"
+      ],
+      "answerIndex": 3,
+      "explanation": "A reactive treponemal test with a negative nontreponemal test is a recognized pattern in the reverse-sequence algorithm. It can occur in successfully treated syphilis, in very early or late infection, and as a false-positive treponemal result in a low-prevalence population. A negative RPR does not exclude every stage, and a treponemal result is not automatically an error. Follow-up per the local algorithm may include a second treponemal test and review of the clinical and treatment history; the laboratory reports the sequence and does not start treatment.",
+      "sourceUrls": [
+        "https://www.cdc.gov/std/treatment-guidelines/syphilis.htm"
+      ],
+      "docIds": [
+        "imm-serology-principles",
+        "imm-infectious-serology"
+      ],
+      "tags": [
+        "syphilis",
+        "reverse-algorithm",
+        "interpretation",
+        "serology",
+        "synthetic-case"
+      ],
+      "verified": true,
+      "verificationNote": "Treponemal/nontreponemal concordance and reverse algorithm checked against CDC syphilis guidance; aligns with imm-serology-principles and imm-infectious-serology; synthetic vignette."
+    },
+    {
+      "id": "q-imm-009",
+      "discipline": "Immunology & Serology",
+      "type": "mcq",
+      "difficulty": "intermediate",
+      "question": "Hepatitis B serology shows HBsAg negative, anti-HBs positive and total anti-HBc negative. Which is the most likely explanation?",
+      "options": [
+        "Acute hepatitis B infection",
+        "Chronic hepatitis B infection",
+        "Resolved natural infection",
+        "Immunity from hepatitis B vaccination"
+      ],
+      "answerIndex": 3,
+      "explanation": "Anti-HBs indicates immunity, and a negative total anti-HBc distinguishes vaccine-induced immunity from natural infection. Acute or chronic hepatitis B would be HBsAg positive, and resolved natural infection would leave anti-HBc positive (often with anti-HBs positive). The triple panel of HBsAg, anti-HBs and total anti-HBc is used precisely to separate these possibilities, and anti-HBc IgM can help identify acute infection.",
+      "sourceUrls": [
+        "https://www.cdc.gov/hepatitis-b/hcp/clinical-overview/"
+      ],
+      "docIds": [
+        "imm-infectious-serology"
+      ],
+      "tags": [
+        "hepatitis-b",
+        "vaccination",
+        "interpretation",
+        "serology"
+      ],
+      "verified": true,
+      "verificationNote": "Hepatitis B triple-panel interpretation checked against CDC Clinical Overview of Hepatitis B; aligns with imm-infectious-serology."
+    },
+    {
+      "id": "q-imm-010",
+      "discipline": "Immunology & Serology",
+      "type": "mcq",
+      "difficulty": "intermediate",
+      "question": "A 29-year-old adult (synthetic case) has HBsAg positive, anti-HBc IgM positive and anti-HBs negative. Which is the most likely interpretation?",
+      "options": [
+        "Resolved past infection",
+        "Acute hepatitis B infection",
+        "Vaccine-induced immunity",
+        "Isolated anti-HBc of unclear significance"
+      ],
+      "answerIndex": 1,
+      "explanation": "HBsAg positivity with anti-HBc IgM indicates acute hepatitis B infection. Resolved past infection would show HBsAg negative with anti-HBs and anti-HBc positive; vaccine-induced immunity would show anti-HBs positive with anti-HBc negative; isolated anti-HBc would show anti-HBc positive without HBsAg or anti-HBs. Further markers such as HBeAg, anti-HBe and HBV DNA can provide information about replication and are interpreted with the clinical picture.",
+      "sourceUrls": [
+        "https://www.cdc.gov/hepatitis-b/hcp/clinical-overview/"
+      ],
+      "docIds": [
+        "imm-infectious-serology"
+      ],
+      "tags": [
+        "hepatitis-b",
+        "acute-infection",
+        "interpretation",
+        "serology",
+        "synthetic-case"
+      ],
+      "verified": true,
+      "verificationNote": "Hepatitis B acute-infection serology checked against CDC Clinical Overview of Hepatitis B; aligns with imm-infectious-serology; synthetic vignette."
+    },
+    {
+      "id": "q-imm-011",
+      "discipline": "Immunology & Serology",
+      "type": "mcq",
+      "difficulty": "intermediate",
+      "question": "A 46-year-old adult (synthetic case) has a positive HCV antibody test and a negative HCV RNA test. Which is the best interpretation?",
+      "options": [
+        "Current active HCV infection is confirmed",
+        "The patient has never been infected with HCV",
+        "This is consistent with past or treated HCV infection; antibody persists after clearance",
+        "The patient has acute HCV infection"
+      ],
+      "answerIndex": 2,
+      "explanation": "HCV antibody persists after spontaneous clearance or successful treatment, so a positive antibody test does not distinguish current from past infection. A negative HCV RNA test argues against current infection and fits resolved or treated disease. The patient has clearly been infected because antibody is present; acute infection would usually be RNA positive, sometimes before antibody appears. This is why reactive antibody testing is followed by a nucleic acid test for HCV RNA.",
+      "sourceUrls": [
+        "https://www.cdc.gov/hepatitis-c/hcp/diagnosis-testing/"
+      ],
+      "docIds": [
+        "imm-infectious-serology"
+      ],
+      "tags": [
+        "hepatitis-c",
+        "rna-testing",
+        "interpretation",
+        "serology",
+        "synthetic-case"
+      ],
+      "verified": true,
+      "verificationNote": "HCV antibody persistence and reflex RNA testing checked against CDC hepatitis C screening and diagnosis guidance; aligns with imm-infectious-serology; synthetic vignette."
+    },
+    {
+      "id": "q-imm-012",
+      "discipline": "Immunology & Serology",
+      "type": "mcq",
+      "difficulty": "intermediate",
+      "question": "A 32-year-old adult (synthetic case) has arthralgia, photosensitivity and oral ulcers. ANA is 1:640 with a homogeneous pattern, anti-dsDNA is positive and C3 and C4 are low. Which is the best interpretation?",
+      "options": [
+        "The pattern is consistent with active systemic lupus erythematosus and requires clinical correlation",
+        "The findings are diagnostic of rheumatoid arthritis",
+        "Drug-induced lupus is most likely because anti-histone antibodies are positive",
+        "The positive ANA is non-specific because low-titer ANA is common in healthy people"
+      ],
+      "answerIndex": 0,
+      "explanation": "A high-titer ANA with anti-dsDNA positivity, low C3 and C4, and compatible clinical features is consistent with active systemic lupus erythematosus, subject to clinical correlation. Rheumatoid arthritis is associated with rheumatoid factor and anti-CCP rather than this profile. Drug-induced lupus is associated with anti-histone antibodies, which are not reported here. The caveat about low-titer ANA in healthy people does not apply to a 1:640 titer with specific antibodies and complement consumption.",
+      "sourceUrls": [
+        "https://www.testing.com/tests/lupus-panel/",
+        "https://www.testing.com/tests/antinuclear-antibody-ana/"
+      ],
+      "docIds": [
+        "imm-ana-autoimmune"
+      ],
+      "tags": [
+        "ana",
+        "lupus",
+        "anti-dsdna",
+        "complement",
+        "interpretation",
+        "synthetic-case"
+      ],
+      "verified": true,
+      "verificationNote": "ANA/dsDNA/complement pattern checked against Testing.com lupus panel and ANA test; aligns with imm-ana-autoimmune; synthetic vignette."
+    },
+    {
+      "id": "q-imm-013",
+      "discipline": "Immunology & Serology",
+      "type": "mcq",
+      "difficulty": "intermediate",
+      "question": "A 38-year-old adult (synthetic case) has recurrent facial and lip swelling without urticaria and a low C4 with normal C3. Which test is most appropriate next?",
+      "options": [
+        "Allergen-specific IgE to common foods",
+        "C1-inhibitor antigen and function",
+        "Total IgE",
+        "Anti-dsDNA and anti-Smith antibodies"
+      ],
+      "answerIndex": 1,
+      "explanation": "Recurrent angioedema without urticaria with a low C4 and normal C3 suggests C1-inhibitor deficiency, either hereditary or acquired, and the next step is measurement of C1-inhibitor antigen and function. Allergen-specific IgE and total IgE are more relevant to IgE-mediated allergic disease, which usually produces urticaria; anti-dsDNA and anti-Smith antibodies are used in evaluating lupus, which can consume complement but would not typically present as isolated recurrent angioedema. The clinical team should also assess airway risk.",
+      "sourceUrls": [
+        "https://medlineplus.gov/lab-tests/complement-blood-test/",
+        "https://www.testing.com/tests/complement/"
+      ],
+      "docIds": [
+        "imm-complement-allergy"
+      ],
+      "tags": [
+        "complement",
+        "c1-inhibitor",
+        "angioedema",
+        "troubleshooting",
+        "synthetic-case"
+      ],
+      "verified": true,
+      "verificationNote": "Low C4/normal C3 angioedema pattern and C1-inhibitor testing checked against MedlinePlus complement and Testing.com complement; aligns with imm-complement-allergy; synthetic vignette."
+    },
+    {
+      "id": "q-imm-014",
+      "discipline": "Immunology & Serology",
+      "type": "mcq",
+      "difficulty": "intermediate",
+      "question": "A 15-year-old (synthetic case) has a positive skin prick test to peanut but has eaten peanuts several times without symptoms. Which is the best interpretation?",
+      "options": [
+        "Peanut allergy is confirmed and peanut must be avoided",
+        "The skin test must be a false positive because there are no symptoms",
+        "An IgG peanut panel should be ordered to confirm allergy",
+        "This represents IgE sensitization; clinical allergy requires a compatible history and may need oral food challenge"
+      ],
+      "answerIndex": 3,
+      "explanation": "A positive skin prick test indicates allergen-specific IgE sensitization, which is common even in people who tolerate the food. Clinical allergy requires a compatible history of symptoms on exposure, and when the history is unclear an oral food challenge is the reference standard. The test is not simply a false positive, and IgG food panels are not recommended for diagnosing food allergy. Avoiding a food solely on a positive test can lead to unnecessary restriction.",
+      "sourceUrls": [
+        "https://www.aaaai.org/tools-for-the-public/allergy,-asthma-immunology-glossary/allergy-testing-defined",
+        "https://medlineplus.gov/lab-tests/food-allergy-testing/"
+      ],
+      "docIds": [
+        "imm-complement-allergy"
+      ],
+      "tags": [
+        "allergy",
+        "sensitization",
+        "skin-prick-test",
+        "interpretation",
+        "synthetic-case"
+      ],
+      "verified": true,
+      "verificationNote": "Sensitization versus clinical allergy and oral food challenge checked against AAAAI allergy testing and MedlinePlus food allergy testing; aligns with imm-complement-allergy; synthetic vignette."
+    },
+    {
+      "id": "q-imm-015",
+      "discipline": "Immunology & Serology",
+      "type": "mcq",
+      "difficulty": "intermediate",
+      "question": "A 34-year-old adult (synthetic case) with chronic urticaria brings a commercial food IgG panel showing raised IgG to 12 foods and asks whether these are allergies. Which is the most appropriate laboratory/clinical interpretation?",
+      "options": [
+        "IgG food panels are not recommended for diagnosing food allergy or intolerance; the result should not drive restriction",
+        "Raised food-specific IgG confirms multiple food allergies",
+        "Raised food-specific IgG is diagnostic of celiac disease",
+        "The panel proves the urticaria is IgE-mediated"
+      ],
+      "answerIndex": 0,
+      "explanation": "The American Academy of Allergy, Asthma and Immunology and other professional bodies recommend against IgG testing to diagnose food allergy or intolerance; food-specific IgG is common and reflects exposure rather than clinical allergy. The panel does not confirm multiple food allergies, does not diagnose celiac disease (which uses specific serology and biopsy) and does not establish an IgE-mediated cause for chronic urticaria. The history, skin testing or specific IgE and, where indicated, oral food challenge are the appropriate tools.",
+      "sourceUrls": [
+        "https://www.aaaai.org/tools-for-the-public/allergy,-asthma-immunology-glossary/allergy-testing-defined"
+      ],
+      "docIds": [
+        "imm-complement-allergy"
+      ],
+      "tags": [
+        "allergy",
+        "igg-testing",
+        "error-sources",
+        "interpretation",
+        "synthetic-case"
+      ],
+      "verified": true,
+      "verificationNote": "Recommendation against IgG food testing checked against AAAAI allergy testing; aligns with imm-complement-allergy; synthetic vignette."
+    },
+    {
+      "id": "q-imm-016",
+      "discipline": "Immunology & Serology",
+      "type": "mcq",
+      "difficulty": "intermediate",
+      "question": "Bone marrow flow cytometry from a synthetic patient with pancytopenia shows a population of CD34-positive, CD117-positive, HLA-DR-positive cells with dim CD13 and CD33 and partial myeloperoxidase expression. What does this pattern support?",
+      "options": [
+        "A mature B-cell lymphoma",
+        "A T-cell lymphoma",
+        "An immature myeloid blast population",
+        "Normal mature lymphocytes"
+      ],
+      "answerIndex": 2,
+      "explanation": "CD34, CD117 and HLA-DR together with the myeloid markers CD13, CD33 and partial myeloperoxidase describe an immature myeloid blast population. Mature B-cell neoplasms are characterized by B-cell markers and light-chain restriction, T-cell neoplasms by T-cell markers, and normal mature lymphocytes are small with bright CD45 and lineage markers rather than this immature profile. Flow cytometry supports lineage assignment and should be integrated with morphology, cytogenetics and the clinical picture.",
+      "sourceUrls": [
+        "https://labtestsonline.org.uk/tests/immunophenotyping",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC12190783/"
+      ],
+      "docIds": [
+        "imm-flow-cytometry"
+      ],
+      "tags": [
+        "flow-cytometry",
+        "immunophenotyping",
+        "myeloid-blasts",
+        "interpretation"
+      ],
+      "verified": true,
+      "verificationNote": "Myeloid marker profile and immunophenotyping principles checked against Lab Tests Online UK Immunophenotyping and the PMC flow cytometry standardization review; aligns with imm-flow-cytometry."
+    },
+    {
+      "id": "q-imm-017",
+      "discipline": "Immunology & Serology",
+      "type": "mcq",
+      "difficulty": "advanced",
+      "question": "A 55-year-old adult (synthetic case) has recurrent sinusitis, hemoptysis and a rising creatinine. The ANCA screen shows a cytoplasmic pattern and PR3-ANCA is strongly positive. What is the most appropriate laboratory action?",
+      "options": [
+        "Repeat the test in 3 months at routine follow-up",
+        "Report the result as negative because ANCA is non-specific",
+        "Verify the result and communicate it urgently to the responsible clinical team",
+        "Order only an ANA and await the result before any communication"
+      ],
+      "answerIndex": 2,
+      "explanation": "PR3-ANCA with a cytoplasmic pattern, in a patient with sinusitis, hemoptysis and rising creatinine, is a high-priority pattern for small-vessel vasculitis with pulmonary and renal involvement. The laboratory should verify the result and communicate it urgently under local policy while further confirmatory or supportive testing is arranged. Waiting three months, reporting the result as negative or delaying communication for an ANA would all risk serious harm. The laboratory describes the finding and need for urgent specialist assessment rather than issuing a diagnosis or treatment plan.",
+      "sourceUrls": [
+        "https://medlineplus.gov/lab-tests/antineutrophil-cytoplasmic-antibodies-anca-test/",
+        "https://www.testing.com/tests/antineutrophil-cytoplasmic-antibodies-anca-mpo-pr3/"
+      ],
+      "docIds": [
+        "imm-ana-autoimmune"
+      ],
+      "tags": [
+        "anca",
+        "pr3",
+        "vasculitis",
+        "escalation",
+        "safety",
+        "synthetic-case"
+      ],
+      "verified": true,
+      "verificationNote": "PR3-ANCA/cytoplasmic pattern and organ-involvement urgency checked against MedlinePlus ANCA and Testing.com ANCA MPO/PR3; aligns with imm-ana-autoimmune; synthetic vignette."
+    },
+    {
+      "id": "q-imm-018",
+      "discipline": "Immunology & Serology",
+      "type": "mcq",
+      "difficulty": "advanced",
+      "question": "A chemiluminescent immunoassay for a viral antigen is negative in a sample with an extremely high antigen concentration; after dilution, the same sample is strongly positive. Which phenomenon best explains this?",
+      "options": [
+        "High-dose hook effect",
+        "Prozone phenomenon",
+        "Heterophile antibody interference",
+        "Biotin interference"
+      ],
+      "answerIndex": 0,
+      "explanation": "In the high-dose hook effect, extremely high antigen concentrations saturate both the capture and detection antibodies separately, preventing sandwich formation and producing a falsely low or negative result that becomes positive after dilution. Prozone is the analogous problem in agglutination tests, where excess antibody inhibits lattice formation. Heterophile antibodies typically bridge reagents and cause false-positive results, and biotin interferes with streptavidin-biotin systems. Dilution resolving the discrepancy is the key clue.",
+      "sourceUrls": [
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC6657094/"
+      ],
+      "docIds": [
+        "imm-serology-principles"
+      ],
+      "tags": [
+        "hook-effect",
+        "immunoassay",
+        "interference",
+        "troubleshooting",
+        "error-sources"
+      ],
+      "verified": true,
+      "verificationNote": "High-dose hook mechanism and dilution resolution checked against the PMC review of endocrine immunoassay pitfalls; aligns with imm-serology-principles."
+    },
+    {
+      "id": "q-imm-019",
+      "discipline": "Immunology & Serology",
+      "type": "mcq",
+      "difficulty": "advanced",
+      "question": "A synthetic patient with known systemic lupus erythematosus has falling C3 and C4 together with a rising anti-dsDNA titer. Which explanation is most likely?",
+      "options": [
+        "Inherited C4 deficiency",
+        "C1-inhibitor deficiency",
+        "Isolated C3 deficiency",
+        "Complement consumption in active immune-complex disease"
+      ],
+      "answerIndex": 3,
+      "explanation": "Falling C3 and C4 with a rising anti-dsDNA titer suggests complement consumption in active immune-complex disease. Inherited C4 deficiency and isolated C3 deficiency are stable genetic defects rather than dynamic changes, and C1-inhibitor deficiency classically produces a low C4 with normal C3 and recurrent angioedema. Complement results should be interpreted with the antibody profile, urinalysis and clinical assessment.",
+      "sourceUrls": [
+        "https://medlineplus.gov/lab-tests/complement-blood-test/",
+        "https://www.testing.com/tests/complement/"
+      ],
+      "docIds": [
+        "imm-complement-allergy",
+        "imm-ana-autoimmune"
+      ],
+      "tags": [
+        "complement",
+        "lupus",
+        "immune-complex",
+        "interpretation",
+        "synthetic-case"
+      ],
+      "verified": true,
+      "verificationNote": "Complement consumption versus deficiency patterns checked against MedlinePlus complement and Testing.com complement; aligns with imm-complement-allergy and imm-ana-autoimmune; synthetic case format."
+    },
+    {
+      "id": "q-imm-020",
+      "discipline": "Immunology & Serology",
+      "type": "mcq",
+      "difficulty": "advanced",
+      "question": "In a synthetic case, a bone marrow sample for flow cytometry has 20% viability and is hemodiluted; the report describes 5% blasts. What is the most appropriate action?",
+      "options": [
+        "Report the 5% blasts as a definitive result",
+        "Interpret cautiously and request a fresh sample because low viability and hemodilution may compromise the result",
+        "Ignore the viability and hemodilution because flow cytometry is objective",
+        "Multiply the blast percentage by five to correct for viability"
+      ],
+      "answerIndex": 1,
+      "explanation": "Low viability and hemodilution can obscure the population of interest, cause selective loss of fragile blasts and make percentages unreliable, so the result should be interpreted cautiously and a fresh sample requested when the finding is clinically important. Reporting it as definitive, ignoring sample quality or applying an arithmetic correction are not valid; there is no simple viability multiplier that restores the blast percentage. Flow findings should be integrated with morphology, genetics and sample quality.",
+      "sourceUrls": [
+        "https://labtestsonline.org.uk/tests/immunophenotyping",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC12190783/"
+      ],
+      "docIds": [
+        "imm-flow-cytometry"
+      ],
+      "tags": [
+        "flow-cytometry",
+        "sample-quality",
+        "viability",
+        "troubleshooting",
+        "qa"
+      ],
+      "verified": true,
+      "verificationNote": "Specimen quality and standardization requirements checked against Lab Tests Online UK Immunophenotyping and the PMC flow cytometry review; aligns with imm-flow-cytometry; synthetic case format."
+    }
+  ]
+}

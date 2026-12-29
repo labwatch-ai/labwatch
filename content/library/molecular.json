@@ -1,0 +1,644 @@
+{
+  "discipline": "Molecular Diagnostics & Genetics",
+  "documents": [
+    {
+      "id": "mol-nucleic-acid-extraction-quality",
+      "title": "Nucleic Acid Extraction, Quality Assessment and Inhibition Control",
+      "subtitle": "Getting template the assay can actually read, and recognising when it cannot",
+      "level": "intermediate",
+      "summary": "A molecular result is only as reliable as the nucleic acid that entered the reaction. Extraction determines how much template is recovered, how pure it is and whether inhibitors travel with it into amplification. This document explains the principles of lysis and purification, how to judge yield, purity, integrity and functional amplifiability, and how extraction failures and inhibition can mimic a true negative. It is an educational overview; follow the assay instructions and the laboratory's validated procedure.",
+      "sections": [
+        {
+          "heading": "Extraction is part of the result",
+          "body": "Extraction turns a complex specimen into template that a polymerase can read. Lysis releases nucleic acid; purification separates it from proteins, lipids, salts and other inhibitors; elution puts it into a defined volume. Each step can reduce sensitivity. A specimen that is adequate for culture may be poor for molecular testing because of sample volume, cellularity or the presence of substances that inhibit enzymes. Because a completely failed extraction and a genuine absence of target can both produce no amplification, the extraction process must be validated, monitored and documented as an analytical step, not treated as unavoidable preparation before the real test begins."
+        },
+        {
+          "heading": "Matching the method to the specimen",
+          "body": "Extraction chemistries differ in how they lyse cells and how they remove inhibitors. Common approaches combine detergent and enzymatic lysis with binding to silica or magnetic beads, washing and elution; some simple protocols use heat or chelating agents for easy-to-lyse organisms. Tough cell walls, mycolic acids, capsules, stool polysaccharides, blood heme and sputum mucin all create different challenges. RNA work adds the need to control ribonucleases and to decide whether DNA removal is required. Elution volume trades concentration against recovery: too large a volume dilutes low-level targets, while too small a volume can carry inhibitors through. Laboratories should verify the method for each intended specimen type, control reagent and lot changes, and record the extraction batch so that results can be traced."
+        },
+        {
+          "heading": "Judging quality: yield, purity, integrity and function",
+          "body": "Quality cannot be reduced to a single number. Spectrophotometry gives an approximate concentration and ratios such as A260/A280 and A260/A230; rough expectations often quoted (about 1.8 for DNA and 2.0 for RNA at neutral pH) are not diagnostic, because free nucleotides, residual salts, phenol, ethanol and RNA contamination all distort the readings. Fluorometric methods measure double-stranded DNA more specifically but still say nothing about integrity. Gel or automated electrophoresis can reveal degradation, and functional testing - successful amplification of an internal control, a spiked control or a housekeeping target - is the most direct evidence that the template is amplifiable. Each laboratory should define acceptance criteria for its own specimen types and assays, and interpret yield, purity and functional performance together."
+        },
+        {
+          "heading": "Inhibition: the negative that is not a negative",
+          "body": "Inhibitors are substances that reduce or block amplification without necessarily lowering the amount of target. Heme, heparin, EDTA, phenol, sodium dodecyl sulfate, ethanol, bile salts, urea and polysaccharides are familiar examples; the list depends on the specimen and the extraction chemistry. Inhibition may show up as a later-than-expected cycle threshold, reduced amplification efficiency, a weak or failed internal control, a failed sequencing reaction, or a completely flat trace that is indistinguishable from a true negative. A dilution series or re-extraction with a different chemistry can help separate inhibition from low target. When inhibition is suspected, the result should be treated as unresolved rather than reported as negative, and the laboratory should investigate whether the problem is specimen-specific or batch-wide."
+        },
+        {
+          "heading": "Controls, records and method change",
+          "body": "A useful extraction batch includes an extraction negative control (a blank processed alongside specimens), a no-template control in amplification, a positive control and, where the assay provides it, an internal control that is carried through extraction and amplification. Controls only protect patients if their acceptance criteria are written down and applied consistently. Record the extraction date, operator, reagent and control lots, specimen type and any deviations. When a new extraction method, instrument or specimen type is introduced, verify it against the old process for sensitivity, reproducibility and inhibitor removal before it is used for reporting. If a control fails, hold the affected results, investigate the batch, and escalate when patient results may already have been released."
+        }
+      ],
+      "key_points": [
+        "Extraction is an analytical step; a failed extraction can look exactly like a valid negative.",
+        "Yield, purity, integrity and amplifiability are different properties, and no single measurement captures all of them.",
+        "Internal and extraction controls are the main defence against reporting inhibition as absence of target.",
+        "Purity ratios and yield expectations are method- and specimen-specific and should be defined locally.",
+        "Method, reagent or specimen-type changes require verification before reporting."
+      ],
+      "red_flags": [
+        "Patient results reported as negative while the internal or extraction control failed.",
+        "A positive extraction blank, no-template control or positive control contamination in the same batch.",
+        "A cluster of late cycle thresholds or failed controls across multiple specimens from one batch."
+      ],
+      "troubleshooting": [
+        {
+          "problem": "The internal control fails in several specimens from one extraction batch while the positive control amplifies normally.",
+          "checks": [
+            "Review extraction batch controls, reagent lots and expiry, and the operator's run record",
+            "Check for incomplete washing or ethanol carryover and inspect specimen quality and volume",
+            "Repeat the affected specimens with re-extraction, dilution or an alternative validated method",
+            "Check whether any results from the batch were already reported"
+          ],
+          "escalate_if": "Multiple specimens are affected, an extraction blank is positive, or patient results may already have been released."
+        },
+        {
+          "problem": "One specimen type consistently gives low yield or poor purity.",
+          "checks": [
+            "Review collection, transport and storage conditions against the validated requirements",
+            "Compare lysis and elution parameters with the validated protocol and check for inhibitors",
+            "Test a reference material and a known positive specimen of the same type",
+            "Consider an alternative validated extraction method or specimen collection approach"
+          ],
+          "escalate_if": "No validated method gives reliable results for that specimen type, or patient results may have been affected."
+        }
+      ],
+      "common_errors": [
+        "Treating an A260/A280 ratio as proof that nucleic acid is amplifiable.",
+        "Processing an extraction blank as an optional extra rather than a required batch control.",
+        "Re-extracting repeatedly without investigating the batch, reagent and handling causes.",
+        "Reporting a negative result when inhibition has not been excluded."
+      ],
+      "teaching_case": {
+        "prompt": "Synthetic teaching case: A laboratory extracts 10 sputum specimens for a molecular tuberculosis assay. All 10 are negative, but the internal control fails in three specimens. The extraction blank and no-template control are clean, and the positive control amplifies normally. Two of the three affected patients have symptoms consistent with tuberculosis. What should happen next?",
+        "analysis": "The failed internal controls mean that the three results cannot be interpreted as valid negatives. Clean extraction and no-template controls make contamination less likely, while the positive control confirms that the assay itself worked. The pattern points to specimen-specific inhibition or inefficient extraction. The laboratory should hold the three results, review specimen quality and extraction handling, re-extract or test a dilution using a validated approach, and escalate for clinical correlation. The seven specimens with valid internal controls can be evaluated under the local acceptance criteria. No negative result from an inhibited specimen should be released.",
+        "lessons": [
+          "A negative result is valid only when the internal control supports amplifiability.",
+          "The distribution of failures across controls and specimens helps separate contamination from inhibition.",
+          "Clinical suspicion should prompt escalation and repeat testing, not a relaxed validity standard."
+        ]
+      },
+      "citations": [
+        {
+          "title": "MIQE 2.0: Revision of the Minimum Information for Publication of Quantitative Real-Time PCR Experiments Guidelines",
+          "publisher": "Clinical Chemistry (Oxford University Press)",
+          "url": "https://academic.oup.com/clinchem/article/71/6/634/8119148",
+          "accessed": "2026-12-28",
+          "supports": "Guidance on qPCR sample handling, nucleic acid quality and inhibitors, assay design, controls, validation and data analysis."
+        },
+        {
+          "title": "Nucleic Acid Extraction from Clinical Specimens for PCR Applications",
+          "publisher": "Turkish Journal of Biology (TUBITAK)",
+          "url": "https://journals.tubitak.gov.tr/biology/vol30/iss2/8/",
+          "accessed": "2026-12-28",
+          "supports": "Review of extraction principles and specimen-specific inhibitors in clinical PCR, including blood, sputum, urine and cerebrospinal fluid."
+        },
+        {
+          "title": "Diagnostic testing for SARS-CoV-2: Interim guidance",
+          "publisher": "World Health Organization",
+          "url": "https://www.who.int/publications/i/item/diagnostic-testing-for-sars-cov-2",
+          "accessed": "2026-12-28",
+          "supports": "WHO guidance on NAAT-based diagnostic testing, specimen selection and quality-controlled molecular testing workflows."
+        }
+      ],
+      "tags": ["nucleic acid extraction", "inhibition", "internal control", "specimen quality", "molecular diagnostics", "preanalytical quality"],
+      "version": "1.0.0",
+      "updated": "2026-12-28",
+      "review_status": "educator-review-required",
+      "disclaimer": "Educational training summary. Not a clinical protocol, accredited standard, or substitute for the local laboratory's validated procedures and qualified review."
+    },
+    {
+      "id": "mol-pcr-qpcr-contamination",
+      "title": "PCR and qPCR: Inhibition, Contamination and Run Validity",
+      "subtitle": "Deciding whether a signal comes from the patient or from the amplicon",
+      "level": "intermediate",
+      "summary": "PCR and real-time qPCR are powerful because they multiply a tiny number of target copies into a measurable signal. That same amplification makes the result vulnerable to two opposite problems: inhibitors that suppress the reaction and contaminating nucleic acid that creates signal where none should exist. This document covers the principles of amplification, how inhibition and contamination present, and how controls, workflow design and predefined acceptance criteria determine whether a run is valid.",
+      "sections": [
+        {
+          "heading": "Amplification in brief",
+          "body": "A PCR reaction contains primers, a DNA polymerase, nucleotides and a template, and repeated cycles of denaturation, annealing and extension double the target region. Real-time PCR adds fluorescent probes or dyes so that signal is measured as amplification proceeds; the cycle threshold or Cq is inversely related to the amount of target present. Efficiency, primer and probe design, and the absence of inhibitors determine whether that relationship is trustworthy. Endpoint PCR instead reads a product at the end, often by size, which makes it useful for qualitative targets but less suited to quantitation. In every format the key question is the same: is the signal target-specific, and did the controls show that the reaction worked?"
+        },
+        {
+          "heading": "Inhibition: when the reaction is suppressed",
+          "body": "Inhibitors reduce amplification efficiency or stop it altogether. They can come from the specimen (heme, heparin, bile salts, polysaccharides), from extraction reagents (phenol, ethanol, salts, detergents) or from the reaction setup. Inhibition typically produces a later-than-expected cycle threshold, a flatter amplification curve, a reduced standard-curve slope, or failure of an internal control. It can also produce a completely negative result. Distinguishing inhibition from genuinely low target requires additional evidence: an internal control result, a dilution series, re-extraction with a different chemistry, or testing a spike. Reducing the amount of specimen or inhibitor in the reaction can recover signal, but the approach must be validated because dilution also lowers sensitivity."
+        },
+        {
+          "heading": "Contamination: when the signal is not the patient",
+          "body": "Contamination is the introduction of nucleic acid where it does not belong. The most efficient source is previous amplification product (amplicon carryover), because a single droplet contains millions of copies. Positive controls, high-positive patient specimens, shared reagents, water, consumables, pipettes, equipment and the environment can also contribute. Prevention depends on workflow design: physically separating pre-amplification setup from post-amplification handling, using dedicated pipettes and coats, aliquoting reagents, closing tubes, cleaning surfaces and equipment, and using closed cartridge systems where possible. Some assays incorporate uracil-N-glycosylase to reduce carryover from earlier amplicons. No single measure is sufficient; containment is a property of the whole pathway from specimen receipt to product disposal."
+        },
+        {
+          "heading": "Controls and acceptance criteria",
+          "body": "Controls answer different questions. An extraction blank shows whether the extraction reagents and process introduced nucleic acid. A no-template control shows whether the amplification reagents or setup are contaminated. A positive control shows that the reaction conditions and detection system worked. An internal control, carried through extraction and amplification, shows whether an individual specimen was amplifiable and free of significant inhibition. Acceptance criteria should be written down before testing and applied consistently: for example, how a late signal in a negative control is handled, how many controls must be valid, and what happens when a run is invalid. A control result is not a formality; it is the evidence that permits patient results to be interpreted."
+        },
+        {
+          "heading": "Investigating and reporting a failed run",
+          "body": "When a run fails, contain it: hold all results from the run, identify every affected specimen and result, and do not report until the validity question is resolved. Investigate systematically, starting with the controls and their pattern, then reagent lots, consumables, pipetting, setup area, extraction and recent amplicon handling. Repeat with fresh aliquots and fresh reagents; if contamination is suspected, stop and review the workflow rather than repeating until a clean run appears. Determine whether earlier runs or results were affected. Document the event, the investigation, the cause, the corrective action and the authorization to release. A delayed result is safer than a confident result derived from an invalid or contaminated run."
+        }
+      ],
+      "key_points": [
+        "A valid negative requires a functioning internal control and clean negative controls.",
+        "Inhibition suppresses signal; contamination adds it; both can produce a false negative or a false positive.",
+        "Amplicon carryover is controlled by workflow design and physical separation, not by care alone.",
+        "Predefined acceptance criteria and a repeat algorithm prevent inconsistent decisions.",
+        "A positive no-template control invalidates the run's negative results until the cause is resolved."
+      ],
+      "red_flags": [
+        "A positive no-template or extraction blank in the same run as patient results.",
+        "Amplification products handled in, or carried into, the pre-amplification setup area.",
+        "A negative patient result reported when the internal control failed or was not assessed.",
+        "Repeated low-level positives in a low-prevalence setting with no contamination review."
+      ],
+      "troubleshooting": [
+        {
+          "problem": "The no-template control shows amplification while patient specimens are being reported.",
+          "checks": [
+            "Confirm which control and target are affected and inspect nearby wells and repeat pipetting",
+            "Test fresh aliquots of water, primers, probes and master mix to locate the source",
+            "Review recent amplicon handling, cleaning records and physical separation of work areas",
+            "Hold the run and repeat with fresh reagents and controls"
+          ],
+          "escalate_if": "More than one control or patient is affected, contamination is suspected in reagents or the environment, or results were already reported."
+        },
+        {
+          "problem": "Internal controls fail or amplify late across several specimens.",
+          "checks": [
+            "Review specimen type, quality, extraction batch and inhibition indicators",
+            "Test a dilution or re-extract with an alternative validated method",
+            "Check reagent and primer/probe lots, storage and cycler conditions",
+            "Inspect the plate setup for missed wells, evaporation or sealing problems"
+          ],
+          "escalate_if": "Failure persists after re-extraction, affects multiple specimens, or the result is urgent."
+        }
+      ],
+      "common_errors": [
+        "Setting up reactions in the same area where amplified products are handled.",
+        "Treating a positive no-template control as background noise and reporting the run anyway.",
+        "Interpreting an invalid or inhibited result as negative.",
+        "Repeating only the failed control until it passes without investigating the cause."
+      ],
+      "teaching_case": {
+        "prompt": "Synthetic teaching case: A respiratory multiplex run shows late amplification in the no-template control for one target. Two patient specimens are positive for that target with high cycle thresholds, while all other targets behave normally. The laboratory has had three similar low-level positives for this target in the past week. What should happen?",
+        "analysis": "A positive no-template control is a contamination signal, and the cluster of high-Ct positives in a low-prevalence setting raises concern for amplicon or reagent contamination. The run's negative results cannot be accepted as valid until fresh reagents and controls demonstrate a clean run. The laboratory should stop reporting from the run, review recent positive specimens and product handling, clean and reassign work areas, repeat with fresh aliquots, and investigate whether earlier results were affected. Positive results should not be confirmed on the basis of this run alone.",
+        "lessons": [
+          "A late signal in a negative control is a contamination warning, not harmless background.",
+          "Clusters of high-Ct positives deserve review of prevalence, controls and workflow.",
+          "Containment, fresh reagents and repeat testing come before reporting."
+        ]
+      },
+      "citations": [
+        {
+          "title": "MIQE 2.0: Revision of the Minimum Information for Publication of Quantitative Real-Time PCR Experiments Guidelines",
+          "publisher": "Clinical Chemistry (Oxford University Press)",
+          "url": "https://academic.oup.com/clinchem/article/71/6/634/8119148",
+          "accessed": "2026-12-28",
+          "supports": "Recommendations for qPCR assay design, controls, efficiency, sample handling and data analysis that underpin valid real-time PCR results."
+        },
+        {
+          "title": "False-positive results and contamination in nucleic acid amplification assays: suggestions for a prevent and destroy strategy",
+          "publisher": "European Journal of Clinical Microbiology & Infectious Diseases (via Europe PMC)",
+          "url": "https://europepmc.org/article/MED/15015033",
+          "accessed": "2026-12-28",
+          "supports": "Review of contamination sources in nucleic acid amplification, including water, reagents, disposables, sample carryover and amplicon, and prevention and destruction strategies."
+        },
+        {
+          "title": "Diagnostic testing for SARS-CoV-2: Interim guidance",
+          "publisher": "World Health Organization",
+          "url": "https://www.who.int/publications/i/item/diagnostic-testing-for-sars-cov-2",
+          "accessed": "2026-12-28",
+          "supports": "WHO guidance on NAAT-based testing, specimen selection and quality-controlled laboratory workflows for acute respiratory infection."
+        }
+      ],
+      "tags": ["PCR", "qPCR", "contamination", "inhibition", "no-template control", "run validity", "molecular diagnostics"],
+      "version": "1.0.0",
+      "updated": "2026-12-28",
+      "review_status": "educator-review-required",
+      "disclaimer": "Educational training summary. Not a clinical protocol, accredited standard, or substitute for the local laboratory's validated procedures and qualified review."
+    },
+    {
+      "id": "mol-sanger-ngs-basics",
+      "title": "Sanger and Next-Generation Sequencing: Choosing, Reading and Confirming",
+      "subtitle": "Two ways to read DNA, and the different quality questions each one raises",
+      "level": "intermediate",
+      "summary": "Sanger sequencing and next-generation sequencing (NGS) both read DNA, but they answer different questions and have different failure modes. Sanger remains valuable for targeted testing and confirmation; NGS provides breadth across panels, exomes and genomes. This document outlines the principles of each, when each is appropriate, how orthogonal confirmation should be used, and which quality metrics and validation limits belong in a competent report.",
+      "sections": [
+        {
+          "heading": "Sanger sequencing: targeted reading",
+          "body": "Sanger sequencing uses chain-terminating dideoxynucleotides that stop DNA synthesis at each base, producing a nested set of fragments. In modern capillary systems the fragments are labelled with fluorescent dyes and separated by size, and the detector produces a chromatogram of peaks corresponding to the four bases. The method is excellent for single genes, known hotspots, small insertions and deletions, and confirmation of a specific variant. Its limitations follow from scale and resolution: throughput is low, mixtures and low-level variants are hard to quantify, large copy-number changes and repeat expansions are poorly detected, and regions with highly similar pseudogenes can produce confusing or misleading sequence. A chromatogram is evidence to be interpreted, not a finished answer."
+        },
+        {
+          "heading": "Next-generation sequencing: breadth and depth",
+          "body": "NGS prepares a library of fragments, attaches adapters and barcodes, amplifies them into clonal clusters, and sequences millions of fragments in parallel, usually by sequencing-by-synthesis. Reads are aligned to a reference and variants are called by analysis software. Panels, exomes and genomes differ in how much of the genome is targeted and how evenly it is covered. The strength of NGS is breadth: many genes and multiple variant types in one test. The limitations are equally important: not every base is read to the same depth, homologous regions and pseudogenes cause mis-mapping, large structural variants and repeat expansions are difficult, low-level mosaicism may be missed, and the bioinformatics pipeline itself must be validated. Coverage statistics describe what was read; they do not by themselves prove that a region is fully interpretable."
+        },
+        {
+          "heading": "Choosing a test and confirming findings",
+          "body": "The right test depends on the clinical question. A targeted test may be faster and easier to interpret when a specific diagnosis is suspected; a broad panel or exome is appropriate when the phenotype is non-specific. Sanger is commonly used to confirm selected NGS calls and to test relatives, but reflexive confirmation of every variant is wasteful and can repeat the same artefact if the same primers or region are used. Laboratories should predefine which variant types and contexts require orthogonal confirmation - for example, low variant allele fraction, indels, calls in homologous regions, or variants that will guide clinical action - and which do not. Sample identity checks and a documented review of confirmatory results are part of the evidence."
+        },
+        {
+          "heading": "Quality metrics that matter",
+          "body": "For NGS, relevant metrics include mean and minimum depth across targeted regions, breadth of coverage, uniformity, base and mapping quality, strand bias, allelic balance, variant allele fraction, duplication rates and contamination or sample-identity checks. For Sanger, the key questions are whether the signal is strong and clean, whether peaks are single or mixed, whether there are dye blobs or background noise, and whether the region is short or GC-rich enough to sequence reliably. Methods differ, so thresholds should be defined and validated locally rather than copied from another platform. Run-level positive and negative controls should be reviewed alongside specimen metrics, and a failed quality metric should be investigated before a result is reported."
+        },
+        {
+          "heading": "Validation, limits and reporting",
+          "body": "FDA guidance for NGS-based germline tests recommends a flexible, risk-based approach to oversight and analytical validation of the test's intended use, including the variant types it is designed to detect. Professional guidance such as the ACGS best-practice documents similarly expects validation of sequencing, bioinformatics and reporting across the range of variants and specimen types offered. Validation should establish accuracy, precision, sensitivity and specificity for the intended scope, and the report should state what the assay cannot detect. A negative result does not exclude a genetic condition, especially when the phenotype is strong. Reports should avoid management advice and should explain limitations in language the ordering clinician can use with the family."
+        }
+      ],
+      "key_points": [
+        "Sanger and NGS are complementary; the test should be chosen for the question, not by habit.",
+        "Coverage and variant class determine what sequencing can miss.",
+        "Orthogonal confirmation criteria should be predefined and documented.",
+        "Validation must demonstrate performance for each variant type and specimen type reported.",
+        "A negative sequencing result does not exclude a genetic condition."
+      ],
+      "red_flags": [
+        "An NGS call at low depth or low variant allele fraction reported without predefined review.",
+        "A mixed or poor-quality Sanger chromatogram interpreted as a heterozygous variant without investigation.",
+        "A report that does not state the genes, regions or variant classes the assay cannot detect."
+      ],
+      "troubleshooting": [
+        {
+          "problem": "A Sanger chromatogram shows overlapping peaks that could be a heterozygous variant or an artefact.",
+          "checks": [
+            "Repeat from a fresh amplification and inspect the reverse direction if available",
+            "Review primer design and the possibility of pseudogene co-amplification",
+            "Check sample identity and compare with NGS or an alternative method",
+            "Consider family testing if the variant is clinically important"
+          ],
+          "escalate_if": "The variant is clinically actionable and cannot be resolved, or sample identity is in doubt."
+        },
+        {
+          "problem": "NGS shows low depth or a coverage gap in a clinically important gene.",
+          "checks": [
+            "Review coverage metrics for the specific gene, exon or target region",
+            "Confirm the transcript, reference and target design",
+            "Repeat the library and sequencing, or use Sanger or an alternative method",
+            "Check for homology or pseudogene issues in the region"
+          ],
+          "escalate_if": "A clinically important region may be missed or lies outside the validated scope."
+        }
+      ],
+      "common_errors": [
+        "Treating 'sequenced' as 'fully covered'.",
+        "Confusing an unusual allele fraction in a mixture or pseudogene with a true heterozygous call.",
+        "Confirming every NGS variant by reflex without criteria, or confirming none at all.",
+        "Reporting variants from regions or variant classes that were not validated."
+      ],
+      "teaching_case": {
+        "prompt": "Synthetic teaching case: An exome sequencing report for a child with developmental delay includes a variant in a gene with a highly similar pseudogene. The variant is called at about 30% allele fraction, and Sanger sequencing with standard primers shows overlapping peaks. What should happen?",
+        "analysis": "The combination of a pseudogene, an unusual allele fraction and mixed Sanger peaks makes the call uncertain. A 30% fraction is not typical of a clean heterozygous call and may reflect mapping of reads from the pseudogene, mosaicism, or a copy-number difference. The laboratory should not report the variant as confirmed. It should inspect read alignment and depth, consider a more specific primer or long-range method, check sample identity and discuss with the molecular director. The report should state what remains unresolved.",
+        "lessons": [
+          "Unusual allele fraction and homology should trigger review before confirmation.",
+          "A mixed chromatogram is data that needs explanation, not a heterozygous call.",
+          "Orthogonal testing must be fit for the region; the same primers may repeat the same artefact."
+        ]
+      },
+      "citations": [
+        {
+          "title": "DNA Sequencing Fact Sheet",
+          "publisher": "National Human Genome Research Institute (NIH)",
+          "url": "https://www.genome.gov/about-genomics/fact-sheets/DNA-Sequencing-Fact-Sheet",
+          "accessed": "2026-12-28",
+          "supports": "Plain-language explanation of DNA sequencing, base pairing, the scale of the human genome and the evolution of sequencing technologies."
+        },
+        {
+          "title": "Considerations for Design, Development, and Analytical Validation of Next Generation Sequencing (NGS)-Based In Vitro Diagnostics (IVDs) Intended to Aid in the Diagnosis of Suspected Germline Diseases",
+          "publisher": "U.S. Food and Drug Administration",
+          "url": "https://www.fda.gov/regulatory-information/search-fda-guidance-documents/considerations-design-development-and-analytical-validation-next-generation-sequencing-ngs-based",
+          "accessed": "2026-12-28",
+          "supports": "FDA recommendations for the design and analytical validation of NGS-based germline tests, including a flexible, risk-based approach to oversight."
+        },
+        {
+          "title": "Best Practice Guidelines (including Sanger Sequencing, Targeted Next Generation Sequencing and NGS Bioinformatics)",
+          "publisher": "Association for Clinical Genomic Science (ACGS)",
+          "url": "https://www.acgs.uk.com/quality/best-practice-guidelines/",
+          "accessed": "2026-12-28",
+          "supports": "UK professional best-practice guidelines covering Sanger sequencing, targeted NGS and NGS bioinformatics for clinical genetic testing."
+        }
+      ],
+      "tags": ["Sanger sequencing", "next-generation sequencing", "analytical validation", "coverage", "orthogonal confirmation", "bioinformatics"],
+      "version": "1.0.0",
+      "updated": "2026-12-28",
+      "review_status": "educator-review-required",
+      "disclaimer": "Educational training summary. Not a clinical protocol, accredited standard, or substitute for the local laboratory's validated procedures and qualified review."
+    },
+    {
+      "id": "mol-variant-interpretation",
+      "title": "Variant Interpretation and the Limits of a Molecular Report",
+      "subtitle": "From evidence to a five-tier classification, without overstating what the laboratory can know",
+      "level": "advanced",
+      "summary": "A variant report is an interpretation, not a laboratory reading. It depends on the evidence available, the patient's phenotype and inheritance, and the variant's relationship to that condition. This document explains the five-tier ACMG/AMP classification, how evidence is weighed and kept current, what a variant of uncertain significance and a negative result really mean, and how reporting limits and secondary-finding policies protect patients from overinterpretation.",
+      "sections": [
+        {
+          "heading": "Classification is an evidence synthesis",
+          "body": "The ACMG/AMP framework classifies sequence variants for Mendelian conditions into five tiers: pathogenic, likely pathogenic, uncertain significance, likely benign and benign. A classification is an assertion about a variant in relation to a specified condition and inheritance pattern, so the report should name both. The term 'likely' is intended to convey a high likelihood - the original guidance uses greater than 90% certainty as a working threshold - and is not a softer synonym for pathogenic. Evidence comes from population frequency, computational prediction, functional studies, segregation in families, de novo occurrence, null-variant biology and other sources. These lines of evidence differ in strength and independence, and the classification is only as good as the evidence behind it and the quality of the phenotype information."
+        },
+        {
+          "heading": "Applying criteria consistently",
+          "body": "The ACMG/AMP criteria are a shared language, not a simple checklist. ClinGen's recommendations, including the consolidated variant classification guidance and gene-specific Variant Curation Expert Panel specifications, refine how individual criteria such as PVS1, PS3/BS3, PM2, PP1/BS4, PP3/BP4 and BA1 should be applied. Points-based adaptations exist, but they are aids to consistency rather than substitutes for judgement. Common problems include double-counting the same evidence, using computational predictions as if they were functional data, treating population absence as proof of pathogenicity, and ignoring phenotype specificity. Laboratories should document which evidence was used, which criteria were met or not met, and how conflicts were resolved, so that two reviewers can follow the same reasoning."
+        },
+        {
+          "heading": "What a report can and cannot say",
+          "body": "A variant of uncertain significance is not a diagnosis and should not be used to direct care as though it were causal. A negative result is equally bounded: a single-gene test cannot exclude other genes, a panel cannot exclude variants outside its targets, and exome or genome sequencing may miss copy-number changes, repeat expansions, deep intronic variants, methylation defects, low-level mosaicism and variants in poorly covered regions. Reports should state the assay scope and the variant classes that cannot be detected. Secondary findings are a separate policy decision: the ACMG SF v3.2 list defines a minimum set of actionable gene-phenotype pairs, is updated regularly, reports only pathogenic or likely pathogenic variants with a small number of specified exceptions, and explicitly is not a substitute for indication-based diagnostic testing or population screening."
+        },
+        {
+          "heading": "Phenotype, inheritance and family context",
+          "body": "The same variant may be reported with different confidence depending on the phenotype and the inheritance pattern. De novo, autosomal recessive, X-linked and mitochondrial conditions each require different evidence, and phasing, segregation and consanguinity can change the interpretation. Incomplete penetrance and variable expressivity mean that a pathogenic variant does not predict a precise clinical course. Interpretation also has family consequences: a result in one person may imply risk for relatives and raise questions about testing children or other family members. Those conversations belong with clinical genetics and genetic counselling. The laboratory's role is to report the finding, the evidence, the classification and the limitations clearly, and to support the clinician who communicates it."
+        },
+        {
+          "heading": "Governance and quality",
+          "body": "Because interpretations change, laboratories need a process for keeping them current. That includes versioned databases, a documented reanalysis policy, a route for reclassification and amended reports, and communication with the clinician when a classification changes in a way that affects care. Review may be single or dual depending on the risk and the laboratory's policy; a second review is valuable for uncertain or actionable findings. Competency in variant interpretation, participation in external quality assessment and audit of concordance with current guidance help keep practice consistent. Privacy and consent must continue to apply when variant data are shared with databases or colleagues. The laboratory should not turn a variant classification into a treatment recommendation."
+        }
+      ],
+      "key_points": [
+        "Classification is relative to a condition and inheritance pattern; a VUS is not a diagnosis.",
+        "Criteria should be applied with current ClinGen and gene-specific guidance and documented evidence, not by counting boxes.",
+        "Reports should state the assay's coverage and the variant classes it cannot detect.",
+        "Secondary findings follow a defined policy and consent; VUS are not returned as secondary findings.",
+        "Interpretations change as evidence grows; reanalysis and reclassification need a defined policy."
+      ],
+      "red_flags": [
+        "A VUS described or treated as the cause of disease.",
+        "A classification that ignores phenotype, inheritance or the quality of supporting evidence.",
+        "A report implying that a negative result excludes all genetic causes.",
+        "Secondary findings returned outside policy or consent."
+      ],
+      "troubleshooting": [
+        {
+          "problem": "New evidence conflicts with a previously reported classification.",
+          "checks": [
+            "Review the primary evidence against current ACMG/AMP and ClinGen or expert-panel criteria",
+            "Check ClinVar, gene-specific specifications and recent literature for the variant and phenotype",
+            "Document the rationale and decide whether reclassification is warranted",
+            "If reclassified, issue an amended report and inform the clinician"
+          ],
+          "escalate_if": "Clinical action may depend on the classification, or a patient result was based on the earlier classification."
+        },
+        {
+          "problem": "A VUS is found in a gene that fits the patient's phenotype strongly.",
+          "checks": [
+            "Review segregation, functional and computational evidence and note its limits",
+            "Check whether updated evidence or a reanalysis would change the classification",
+            "Involve clinical genetics and consider research options where appropriate",
+            "Do not upgrade the variant without evidence that meets the criteria"
+          ],
+          "escalate_if": "The situation is urgent or prenatal, or a clinician requests an interpretation beyond the available evidence."
+        }
+      ],
+      "common_errors": [
+        "Upgrading a VUS because it fits the phenotype.",
+        "Counting computational predictions as strong evidence.",
+        "Reporting a classification without naming the condition and inheritance pattern.",
+        "Returning secondary findings outside the consented policy."
+      ],
+      "teaching_case": {
+        "prompt": "Synthetic teaching case: A 2-year-old with developmental delay and seizures has a VUS in a gene associated with a similar phenotype. The parents ask whether the variant is the cause and whether they should be tested. What should happen?",
+        "analysis": "The report should state that the variant is of uncertain significance and is not currently diagnostic. The laboratory can explain why the evidence is insufficient and what additional evidence could change the classification. The family should be referred to genetic counselling for discussion of family testing and reanalysis. The laboratory should not upgrade the variant because the phenotype is suggestive; a careful review of current evidence and a documented reanalysis policy are the appropriate next steps.",
+        "lessons": [
+          "Phenotype fit supports, but does not replace, variant-level evidence.",
+          "Uncertainty should be communicated clearly so families can make informed decisions.",
+          "Reanalysis is a defined process, not an informal upgrade."
+        ]
+      },
+      "citations": [
+        {
+          "title": "Standards and Guidelines for the Interpretation of Sequence Variants: A Joint Consensus Recommendation of the American College of Medical Genetics and Genomics and the Association for Molecular Pathology",
+          "publisher": "Genetics in Medicine (via PubMed Central)",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4544753/",
+          "accessed": "2026-12-28",
+          "supports": "Origin of the five-tier classification, the evidence criteria, the working meaning of 'likely' and guidance on nomenclature, databases and reporting."
+        },
+        {
+          "title": "ClinGen Variant Classification Guidance",
+          "publisher": "Clinical Genome Resource (ClinGen)",
+          "url": "https://www.clinicalgenome.org/tools/clingen-variant-classification-guidance/",
+          "accessed": "2026-12-28",
+          "supports": "Consolidated ClinGen recommendations for applying ACMG/AMP criteria, including criteria-specific guidance and expert-panel specifications."
+        },
+        {
+          "title": "ACMG SF v3.2 list for reporting of secondary findings in clinical exome and genome sequencing: A policy statement of the American College of Medical Genetics and Genomics (ACMG)",
+          "publisher": "Genetics in Medicine (via PubMed Central)",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10524344/",
+          "accessed": "2026-12-28",
+          "supports": "Minimum list of secondary-finding genes, reporting only pathogenic or likely pathogenic variants, exclusion of VUS, annual updates and limits on the purpose of secondary findings."
+        }
+      ],
+      "tags": ["variant classification", "ACMG/AMP", "variant of uncertain significance", "secondary findings", "reporting limits", "clinical genomics"],
+      "version": "1.0.0",
+      "updated": "2026-12-28",
+      "review_status": "educator-review-required",
+      "disclaimer": "Educational training summary. Not a clinical protocol, accredited standard, or substitute for the local laboratory's validated procedures and qualified review."
+    },
+    {
+      "id": "mol-infectious-disease",
+      "title": "Molecular Testing for Infectious Diseases: Selection, Verification and Interpretation",
+      "subtitle": "A perfect amplicon is not yet a perfect diagnosis",
+      "level": "intermediate",
+      "summary": "Molecular tests for infectious diseases are fast and analytically sensitive, but a positive or negative result only becomes a diagnosis when the organism, the specimen and the clinical context fit together. This document covers how nucleic acid tests work, how to match tests and specimens to the clinical question, what verification should cover, and how to interpret results including molecular resistance detection. It does not provide treatment advice.",
+      "sections": [
+        {
+          "heading": "What a molecular result does and does not mean",
+          "body": "A nucleic acid amplification test detects DNA or RNA from an organism. It does not by itself tell you whether the organism is alive, whether it is causing disease, or whether it is a contaminant. A positive result may reflect infection, colonisation, residual nucleic acid after treatment, or contamination; a negative result may reflect a poor specimen, testing too early or late, or inhibition. RNA targets are more susceptible to degradation, and DNA from dead organisms can persist. Multiplex panels improve efficiency but introduce competition and complexity. Resistance genotyping detects specific genetic markers associated with resistance; it predicts resistance but does not replace phenotypic susceptibility testing or detect every mechanism, and mixed populations may be missed."
+        },
+        {
+          "heading": "Matching test and specimen to the question",
+          "body": "The value of a molecular test depends on the specimen and the timing. Respiratory, blood, cerebrospinal fluid, stool and tissue specimens each have different yields and different suitable targets. For tuberculosis, CDC recommends nucleic acid amplification testing on at least one respiratory specimen from patients with symptoms of pulmonary TB disease when a diagnosis is being considered and the result would alter case management or control activities. Assays such as Xpert MTB/RIF detect Mycobacterium tuberculosis complex and mutations associated with rifampicin resistance, but they do not replace smear, culture, growth-based susceptibility testing or genotyping. WHO guidance on rapid diagnostics similarly positions molecular tests within a broader diagnostic pathway. The test should answer a defined clinical question, not simply be the newest available option."
+        },
+        {
+          "heading": "Verification and analytical performance",
+          "body": "Verification should show that the assay performs as intended in the laboratory's hands for the specimen types and organisms it will be used for. Relevant characteristics include limit of detection, inclusivity across relevant strains or subtypes, exclusivity against near-neighbour organisms, cross-reactivity, interference from substances or other organisms, and performance with the extraction method in use. For multiplex assays, competition between targets and different extraction efficiencies matter. Verification is not the same as establishing performance for a new in-house test, which requires fuller validation. Quality control materials, positive and negative controls, and lot-to-lot checks should be defined, and changes to extraction, reagents or instruments should trigger review before reporting continues."
+        },
+        {
+          "heading": "Interpreting results in context",
+          "body": "Pre-test probability shapes what a result means. In a low-prevalence setting, even a specific test can produce a meaningful proportion of false positives, so unexpected positives deserve review of controls, specimen identity and clinical correlation. Cycle threshold values are assay- and platform-specific and should not be compared directly across methods. Molecular resistance results need cautious interpretation: detecting a resistance mutation supports resistance, but absence of a detectable mutation does not prove susceptibility, and heteroresistance or mixed infections may complicate the picture. Negative results should be interpreted with the specimen, timing and internal control in mind, and repeat testing or an alternative specimen may be needed when suspicion remains high."
+        },
+        {
+          "heading": "Reporting, urgency and public health",
+          "body": "Results that may change immediate care or infection control should be communicated promptly under local critical-result procedures and documented. Reportable diseases, outbreaks and some resistant organisms must be notified to public health authorities according to local rules; the laboratory should know which results trigger notification and who is responsible. Reports should include the method, specimen type and relevant limitations so the clinician can interpret the result correctly. Antimicrobial stewardship programmes benefit from rapid molecular results but should not treat them as a complete susceptibility profile. Contamination investigations and quality indicators for turn-around time, invalid runs and corrected reports help keep the service reliable."
+        }
+      ],
+      "key_points": [
+        "A NAAT detects nucleic acid; it does not by itself prove infection, viability or clinical relevance.",
+        "The specimen and timing determine the usefulness of a negative result.",
+        "Molecular resistance detection is a prediction, not a complete susceptibility profile.",
+        "Verification should cover the intended specimen types and relevant near-neighbour organisms.",
+        "Low prevalence makes false positives relatively more important; review unexpected positives."
+      ],
+      "red_flags": [
+        "An unexpected positive in a low-prevalence setting with no review of controls or clinical correlation.",
+        "A negative result used to exclude disease despite an inadequate specimen, poor timing or high pre-test probability.",
+        "A molecular resistance result treated as a complete drug-susceptibility profile."
+      ],
+      "troubleshooting": [
+        {
+          "problem": "An unexpected positive result is reported in a patient with low pre-test probability.",
+          "checks": [
+            "Verify specimen and order identity and review the run's controls and contamination indicators",
+            "Repeat from a fresh aliquot or an alternative specimen",
+            "Correlate with clinical and epidemiological information and consider confirmatory testing",
+            "Notify infection control or public health if the result may be genuine and actionable"
+          ],
+          "escalate_if": "The patient may be infectious, public health action may be needed, or contamination is suspected."
+        },
+        {
+          "problem": "A patient with a high clinical suspicion has a negative molecular result.",
+          "checks": [
+            "Review specimen type, adequacy and timing relative to symptom onset",
+            "Check transport, storage and the internal control or inhibition indicators",
+            "Repeat testing or send an alternative specimen and consider culture or other methods",
+            "Communicate the result with its limitations to the clinical team"
+          ],
+          "escalate_if": "The patient is severely ill or there is a public health risk; do not delay clinical management for laboratory confirmation."
+        }
+      ],
+      "common_errors": [
+        "Using a positive NAAT as proof of infectivity.",
+        "Treating detection of one resistance marker as full susceptibility testing.",
+        "Ignoring pre-test probability when interpreting a low-prevalence positive.",
+        "Verifying only one specimen type when several are reported."
+      ],
+      "teaching_case": {
+        "prompt": "Synthetic teaching case: A sputum specimen from an adult with cavitary lung disease is positive for Mycobacterium tuberculosis complex and rifampicin resistance by a cartridge NAAT. The laboratory is asked to 'finalise susceptibility' from this result. What should happen?",
+        "analysis": "The NAAT result supports a rapid presumptive diagnosis and provides an early signal of rifampicin resistance, which may guide infection control and expert consultation. It does not replace smear, culture, growth-based drug susceptibility testing or comprehensive molecular resistance testing. The laboratory should report the result with its limits, ensure specimens are sent for culture and susceptibility testing, and follow public health notification rules. Treatment decisions remain with clinicians and experts.",
+        "lessons": [
+          "Rapid molecular results improve timeliness but do not replace culture and susceptibility testing.",
+          "Report what was detected and what remains unknown.",
+          "Public health and infection control actions may depend on rapid results and should follow local rules."
+        ]
+      },
+      "citations": [
+        {
+          "title": "Clinical and Laboratory Diagnosis for Tuberculosis",
+          "publisher": "Centers for Disease Control and Prevention",
+          "url": "https://www.cdc.gov/tb/hcp/testing-diagnosis/clinical-and-laboratory-diagnosis.html",
+          "accessed": "2026-12-28",
+          "supports": "CDC guidance on nucleic acid amplification testing for TB, Xpert MTB/RIF, the continuing role of smear, culture and drug susceptibility testing, and when NAA testing is recommended."
+        },
+        {
+          "title": "WHO consolidated guidelines on tuberculosis: module 3: diagnosis: rapid diagnostics for tuberculosis detection, 2021 update",
+          "publisher": "World Health Organization",
+          "url": "https://www.who.int/publications/i/item/9789240029415",
+          "accessed": "2026-12-28",
+          "supports": "WHO recommendations on rapid molecular diagnostics for tuberculosis detection and rifampicin resistance within the diagnostic pathway."
+        },
+        {
+          "title": "Diagnostic testing for SARS-CoV-2: Interim guidance",
+          "publisher": "World Health Organization",
+          "url": "https://www.who.int/publications/i/item/diagnostic-testing-for-sars-cov-2",
+          "accessed": "2026-12-28",
+          "supports": "WHO guidance on NAAT-based testing strategy and specimen selection for acute respiratory infection, illustrating appropriate use and limits of molecular tests."
+        }
+      ],
+      "tags": ["infectious diseases", "NAAT", "tuberculosis", "molecular diagnostics", "antimicrobial resistance", "verification", "public health"],
+      "version": "1.0.0",
+      "updated": "2026-12-28",
+      "review_status": "educator-review-required",
+      "disclaimer": "Educational training summary. Not a clinical protocol, accredited standard, or substitute for the local laboratory's validated procedures and qualified review."
+    },
+    {
+      "id": "mol-pharmacogenomics",
+      "title": "Pharmacogenomics: From Genotype to Actionable Guidance",
+      "subtitle": "Interpreting inherited drug-response variants without prescribing for the patient",
+      "level": "intermediate",
+      "summary": "Pharmacogenomic tests report inherited variation that can influence drug response or the risk of harm, but a genotype is only one input into a prescribing decision. This document explains how pharmacogenomic results are derived and reported, how FDA labeling and CPIC guidance differ in scope, what assay limitations mean for interpretation, and why the laboratory should inform rather than prescribe. It is educational and is not treatment advice.",
+      "sections": [
+        {
+          "heading": "Why pharmacogenomics matters",
+          "body": "Inherited variants in drug-metabolising enzymes, transporters and immune genes can change drug exposure, efficacy or the risk of serious adverse reactions. Familiar examples include CYP2C19 and clopidogrel, CYP2D6 and codeine or tramadol, HLA-B*57:01 and abacavir, TPMT and NUDT15 with thiopurines, DPYD with fluoropyrimidines, SLCO1B1 with simvastatin, and CYP2C9, VKORC1 and CYP4F2 with warfarin. Not every association is equally actionable: some have strong evidence for a management recommendation, some indicate a potential safety or response impact, and some describe pharmacokinetic changes only. A laboratory report should reflect that gradient rather than presenting every association as a directive. Genetic information also has implications for relatives, so consent, privacy and counselling matter alongside the technical result."
+        },
+        {
+          "heading": "From genotype to phenotype",
+          "body": "Pharmacogenomic results are usually reported as alleles or diplotypes and translated into a predicted phenotype such as poor, intermediate, normal or ultrarapid metaboliser. That translation depends on the variants the assay detects, the activity assigned to each allele, and, for some genes, copy-number analysis. A CYP2D6 assay that does not reliably detect gene duplications or hybrid alleles may misclassify a patient. HLA typing needs sufficient resolution to call the relevant allele. A 'normal' result means only that the assay did not detect the variants it covers; rare or unassayed alleles may still be present. Reference materials, such as those developed by the CDC GeT-RM programme, and external quality assessment help laboratories check that their assays and interpretations are performing as intended."
+        },
+        {
+          "heading": "Evidence and reporting",
+          "body": "Two FDA resources are commonly used. The Table of Pharmacogenetic Associations categorises gene-drug associations by the strength of evidence for therapeutic management, and the Table of Pharmacogenomic Biomarkers in Drug Labeling lists products whose labels contain pharmacogenomic information. CPIC guidelines provide genotype-specific prescribing guidance for selected gene-drug pairs, such as CYP2C19 and clopidogrel. These sources differ in scope, updating schedule and how directly they translate into action, so a report should name the source and version used. Reports typically include the gene, alleles or diplotype, predicted phenotype, the evidence source and a description of the implication, followed by limitations. They should not instruct a patient to start, stop or change a medicine; that discussion belongs with the prescriber, who also weighs indication, drug interactions, organ function and adherence."
+        },
+        {
+          "heading": "Clinical communication and equity",
+          "body": "A pharmacogenomic result is most useful when it is available at the point of prescribing and recorded in a way that can be found later. Clinicians and pharmacists need to understand what the result does and does not predict, and when a specialist or genetic counselling referral is appropriate, for example with HLA associations or heritable cardiac risk. Self-reported ancestry is not a substitute for genotype: allele frequencies differ between populations, but individuals within any group vary, and using ancestry as a proxy can introduce both error and inequity. Access to testing, cost and the evidence base itself may vary across populations, so laboratories and services should be attentive to who is tested and how results are communicated. Privacy and consent requirements continue to apply to pharmacogenomic data and to any family implications."
+        },
+        {
+          "heading": "Quality and validation",
+          "body": "A pharmacogenomic panel is a genetic test and needs the same validation discipline as any other. Validation should establish that the assay detects the intended alleles and copy-number states across the relevant homozygotes and heterozygotes, with defined limits for variants it cannot resolve. Controls, reference materials and external quality assessment should cover the common and clinically important alleles. Nomenclature should follow current star-allele and HLA conventions, and software translation from genotype to phenotype should be verified and versioned. Reports should be reviewed by staff competent in pharmacogenomics, with a process for updating interpretations when evidence changes. The aim is a reliable, transparent result that helps a clinician make a better decision - not a result that appears to make the decision for them."
+        }
+      ],
+      "key_points": [
+        "Pharmacogenomic tests report inherited genotype and phenotype; clinical decisions also depend on indication, interactions, organ function and adherence.",
+        "A normal result means only that the assay did not detect the variants it covers.",
+        "FDA labeling, FDA association tables and CPIC guidelines differ in scope and strength; state which source and version you used.",
+        "HLA and copy-number variants require assay designs that can resolve them.",
+        "Ancestry is not a substitute for genotype."
+      ],
+      "red_flags": [
+        "A report that gives dosing or discontinuation instructions instead of interpretation.",
+        "A phenotype inferred from an assay not validated for the relevant alleles or copy number.",
+        "Using self-reported ancestry to predict metaboliser status.",
+        "A result reported without stating assay limitations."
+      ],
+      "troubleshooting": [
+        {
+          "problem": "The reported genotype does not fit the patient's observed drug response or drug levels.",
+          "checks": [
+            "Verify sample identity and review the reported alleles and phenotype",
+            "Check assay allele coverage and whether copy-number analysis was performed",
+            "Review interacting drugs, adherence, organ function and other clinical causes",
+            "Seek pharmacist or clinical pharmacology review before proposing a change in interpretation"
+          ],
+          "escalate_if": "Serious toxicity or treatment failure is suspected and needs urgent clinical review."
+        },
+        {
+          "problem": "CYP2D6 or another copy-number-sensitive result is ambiguous.",
+          "checks": [
+            "Review the assay's documented limitations for duplications, deletions and hybrid alleles",
+            "Repeat with an alternative method or a laboratory able to resolve copy number",
+            "Do not infer a phenotype from a single variant when the assay cannot resolve the genotype",
+            "Report the result as indeterminate if it cannot be resolved"
+          ],
+          "escalate_if": "The result is needed for a high-risk drug decision and cannot be resolved."
+        }
+      ],
+      "common_errors": [
+        "Assigning a phenotype without checking which alleles the assay detects.",
+        "Copying drug-label dosing text into a laboratory report without context.",
+        "Treating a pharmacogenomic result as a diagnosis.",
+        "Ignoring CYP2D6 copy-number variation."
+      ],
+      "teaching_case": {
+        "prompt": "Synthetic teaching case: A patient who had a stent placed is being considered for clopidogrel. The pharmacogenomic report shows CYP2C19 *2/*2, a poor metaboliser phenotype. The request asks the laboratory to 'tell the patient to switch'. What should happen?",
+        "analysis": "The laboratory should report the genotype and phenotype, state the evidence source (for example, FDA labeling or CPIC guidance) and its implications, and note relevant limitations. It should not instruct the patient or prescribe. The clinician decides whether an alternative agent is appropriate, considering indication, bleeding risk, interactions and other factors. The report should be documented in the record and the patient referred to the prescribing clinician for discussion.",
+        "lessons": [
+          "Pharmacogenomic reports inform prescribing; they do not replace it.",
+          "Phenotype assignment depends on assay allele coverage.",
+          "Clear, sourced interpretation helps clinicians act without overstepping the laboratory's role."
+        ]
+      },
+      "citations": [
+        {
+          "title": "Table of Pharmacogenetic Associations",
+          "publisher": "U.S. Food and Drug Administration",
+          "url": "https://www.fda.gov/medical-devices/precision-medicine/table-pharmacogenetic-associations",
+          "accessed": "2026-12-28",
+          "supports": "FDA-curated gene-drug associations, including clopidogrel and CYP2C19, codeine and CYP2D6, abacavir and HLA-B*57:01, thiopurines and TPMT/NUDT15, and warfarin, with their evidence categories and caveats."
+        },
+        {
+          "title": "Clinical Pharmacogenetics Implementation Consortium Guideline for CYP2C19 Genotype and Clopidogrel Therapy: 2022 Update",
+          "publisher": "Clinical Pharmacology & Therapeutics (via PubMed)",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/35034351/",
+          "accessed": "2026-12-28",
+          "supports": "CPIC genotype-guided recommendations for clopidogrel, including CYP2C19 phenotype translation and recommendations for intermediate and poor metabolisers."
+        },
+        {
+          "title": "Table of Pharmacogenomic Biomarkers in Drug Labeling",
+          "publisher": "U.S. Food and Drug Administration",
+          "url": "https://www.fda.gov/drugs/science-and-research-drugs/table-pharmacogenomic-biomarkers-drug-labeling",
+          "accessed": "2026-12-28",
+          "supports": "List of therapeutic products whose FDA-approved labeling contains pharmacogenomic biomarker information, with the labeling sections in which that information appears."
+        }
+      ],
+      "tags": ["pharmacogenomics", "CYP2C19", "CYP2D6", "HLA", "CPIC", "FDA labeling", "variant interpretation"],
+      "version": "1.0.0",
+      "updated": "2026-12-28",
+      "review_status": "educator-review-required",
+      "disclaimer": "Educational training summary. Not a clinical protocol, accredited standard, or substitute for the local laboratory's validated procedures and qualified review."
+    }
+  ]
+}

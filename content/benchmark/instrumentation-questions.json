@@ -1,0 +1,609 @@
+{
+  "version": "1.0",
+  "questions": [
+    {
+      "id": "q-inst-001",
+      "discipline": "Laboratory Instrumentation & Maintenance",
+      "type": "mcq",
+      "difficulty": "foundational",
+      "question": "Within a validated linear range, which statement best describes the relationship between absorbance and concentration in spectrophotometry?",
+      "options": [
+        "Absorbance is inversely proportional to concentration.",
+        "Absorbance is proportional to concentration and to the pathlength through the sample.",
+        "Absorbance is independent of the cuvette pathlength.",
+        "Transmittance increases in direct proportion to concentration."
+      ],
+      "answerIndex": 1,
+      "explanation": "The Beer-Lambert relationship states that absorbance is proportional to concentration, pathlength, and molar absorptivity at the measurement wavelength, within the assay's validated linear range. Absorbance is not inversely proportional to concentration, and it does depend on pathlength. Transmittance decreases as absorbance and concentration increase, so it is not directly proportional to concentration.",
+      "sourceUrls": [
+        "https://www.nist.gov/programs-projects/traceability-molecular-spectrophotometry",
+        "https://iris.who.int/bitstream/handle/10665/43835/9789241596350_chapters1-9_eng.pdf"
+      ],
+      "docIds": [
+        "inst-spectrophotometry-photometry"
+      ],
+      "tags": [
+        "spectrophotometry",
+        "Beer-Lambert",
+        "absorbance",
+        "linearity"
+      ],
+      "verified": true,
+      "verificationNote": "Checked against NIST spectrophotometry traceability resources and the WHO laboratory equipment maintenance manual; mapped to inst-spectrophotometry-photometry."
+    },
+    {
+      "id": "q-inst-002",
+      "discipline": "Laboratory Instrumentation & Maintenance",
+      "type": "mcq",
+      "difficulty": "intermediate",
+      "question": "A calibrated photometric assay is linear through zero. A calibrator at 100 mg/dL gives an absorbance of 0.500; a patient sample gives an absorbance of 0.350. What is the patient concentration?",
+      "options": [
+        "35 mg/dL",
+        "143 mg/dL",
+        "70 mg/dL",
+        "170 mg/dL"
+      ],
+      "answerIndex": 2,
+      "explanation": "Within the linear range, concentration is proportional to absorbance, so 0.350 divided by 0.500 times 100 = 70 mg/dL. The 35 mg/dL option treats absorbance as the concentration directly. The 143 mg/dL option multiplies by the inverted ratio, and 170 mg/dL swaps or doubles the ratio. The result should also be checked against the assay's reportable range and quality-control data before release.",
+      "sourceUrls": [
+        "https://www.nist.gov/programs-projects/traceability-molecular-spectrophotometry",
+        "https://iris.who.int/bitstream/handle/10665/43835/9789241596350_chapters1-9_eng.pdf"
+      ],
+      "docIds": [
+        "inst-spectrophotometry-photometry"
+      ],
+      "tags": [
+        "spectrophotometry",
+        "calibration",
+        "calculation",
+        "linearity"
+      ],
+      "verified": true,
+      "verificationNote": "Arithmetic checked; Beer-Lambert principle checked against NIST traceability resources and the WHO maintenance manual; mapped to inst-spectrophotometry-photometry."
+    },
+    {
+      "id": "q-inst-003",
+      "discipline": "Laboratory Instrumentation & Maintenance",
+      "type": "mcq",
+      "difficulty": "advanced",
+      "question": "Synthetic teaching scenario: A patient sample gives an absorbance above the assay's validated linear range. The assay is re-run after a validated 1:5 dilution and reports 250 mg/dL. What is the appropriate reported result and rationale?",
+      "options": [
+        "1,250 mg/dL, applying the dilution factor and ensuring the diluted result is within the linear range.",
+        "250 mg/dL, because that is the number the analyzer printed.",
+        "50 mg/dL, dividing the reported value by the dilution factor.",
+        "Report the original undiluted result even though it exceeded the linear range."
+      ],
+      "answerIndex": 0,
+      "explanation": "A 1:5 dilution means the diluted sample concentration is one-fifth of the original, so 250 mg/dL times 5 = 1,250 mg/dL, provided the diluted measurement is within the validated linear range and the dilution is validated. Reporting 250 mg/dL forgets the dilution factor; 50 mg/dL divides by the dilution factor instead of multiplying. Reporting the original undiluted result is not defensible because above the linear range, stray light and detector limits make absorbance non-proportional to concentration.",
+      "sourceUrls": [
+        "https://www.nist.gov/programs-projects/traceability-molecular-spectrophotometry",
+        "https://iris.who.int/bitstream/handle/10665/43835/9789241596350_chapters1-9_eng.pdf"
+      ],
+      "docIds": [
+        "inst-spectrophotometry-photometry"
+      ],
+      "tags": [
+        "linearity",
+        "dilution",
+        "stray light",
+        "calculation"
+      ],
+      "verified": true,
+      "verificationNote": "Dilution arithmetic checked; linearity rationale checked against NIST spectrophotometry resources and the WHO maintenance manual; mapped to inst-spectrophotometry-photometry."
+    },
+    {
+      "id": "q-inst-004",
+      "discipline": "Laboratory Instrumentation & Maintenance",
+      "type": "mcq",
+      "difficulty": "intermediate",
+      "question": "Synthetic teaching scenario: A patient with a plasma cell dyscrasia has an indirect ion-selective electrode sodium of 118 mmol/L, normal measured osmolality, and a direct ISE sodium of 136 mmol/L on a blood gas analyzer. What is the most likely explanation?",
+      "options": [
+        "True hypotonic hyponatremia as the explanation for the low sodium",
+        "EDTA contamination of the specimen",
+        "Pseudohyponatremia caused by a reduced plasma water fraction",
+        "A laboratory error in the direct ISE measurement"
+      ],
+      "answerIndex": 2,
+      "explanation": "Indirect ISE dilutes the sample and reports concentration based on total plasma volume; when plasma water is reduced by hyperproteinaemia or hyperlipidaemia, sodium can read falsely low. A normal measured osmolality and normal direct ISE, which measures undiluted sample activity, support pseudohyponatremia. True hypotonic hyponatremia would usually lower osmolality. EDTA contamination would not fit this isolated sodium pattern, and a direct result that agrees with normal osmolality makes a direct-ISE error unlikely.",
+      "sourceUrls": [
+        "https://pubmed.ncbi.nlm.nih.gov/11140625/",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC10299669/"
+      ],
+      "docIds": [
+        "inst-electrochemical-ise"
+      ],
+      "tags": [
+        "ion-selective electrode",
+        "pseudohyponatremia",
+        "direct ISE",
+        "indirect ISE"
+      ],
+      "verified": true,
+      "verificationNote": "Checked against IFCC ISE recommendations and the Journal of Clinical Medicine pseudohyponatremia review; mapped to inst-electrochemical-ise."
+    },
+    {
+      "id": "q-inst-005",
+      "discipline": "Laboratory Instrumentation & Maintenance",
+      "type": "mcq",
+      "difficulty": "foundational",
+      "question": "Which specimen problem is most likely to cause a falsely elevated potassium result?",
+      "options": [
+        "Lipemia",
+        "Hemolysis",
+        "Icterus",
+        "Hyperglycemia"
+      ],
+      "answerIndex": 1,
+      "explanation": "Red cells contain much higher potassium than plasma, so lysis releases potassium into the specimen and can falsely elevate the result; the effect is worse with delays before separation and with traumatic collection. Lipemia and icterus can interfere with some assays and indices but are not the classic cause of spurious hyperkalemia. Hyperglycemia does not raise potassium in this way; insulin and glucose shifts can move potassium into cells in vivo.",
+      "sourceUrls": [
+        "https://pubmed.ncbi.nlm.nih.gov/11140625/",
+        "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0334710"
+      ],
+      "docIds": [
+        "inst-electrochemical-ise"
+      ],
+      "tags": [
+        "potassium",
+        "hemolysis",
+        "preanalytical",
+        "interference"
+      ],
+      "verified": true,
+      "verificationNote": "Checked against IFCC ISE recommendations and the PLOS ONE blood gas stability study; mapped to inst-electrochemical-ise."
+    },
+    {
+      "id": "q-inst-006",
+      "discipline": "Laboratory Instrumentation & Maintenance",
+      "type": "mcq",
+      "difficulty": "advanced",
+      "question": "Synthetic teaching scenario: A serum sample shows potassium 6.9 mmol/L, calcium 1.6 mmol/L, and magnesium 0.4 mmol/L. What is the most likely cause and appropriate next step?",
+      "options": [
+        "True hyperkalemia with hypocalcemia; report as a verified critical immediately",
+        "Hemolysis alone; report the potassium with a comment",
+        "Specimen dilution by intravenous fluid; report all results as diluted",
+        "EDTA contamination; repeat on a freshly collected specimen and review order of draw and tube type"
+      ],
+      "answerIndex": 3,
+      "explanation": "EDTA chelates divalent cations and contains potassium, so contamination can produce high potassium with low calcium and magnesium. The pattern should prompt a repeat on a fresh specimen and review of collection technique before any result is communicated as a true critical. Treating the pattern as verified hyperkalemia would report a likely artifact. Hemolysis alone does not explain the low calcium and magnesium, and intravenous dilution would usually dilute multiple analytes rather than produce this specific electrolyte triad.",
+      "sourceUrls": [
+        "https://pubmed.ncbi.nlm.nih.gov/11140625/",
+        "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0334710"
+      ],
+      "docIds": [
+        "inst-electrochemical-ise"
+      ],
+      "tags": [
+        "EDTA contamination",
+        "potassium",
+        "calcium",
+        "magnesium",
+        "preanalytical"
+      ],
+      "verified": true,
+      "verificationNote": "Checked against IFCC ISE recommendations and the PLOS ONE blood gas stability study; mapped to inst-electrochemical-ise; aligned with LabWatch critical-result verification principles (LW-CRIT-003)."
+    },
+    {
+      "id": "q-inst-007",
+      "discipline": "Laboratory Instrumentation & Maintenance",
+      "type": "mcq",
+      "difficulty": "intermediate",
+      "question": "A complete blood count shows a low red cell count, high MCV, and high MCHC. What is the most appropriate next step?",
+      "options": [
+        "Report the indices as final because the analyzer produced them.",
+        "Repeat the count on an unopened tube at room temperature without warming or film review.",
+        "Warm the specimen, repeat the count, and review the blood film for red cell clumping.",
+        "Report the result as iron deficiency because the MCV is high."
+      ],
+      "answerIndex": 2,
+      "explanation": "Cold agglutinins can cause red cell clumping that lowers the red cell count and raises MCV and MCHC; warming the sample and repeat testing often corrects the pattern, and the film should confirm clumping. Releasing a likely artifact is unsafe. Repeating without warming or film review ignores the mechanism, and iron deficiency typically produces microcytic, hypochromic indices rather than a high MCV and MCHC.",
+      "sourceUrls": [
+        "https://clsi.org/media/1398/h26a2_sample.pdf",
+        "https://www.degruyterbrill.com/document/doi/10.1515/tjb-2024-0138/html"
+      ],
+      "docIds": [
+        "inst-hematology-analyzers"
+      ],
+      "tags": [
+        "hematology analyzer",
+        "cold agglutinin",
+        "MCHC",
+        "smear review"
+      ],
+      "verified": true,
+      "verificationNote": "Checked against CLSI H26-A2 sample and hematology analyzer principles literature; mapped to inst-hematology-analyzers."
+    },
+    {
+      "id": "q-inst-008",
+      "discipline": "Laboratory Instrumentation & Maintenance",
+      "type": "mcq",
+      "difficulty": "foundational",
+      "question": "A low automated platelet count is reported, but the blood film shows adequate platelets in clumps. What is the most likely explanation?",
+      "options": [
+        "True severe thrombocytopenia",
+        "Pseudothrombocytopenia due to platelet clumping",
+        "Lipemia falsely lowering the platelet count",
+        "Nucleated red cells falsely lowering the platelet count"
+      ],
+      "answerIndex": 1,
+      "explanation": "Impedance and optical counters may fail to count platelet clumps as individual platelets, producing a falsely low count; film review and repeat testing, sometimes with citrate or warming per policy, help confirm the artifact. True thrombocytopenia is contradicted by the film. Lipemia and nucleated red cells are not classic causes of pseudothrombocytopenia; clumping directly explains a low count with adequate platelets on film.",
+      "sourceUrls": [
+        "https://www.degruyterbrill.com/document/doi/10.1515/tjb-2024-0138/html",
+        "https://clsi.org/media/1398/h26a2_sample.pdf"
+      ],
+      "docIds": [
+        "inst-hematology-analyzers"
+      ],
+      "tags": [
+        "platelets",
+        "pseudothrombocytopenia",
+        "clumping",
+        "smear review"
+      ],
+      "verified": true,
+      "verificationNote": "Checked against hematology analyzer principles literature and the CLSI H26-A2 sample; mapped to inst-hematology-analyzers."
+    },
+    {
+      "id": "q-inst-009",
+      "discipline": "Laboratory Instrumentation & Maintenance",
+      "type": "mcq",
+      "difficulty": "intermediate",
+      "question": "Synthetic teaching scenario: A CBC shows a low red cell count, high MCV, and MCHC of 39 g/dL; the analyzer reports no flag, but the film shows clumped red cells. What should the laboratory do?",
+      "options": [
+        "Treat the pattern as possible cold agglutinin interference; warm and repeat the specimen, review the film, and report corrected results with a comment rather than the initial indices.",
+        "Report the initial indices unchanged because there was no analyzer flag.",
+        "Report the result as iron deficiency.",
+        "Discard the specimen without further review."
+      ],
+      "answerIndex": 0,
+      "explanation": "A low red cell count with high MCV and high MCHC plus clumped red cells is characteristic of cold agglutinin interference; warming, re-running, and film review can resolve the artifact, and corrected results should be reported with an explanation. Accepting an unflagged but wrong result is unsafe because flags are prompts for review, not the only indication. The indices are inconsistent with iron deficiency, and discarding the specimen loses clinically useful information.",
+      "sourceUrls": [
+        "https://clsi.org/media/1398/h26a2_sample.pdf",
+        "https://www.degruyterbrill.com/document/doi/10.1515/tjb-2024-0138/html"
+      ],
+      "docIds": [
+        "inst-hematology-analyzers"
+      ],
+      "tags": [
+        "cold agglutinin",
+        "MCHC",
+        "unflagged error",
+        "smear review"
+      ],
+      "verified": true,
+      "verificationNote": "Checked against CLSI H26-A2 sample and hematology analyzer literature; mapped to inst-hematology-analyzers."
+    },
+    {
+      "id": "q-inst-010",
+      "discipline": "Laboratory Instrumentation & Maintenance",
+      "type": "mcq",
+      "difficulty": "advanced",
+      "question": "A laboratory is implementing a new automated hematology analyzer. Which set of activities best represents appropriate end-user verification before patient reporting?",
+      "options": [
+        "Relying on the manufacturer's validation data alone",
+        "Running a single normal control and comparing one patient sample",
+        "Checking only that the analyzer produces results within 30 seconds",
+        "Assessing precision, accuracy and comparison, carryover, linearity, and applicable reference intervals, with quality-control and review rules defined"
+      ],
+      "answerIndex": 3,
+      "explanation": "End-user verification confirms that the analyzer performs as intended in the laboratory's hands: precision, accuracy or comparison with a reference method or prior analyzer, carryover, linearity and reportable range, and applicable reference intervals, alongside QC and flag-review rules. CLSI H26 provides a framework, and ICSH guidance addresses QC policy. Manufacturer validation does not cover local conditions. A single control and one sample comparison, or a speed check alone, are far too limited to establish fitness for patient testing.",
+      "sourceUrls": [
+        "https://clsi.org/media/1398/h26a2_sample.pdf",
+        "https://pesquisa.bvsalud.org/portal/resource/en/mdl-38189640"
+      ],
+      "docIds": [
+        "inst-hematology-analyzers"
+      ],
+      "tags": [
+        "verification",
+        "hematology analyzer",
+        "CLSI H26",
+        "reference intervals"
+      ],
+      "verified": true,
+      "verificationNote": "Checked against CLSI H26-A2 sample and ICSH IQC guidance; mapped to inst-hematology-analyzers."
+    },
+    {
+      "id": "q-inst-011",
+      "discipline": "Laboratory Instrumentation & Maintenance",
+      "type": "mcq",
+      "difficulty": "foundational",
+      "question": "Which statement best describes hemolysis, icterus, and lipemia (HIL) indices on a chemistry analyzer?",
+      "options": [
+        "They are universal diagnostic thresholds that apply to every assay on every platform.",
+        "They directly measure the concentration of potassium, bilirubin, and triglycerides.",
+        "They are spectrophotometric estimates of sample interference whose acceptable limits are platform- and assay-specific.",
+        "They are only relevant to urine specimens."
+      ],
+      "answerIndex": 2,
+      "explanation": "HIL indices estimate hemolysis (hemoglobin), icterus (bilirubin), and lipemia (turbidity) spectrophotometrically; interference thresholds differ by analyzer, reagent, and analyte, so no universal cutoff applies. They are surrogate estimates, not direct measurements of potassium or triglycerides, and they are used for serum and plasma chemistry rather than only urine.",
+      "sourceUrls": [
+        "https://www.biochemia-medica.com/en/journal/36/2/10.11613/BM.2026.020708/fullArticle",
+        "https://clsi.org/shop/standards/c56/"
+      ],
+      "docIds": [
+        "inst-chemistry-analyzers-hil"
+      ],
+      "tags": [
+        "HIL indices",
+        "hemolysis",
+        "icterus",
+        "lipemia",
+        "interference"
+      ],
+      "verified": true,
+      "verificationNote": "Checked against the Biochemia Medica HIL cross-interference study and the CLSI C56 summary; mapped to inst-chemistry-analyzers-hil."
+    },
+    {
+      "id": "q-inst-012",
+      "discipline": "Laboratory Instrumentation & Maintenance",
+      "type": "mcq",
+      "difficulty": "intermediate",
+      "question": "Synthetic teaching scenario: A serum sample has a hemolysis index above the assay's rejection limit, and the potassium is 6.8 mmol/L. A repeat sample collected the same day has a normal hemolysis index and potassium 4.2 mmol/L. What should the laboratory do?",
+      "options": [
+        "Report the initial 6.8 mmol/L as a verified critical because it was the first result.",
+        "Report the repeat potassium, document that the first specimen was hemolyzed and not reportable, review other hemolysis-sensitive analytes, and if the initial value was communicated as critical, update the clinical team.",
+        "Report both values without comment so the clinician can choose.",
+        "Average the two results and report 5.5 mmol/L."
+      ],
+      "answerIndex": 1,
+      "explanation": "The first result is likely falsely elevated by in vitro hemolysis, while the repeat with a normal HIL index is more representative; the initial result should be documented as not reportable due to interference, and any earlier communication must be corrected. Reporting an artifact as a verified critical is unsafe. Presenting both values without interpretation is confusing, and averaging a hemolyzed result with a valid one obscures both.",
+      "sourceUrls": [
+        "https://www.biochemia-medica.com/en/journal/36/2/10.11613/BM.2026.020708/fullArticle",
+        "https://clsi.org/shop/standards/c56/"
+      ],
+      "docIds": [
+        "inst-chemistry-analyzers-hil"
+      ],
+      "tags": [
+        "hemolysis",
+        "potassium",
+        "critical result",
+        "repeat specimen",
+        "documentation"
+      ],
+      "verified": true,
+      "verificationNote": "Checked against the Biochemia Medica HIL study and CLSI C56; mapped to inst-chemistry-analyzers-hil; aligned with LabWatch LW-CRIT-003 v1.3 critical-result/hemolysis procedure."
+    },
+    {
+      "id": "q-inst-013",
+      "discipline": "Laboratory Instrumentation & Maintenance",
+      "type": "mcq",
+      "difficulty": "advanced",
+      "question": "Which statement best reflects current understanding of HIL index cross-interference?",
+      "options": [
+        "HIL indices can interfere with one another, for example hemolysis can falsely raise the lipemia index and lower the icterus index, so borderline samples need integrated, platform-specific decision rules and expert review.",
+        "HIL indices are independent and never affect each other.",
+        "Icterus always falsely raises the hemolysis index by a fixed percentage.",
+        "A single universal HIL cutoff can safely control all assays and platforms."
+      ],
+      "answerIndex": 0,
+      "explanation": "Studies using patient samples show cross-interference among HIL indices: hemolysis can falsely increase lipemia and decrease icterus, while lipemia can increase icterus and reduce low-level hemolysis, so evaluating each index in isolation can misclassify a sample. Denying cross-interference contradicts this evidence. The claim that icterus always raises hemolysis by a fixed percentage misstates both direction and magnitude, and a universal cutoff is invalid because thresholds are platform- and assay-specific.",
+      "sourceUrls": [
+        "https://www.biochemia-medica.com/en/journal/36/2/10.11613/BM.2026.020708/fullArticle"
+      ],
+      "docIds": [
+        "inst-chemistry-analyzers-hil"
+      ],
+      "tags": [
+        "HIL indices",
+        "cross-interference",
+        "hemolysis",
+        "lipemia",
+        "icterus"
+      ],
+      "verified": true,
+      "verificationNote": "Checked against the Biochemia Medica 2026 cross-interference study (open access); mapped to inst-chemistry-analyzers-hil."
+    },
+    {
+      "id": "q-inst-014",
+      "discipline": "Laboratory Instrumentation & Maintenance",
+      "type": "mcq",
+      "difficulty": "intermediate",
+      "question": "Which autoverification design is most appropriate for managing HIL interference in a chemistry analyzer?",
+      "options": [
+        "Release all results regardless of HIL because autoverification only checks numerical ranges.",
+        "Suppress HIL indices from the report and let clinicians interpret the numbers.",
+        "Use one fixed HIL cutoff for every analyte and platform.",
+        "Hold or flag results when the HIL index exceeds analyte-specific limits, require review or repeat, and document any override."
+      ],
+      "answerIndex": 3,
+      "explanation": "HIL rules should be analyte-specific and integrated with numerical ranges, instrument flags, delta checks, QC status, and clinical context; affected results should be held or reviewed, and overrides documented. Releasing everything regardless of HIL ignores a major source of error. Suppressing the indices hides information needed to judge interference. A fixed cutoff across analytes and platforms is invalid because thresholds vary.",
+      "sourceUrls": [
+        "https://clsi.org/shop/standards/c56/",
+        "https://www.biochemia-medica.com/en/journal/36/2/10.11613/BM.2026.020708/fullArticle"
+      ],
+      "docIds": [
+        "inst-chemistry-analyzers-hil"
+      ],
+      "tags": [
+        "autoverification",
+        "HIL",
+        "decision rules",
+        "middleware"
+      ],
+      "verified": true,
+      "verificationNote": "Checked against CLSI C56 and the Biochemia Medica HIL study; mapped to inst-chemistry-analyzers-hil."
+    },
+    {
+      "id": "q-inst-015",
+      "discipline": "Laboratory Instrumentation & Maintenance",
+      "type": "mcq",
+      "difficulty": "foundational",
+      "question": "Two centrifuges are set to the same RPM, but rotor A has a larger radius than rotor B. Which statement is correct?",
+      "options": [
+        "Both rotors generate the same relative centrifugal force.",
+        "RPM alone determines relative centrifugal force.",
+        "Rotor A generates lower relative centrifugal force because its larger radius reduces speed.",
+        "Rotor A generates higher relative centrifugal force because RCF depends on both radius and RPM."
+      ],
+      "answerIndex": 3,
+      "explanation": "Relative centrifugal force depends on the rotor radius and the square of angular velocity, so at the same RPM a larger radius produces a greater RCF. Assuming both rotors generate the same RCF, or that RPM alone determines RCF, is incorrect because RPM cannot be compared directly across different rotors. The claim that a larger radius reduces RCF reverses the relationship. Protocols should specify RCF (times g) rather than RPM alone.",
+      "sourceUrls": [
+        "https://iris.who.int/bitstream/handle/10665/43835/9789241596350_chapters1-9_eng.pdf"
+      ],
+      "docIds": [
+        "inst-pipettes-balances-centrifuges"
+      ],
+      "tags": [
+        "centrifuge",
+        "RCF",
+        "rpm",
+        "separation"
+      ],
+      "verified": true,
+      "verificationNote": "Checked against the WHO maintenance manual for laboratory equipment; mapped to inst-pipettes-balances-centrifuges."
+    },
+    {
+      "id": "q-inst-016",
+      "discipline": "Laboratory Instrumentation & Maintenance",
+      "type": "mcq",
+      "difficulty": "intermediate",
+      "question": "Synthetic teaching scenario: Quality control shows a gradual negative drift across several chemistry assays. A gravimetric check shows one reagent pipette delivers about 8% less than its nominal volume. What should the laboratory do?",
+      "options": [
+        "Remove the pipette from service, recalibrate or replace it, re-verify performance, assess the impact on results produced since the last passing check, and document the investigation.",
+        "Continue using the pipette because the drift is small and QC is still running.",
+        "Adjust all patient results upward by 8% without investigating.",
+        "Repeat quality control only, and document that the pipette passed."
+      ],
+      "answerIndex": 0,
+      "explanation": "A pipette delivering 8% low is out of tolerance and is a plausible cause of the drift; it should be removed, corrected, and verified, and the laboratory must assess which results may have been affected and whether retesting or communication is needed. Continuing to use it accepts a known equipment fault. Applying a blanket mathematical correction would not fix the root cause, and repeating QC alone does not address the faulty pipette or demonstrate recovery.",
+      "sourceUrls": [
+        "https://www.iso.org/standard/68797.html",
+        "https://iris.who.int/bitstream/handle/10665/43835/9789241596350_chapters1-9_eng.pdf"
+      ],
+      "docIds": [
+        "inst-pipettes-balances-centrifuges"
+      ],
+      "tags": [
+        "pipette",
+        "gravimetric check",
+        "drift",
+        "out-of-tolerance",
+        "impact assessment"
+      ],
+      "verified": true,
+      "verificationNote": "Checked against ISO 8655-2 requirements and the WHO maintenance manual; mapped to inst-pipettes-balances-centrifuges."
+    },
+    {
+      "id": "q-inst-017",
+      "discipline": "Laboratory Instrumentation & Maintenance",
+      "type": "mcq",
+      "difficulty": "intermediate",
+      "question": "A balance used for preparing reagent solutions fails its scheduled check with certified weights. What is the most appropriate response?",
+      "options": [
+        "Re-zero the balance and continue because the check weight may be wrong.",
+        "Quarantine the balance, repeat the check, arrange service if needed, and assess measurements made since the last passing check before returning it to use.",
+        "Adjust the acceptance limit so the check passes.",
+        "Use the balance only for small weights until the next scheduled service."
+      ],
+      "answerIndex": 1,
+      "explanation": "A failed check means the balance's fitness is in doubt; it should be taken out of service, rechecked, serviced if necessary, and any measurements made since the last passing check assessed for impact before use resumes. Re-zeroing dismisses a possible equipment fault. Changing the acceptance limit to make the check pass is unacceptable, and continuing to use an unverified balance for small weights is risky because small weights may be the least reliable measurements.",
+      "sourceUrls": [
+        "https://www.iso.org/standard/15189",
+        "https://iris.who.int/bitstream/handle/10665/43835/9789241596350_chapters1-9_eng.pdf"
+      ],
+      "docIds": [
+        "inst-pipettes-balances-centrifuges"
+      ],
+      "tags": [
+        "balance",
+        "calibration check",
+        "quarantine",
+        "impact assessment"
+      ],
+      "verified": true,
+      "verificationNote": "Checked against ISO 15189:2022 and the WHO maintenance manual; mapped to inst-pipettes-balances-centrifuges."
+    },
+    {
+      "id": "q-inst-018",
+      "discipline": "Laboratory Instrumentation & Maintenance",
+      "type": "mcq",
+      "difficulty": "intermediate",
+      "question": "Synthetic teaching scenario: After a middleware upgrade, creatinine results appear in a new unit that the LIS maps incorrectly, and several results are autoverified. What should the laboratory do first?",
+      "options": [
+        "Wait until the next shift to see whether the problem persists.",
+        "Correct the mapping and revalidate the interface without checking results already released.",
+        "Contain the affected reporting pathway, identify released results, notify the clinical teams, preserve audit trails and message logs, then correct, revalidate, and perform a look-back.",
+        "Delete the affected results from the LIS so they cannot be reported."
+      ],
+      "answerIndex": 2,
+      "explanation": "The first priorities are containment and notification: stop further release through the affected pathway, identify affected patients, tell clinicians, and preserve records; then fix the mapping, revalidate, and audit the impact. Waiting delays action while more results may be released. Correcting the mapping without checking released results skips the patient-impact assessment. Deleting results destroys evidence and violates data-integrity expectations; corrections must be documented and auditable.",
+      "sourceUrls": [
+        "https://clsi.org/shop/standards/auto15/",
+        "https://www.ecfr.gov/on/2026-08-14/title-21/chapter-I/subchapter-A/part-11/subpart-A"
+      ],
+      "docIds": [
+        "inst-lis-middleware-autoverification"
+      ],
+      "tags": [
+        "interface error",
+        "autoverification",
+        "containment",
+        "data integrity",
+        "look-back"
+      ],
+      "verified": true,
+      "verificationNote": "Checked against CLSI AUTO15, the IHE Laboratory Technical Framework, and 21 CFR Part 11 Subpart A; mapped to inst-lis-middleware-autoverification; aligned with LabWatch QC-hold containment principles (LW-QC-001)."
+    },
+    {
+      "id": "q-inst-019",
+      "discipline": "Laboratory Instrumentation & Maintenance",
+      "type": "mcq",
+      "difficulty": "foundational",
+      "question": "Which statement best describes autoverification in the laboratory?",
+      "options": [
+        "Automatic release of results when predefined criteria such as ranges, delta checks, instrument flags, quality-control status, and integrity indices are satisfied, with rules validated and monitored.",
+        "A process that releases all results without review once the analyzer is calibrated.",
+        "A replacement for quality control and manual review.",
+        "A system that only flags critical values and never releases results."
+      ],
+      "answerIndex": 0,
+      "explanation": "Autoverification uses a validated, documented rule set to release results when defined criteria are met; rules can combine numerical ranges, deltas, instrument flags, QC status, HIL, and other checks, and changes require validation and monitoring. Releasing all results after calibration ignores those criteria. Autoverification does not replace QC or human review, and describing it as a flag-only workflow that never releases results misstates its purpose.",
+      "sourceUrls": [
+        "https://clsi.org/shop/standards/auto15/"
+      ],
+      "docIds": [
+        "inst-lis-middleware-autoverification"
+      ],
+      "tags": [
+        "autoverification",
+        "rules",
+        "validation",
+        "LIS",
+        "middleware"
+      ],
+      "verified": true,
+      "verificationNote": "Checked against the CLSI AUTO15 public description; mapped to inst-lis-middleware-autoverification."
+    },
+    {
+      "id": "q-inst-020",
+      "discipline": "Laboratory Instrumentation & Maintenance",
+      "type": "mcq",
+      "difficulty": "intermediate",
+      "question": "Which practice best supports data integrity and auditability for electronic laboratory results?",
+      "options": [
+        "Using shared logins so staff can cover for one another quickly.",
+        "Overwriting incorrect results with corrected values and deleting the original entry.",
+        "Storing all records only on the analyzer's local drive.",
+        "Using unique user accounts, preserving original entries with documented corrections, enabling audit trails, and maintaining backups."
+      ],
+      "answerIndex": 3,
+      "explanation": "Trustworthy electronic records are attributable, secure, recoverable, and traceable; unique accounts, preserved original entries with documented corrections, audit trails, and backups support these goals, consistent with frameworks such as 21 CFR Part 11 and CLSI autoverification guidance. Shared logins remove accountability. Overwriting and deleting the original destroys the audit trail, and storing records only on a local drive exposes them to loss and prevents reliable reconstruction of result pathways.",
+      "sourceUrls": [
+        "https://www.ecfr.gov/on/2026-08-14/title-21/chapter-I/subchapter-A/part-11/subpart-A",
+        "https://clsi.org/shop/standards/auto15/"
+      ],
+      "docIds": [
+        "inst-lis-middleware-autoverification"
+      ],
+      "tags": [
+        "data integrity",
+        "audit trail",
+        "21 CFR Part 11",
+        "access control"
+      ],
+      "verified": true,
+      "verificationNote": "Checked against 21 CFR Part 11 Subpart A and CLSI AUTO15; mapped to inst-lis-middleware-autoverification."
+    }
+  ]
+}

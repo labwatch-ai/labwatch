@@ -1,0 +1,604 @@
+{
+  "version": "1.0",
+  "questions": [
+    {
+      "id": "q-ua-001",
+      "discipline": "Urinalysis & Body Fluids",
+      "type": "mcq",
+      "difficulty": "foundational",
+      "question": "Which reagent-strip pad is most specific for bacteriuria caused by nitrate-reducing gram-negative organisms?",
+      "options": [
+        "Leukocyte esterase",
+        "Nitrite",
+        "Protein",
+        "Blood"
+      ],
+      "answerIndex": 1,
+      "explanation": "Nitrite reflects bacterial reduction of dietary nitrate, usually by gram-negative organisms such as Enterobacterales, and is therefore relatively specific for that group; false negatives occur with short bladder dwell time, low nitrate intake, or organisms lacking nitrate reductase. Leukocyte esterase indicates neutrophilic activity and is not organism-specific. Protein mainly detects albumin and has no direct link to bacteriuria. Blood detects heme and may accompany infection but is nonspecific.",
+      "sourceUrls": [
+        "https://www.aafp.org/afp/2022/0700/office-based-urinalysis",
+        "https://www.ncbi.nlm.nih.gov/books/NBK557685/"
+      ],
+      "docIds": [
+        "ua-physical-chemical-examination"
+      ],
+      "tags": [
+        "nitrite",
+        "dipstick",
+        "bacteriuria",
+        "urinalysis"
+      ],
+      "verified": true,
+      "verificationNote": "Checked against AFP 'Office-Based Urinalysis' and StatPearls 'Urinalysis'; mapped to ua-physical-chemical-examination."
+    },
+    {
+      "id": "q-ua-002",
+      "discipline": "Urinalysis & Body Fluids",
+      "type": "mcq",
+      "difficulty": "foundational",
+      "question": "A patient has a negative urine dipstick for protein. Which condition is the dipstick least able to exclude?",
+      "options": [
+        "Orthostatic albuminuria",
+        "Vaginal contamination of the specimen",
+        "Light-chain (Bence Jones) proteinuria from a plasma cell disorder",
+        "Concentrated urine from dehydration"
+      ],
+      "answerIndex": 2,
+      "explanation": "The protein pad reacts mainly with albumin and is relatively insensitive to immunoglobulin light chains and some other proteins, so a plasma cell disorder can produce significant proteinuria with a negative or trace dipstick. Orthostatic albuminuria is albumin-based and may be detected. Contamination more often produces false-positive findings than a false-negative protein result. Concentration affects semiquantitative pads generally but does not explain the specific blind spot for light chains.",
+      "sourceUrls": [
+        "https://www.aafp.org/afp/2022/0700/office-based-urinalysis",
+        "https://www.ncbi.nlm.nih.gov/books/NBK557685/"
+      ],
+      "docIds": [
+        "ua-physical-chemical-examination"
+      ],
+      "tags": [
+        "proteinuria",
+        "albumin",
+        "light chains",
+        "dipstick limitation"
+      ],
+      "verified": true,
+      "verificationNote": "Checked against AFP 'Office-Based Urinalysis' and StatPearls 'Urinalysis'; mapped to ua-physical-chemical-examination."
+    },
+    {
+      "id": "q-ua-003",
+      "discipline": "Urinalysis & Body Fluids",
+      "type": "mcq",
+      "difficulty": "intermediate",
+      "question": "Synthetic teaching scenario: A patient has high urine specific gravity, low urine output, and rising serum creatinine. What is the best laboratory and clinical next step?",
+      "options": [
+        "Assume dehydration is the only cause and report no further concern.",
+        "Review volume status, contrast, and diuretic exposure, compare urine and serum osmolality where indicated, and repeat urinalysis and sediment; escalate if oliguria or creatinine worsening persists.",
+        "Report a high specific gravity as proof of normal kidney function.",
+        "Dilute the urine sample and repeat the dipstick to lower the specific gravity."
+      ],
+      "answerIndex": 1,
+      "explanation": "High specific gravity indicates concentrated urine but is nonspecific; in oliguria with rising creatinine, prerenal and intrinsic causes must be distinguished, and the laboratory should repeat testing and escalate rather than assume a benign cause. Assuming dehydration may miss evolving kidney injury. A high specific gravity does not prove normal kidney function, and diluting the sample is not a valid way to interpret specific gravity because it alters the specimen.",
+      "sourceUrls": [
+        "https://www.ncbi.nlm.nih.gov/books/NBK557685/",
+        "https://www.aafp.org/afp/2022/0700/office-based-urinalysis"
+      ],
+      "docIds": [
+        "ua-physical-chemical-examination"
+      ],
+      "tags": [
+        "specific gravity",
+        "oliguria",
+        "acute kidney injury",
+        "preanalytical"
+      ],
+      "verified": true,
+      "verificationNote": "Checked against StatPearls 'Urinalysis' and AFP review; mapped to ua-physical-chemical-examination."
+    },
+    {
+      "id": "q-ua-004",
+      "discipline": "Urinalysis & Body Fluids",
+      "type": "mcq",
+      "difficulty": "intermediate",
+      "question": "Synthetic teaching scenario: A patient taking high-dose vitamin C has a dipstick blood result of negative and glucose negative, but microscopy shows red cells. What is the most likely explanation?",
+      "options": [
+        "Myoglobin interference causing a false-positive blood pad",
+        "Bilirubin causing a false-positive blood pad",
+        "Ascorbic acid causing false-negative color development",
+        "Bacterial contamination of the specimen"
+      ],
+      "answerIndex": 2,
+      "explanation": "Ascorbic acid is a reducing agent that can produce false-negative glucose, blood, nitrite, and bilirubin results by interfering with color development, so microscopy is important when the dipstick and clinical picture disagree. Myoglobin would make the blood pad more, not less, positive. Bilirubin does not explain a negative blood pad with red cells on microscopy. Contamination does not account for the negative blood result and would not make red cells disappear from microscopy.",
+      "sourceUrls": [
+        "https://www.aafp.org/afp/2022/0700/office-based-urinalysis",
+        "https://www.ncbi.nlm.nih.gov/books/NBK557685/"
+      ],
+      "docIds": [
+        "ua-dipstick-interferences-qc"
+      ],
+      "tags": [
+        "ascorbic acid",
+        "interference",
+        "dipstick",
+        "hematuria"
+      ],
+      "verified": true,
+      "verificationNote": "Checked against AFP and StatPearls urinalysis reviews; mapped to ua-dipstick-interferences-qc."
+    },
+    {
+      "id": "q-ua-005",
+      "discipline": "Urinalysis & Body Fluids",
+      "type": "mcq",
+      "difficulty": "intermediate",
+      "question": "The automated urinalysis reader fails its quality-control check. What is the most appropriate next action?",
+      "options": [
+        "Hold results from the affected period, investigate by repeating controls and checking strip lot, storage, and calibration, correct the cause, and document recovery before reporting.",
+        "Release patient results because the reader is automated and likely correct.",
+        "Recalibrate and resume reporting without repeating controls.",
+        "Ignore the failure and read the strips visually only."
+      ],
+      "answerIndex": 0,
+      "explanation": "A failed QC check is a stop-and-investigate signal; results from the affected period should be held until the cause is identified and recovery is verified with controls. Assuming automation eliminates error is unsafe. Recalibrating without demonstrating recovery skips the verification step. Reading visually only does not address the failure or establish that visual readings are reliable; the laboratory must investigate and document recovery before release.",
+      "sourceUrls": [
+        "https://webstore.ansi.org/standards/clsi/gp16a3",
+        "https://www.aafp.org/afp/2022/0700/office-based-urinalysis"
+      ],
+      "docIds": [
+        "ua-dipstick-interferences-qc"
+      ],
+      "tags": [
+        "urinalysis QC",
+        "automated reader",
+        "hold",
+        "investigation"
+      ],
+      "verified": true,
+      "verificationNote": "Checked against CLSI GP16-A3 scope and urinalysis reviews; mapped to ua-dipstick-interferences-qc; aligned with LabWatch QC-hold principles (LW-QC-001)."
+    },
+    {
+      "id": "q-ua-006",
+      "discipline": "Urinalysis & Body Fluids",
+      "type": "mcq",
+      "difficulty": "foundational",
+      "question": "Which is a recognized cause of a false-negative urine nitrite result?",
+      "options": [
+        "Vaginal contamination of the specimen",
+        "Short bladder dwell time or an organism that does not reduce nitrate",
+        "A high concentration of leukocytes",
+        "Contamination with skin flora that reduce nitrate"
+      ],
+      "answerIndex": 1,
+      "explanation": "Nitrite detection requires adequate bladder dwell time and a nitrate-reducing organism; a short interval or organisms lacking nitrate reductase can yield a negative result despite infection. Vaginal contamination more often causes false-positive leukocyte esterase or confusing microscopy, not a false-negative nitrite. Leukocytes produce leukocyte esterase, not nitrite. Nitrate-reducing contaminants would tend to make the nitrite result positive, not negative.",
+      "sourceUrls": [
+        "https://www.ncbi.nlm.nih.gov/books/NBK557685/",
+        "https://www.aafp.org/afp/2022/0700/office-based-urinalysis"
+      ],
+      "docIds": [
+        "ua-dipstick-interferences-qc"
+      ],
+      "tags": [
+        "nitrite",
+        "false negative",
+        "urine collection",
+        "bacteriuria"
+      ],
+      "verified": true,
+      "verificationNote": "Checked against StatPearls 'Urinalysis' and AFP review; mapped to ua-dipstick-interferences-qc."
+    },
+    {
+      "id": "q-ua-007",
+      "discipline": "Urinalysis & Body Fluids",
+      "type": "mcq",
+      "difficulty": "intermediate",
+      "question": "Synthetic teaching scenario: Urine is red-brown, the dipstick blood pad is strongly positive, but microscopy shows very few red cells. What is the most appropriate interpretation?",
+      "options": [
+        "This is necessarily glomerular hematuria.",
+        "The dipstick result must be a false positive caused by ascorbic acid.",
+        "The appearance is due to bilirubin, which is not detected by the blood pad.",
+        "The pattern suggests a heme pigment such as myoglobin or hemoglobin in the urine; correlate clinically and confirm the cause."
+      ],
+      "answerIndex": 3,
+      "explanation": "The blood pad detects heme and cannot distinguish intact red cells from free hemoglobin or myoglobin; a strongly positive pad with few red cells suggests hemoglobinuria or myoglobinuria. Glomerular hematuria would usually show red cells or casts on microscopy. Ascorbic acid tends to cause false-negative, not false-positive, blood results. Bilirubin does not produce a positive blood pad and has a different clinical picture.",
+      "sourceUrls": [
+        "https://www.ncbi.nlm.nih.gov/books/NBK557685/",
+        "https://www.aafp.org/afp/2022/0700/office-based-urinalysis"
+      ],
+      "docIds": [
+        "ua-dipstick-interferences-qc"
+      ],
+      "tags": [
+        "heme pigment",
+        "myoglobin",
+        "hemoglobin",
+        "dipstick",
+        "microscopy"
+      ],
+      "verified": true,
+      "verificationNote": "Checked against StatPearls and AFP urinalysis reviews; mapped to ua-dipstick-interferences-qc."
+    },
+    {
+      "id": "q-ua-008",
+      "discipline": "Urinalysis & Body Fluids",
+      "type": "mcq",
+      "difficulty": "foundational",
+      "question": "Which urine sediment finding is most characteristic of acute tubular injury?",
+      "options": [
+        "Hyaline casts",
+        "Red cell casts",
+        "White cell casts",
+        "Muddy brown granular casts"
+      ],
+      "answerIndex": 3,
+      "explanation": "Muddy brown granular casts, often with renal tubular epithelial cells, are associated with acute tubular necrosis or injury. Hyaline casts are nonspecific and can appear with concentration or stasis. Red cell casts point to glomerular bleeding. White cell casts suggest tubulointerstitial inflammation or infection. The casts reflect the underlying process or the cells that degenerate within the tubule.",
+      "sourceUrls": [
+        "https://indianjnephrol.org/diagnostic-utility-of-urine-microscopy-in-kidney-diseases/",
+        "https://www.aafp.org/afp/2022/0700/office-based-urinalysis"
+      ],
+      "docIds": [
+        "ua-microscopic-sediment"
+      ],
+      "tags": [
+        "casts",
+        "acute tubular injury",
+        "sediment",
+        "microscopy"
+      ],
+      "verified": true,
+      "verificationNote": "Checked against the Indian Journal of Nephrology urine microscopy review and AFP urinalysis review; mapped to ua-microscopic-sediment."
+    },
+    {
+      "id": "q-ua-009",
+      "discipline": "Urinalysis & Body Fluids",
+      "type": "mcq",
+      "difficulty": "intermediate",
+      "question": "On urine microscopy, red cells are difficult to distinguish from yeast, droplets, or artifact. Which approach is most appropriate?",
+      "options": [
+        "Report the structures as red cells because they are round.",
+        "Examine under high power and phase contrast, apply a stain or confirmatory preparation as locally validated, repeat on a fresh specimen, and correlate with the dipstick blood result.",
+        "Ignore the structures because microscopy is unreliable.",
+        "Report them as crystals without further examination."
+      ],
+      "answerIndex": 1,
+      "explanation": "Confirmatory microscopy uses high power, phase contrast, staining, and a fresh specimen to distinguish red cells from yeast, droplets, and artifact; correlation with the blood pad adds evidence. Reporting round structures as red cells risks over-calling hematuria. Ignoring them discards potentially important information. Crystals have distinctive morphology and birefringence, and that label is not supported by these round structures.",
+      "sourceUrls": [
+        "https://www.aafp.org/afp/2022/0700/office-based-urinalysis",
+        "https://indianjnephrol.org/diagnostic-utility-of-urine-microscopy-in-kidney-diseases/"
+      ],
+      "docIds": [
+        "ua-microscopic-sediment"
+      ],
+      "tags": [
+        "microscopy",
+        "red cells",
+        "artifact",
+        "confirmation"
+      ],
+      "verified": true,
+      "verificationNote": "Checked against AFP and Indian Journal of Nephrology reviews; mapped to ua-microscopic-sediment."
+    },
+    {
+      "id": "q-ua-010",
+      "discipline": "Urinalysis & Body Fluids",
+      "type": "mcq",
+      "difficulty": "intermediate",
+      "question": "Synthetic teaching scenario: A patient with acute kidney injury has urine sediment showing renal tubular epithelial cells, muddy brown granular casts, and a low specific gravity. Which pattern is most consistent with these findings?",
+      "options": [
+        "Glomerulonephritis",
+        "Prerenal azotemia only",
+        "Acute tubular injury",
+        "Nephrotic syndrome"
+      ],
+      "answerIndex": 2,
+      "explanation": "Renal tubular epithelial cells and muddy brown granular casts, with a low specific gravity suggesting impaired concentrating ability, point to acute tubular injury. Glomerulonephritis more typically produces dysmorphic red cells and red cell casts. A purely prerenal picture would usually show concentrated urine with a bland sediment. Nephrotic syndrome is dominated by heavy proteinuria and fatty casts rather than this tubular pattern.",
+      "sourceUrls": [
+        "https://indianjnephrol.org/diagnostic-utility-of-urine-microscopy-in-kidney-diseases/",
+        "https://www.aafp.org/afp/2022/0700/office-based-urinalysis"
+      ],
+      "docIds": [
+        "ua-microscopic-sediment"
+      ],
+      "tags": [
+        "acute tubular injury",
+        "renal tubular cells",
+        "casts",
+        "pattern recognition"
+      ],
+      "verified": true,
+      "verificationNote": "Checked against the Indian Journal of Nephrology and AFP reviews; mapped to ua-microscopic-sediment."
+    },
+    {
+      "id": "q-ua-011",
+      "discipline": "Urinalysis & Body Fluids",
+      "type": "mcq",
+      "difficulty": "advanced",
+      "question": "Synthetic teaching scenario: A patient with acute kidney injury and a severe metabolic disturbance has numerous calcium oxalate crystals in the urine. Which statement is most appropriate?",
+      "options": [
+        "Calcium oxalate crystals can occur in ethylene glycol toxicity and should prompt urgent clinical review, but they are not diagnostic on their own.",
+        "Calcium oxalate crystals are diagnostic of ethylene glycol poisoning.",
+        "Calcium oxalate crystals are never seen in healthy urine.",
+        "The crystals prove that the kidney injury is due to uric acid stones."
+      ],
+      "answerIndex": 0,
+      "explanation": "Calcium oxalate crystals can appear in healthy urine and in stone disease, but abundant crystals with acute kidney injury and a suggestive toxic or metabolic picture raise concern for ethylene glycol poisoning; the laboratory should report the finding and ensure urgent clinical review without declaring a diagnosis. Calling the crystals diagnostic overstates specificity. They can be seen in healthy concentrated urine, and uric acid stones are associated with uric acid crystals in acidic urine rather than calcium oxalate.",
+      "sourceUrls": [
+        "https://indianjnephrol.org/diagnostic-utility-of-urine-microscopy-in-kidney-diseases/",
+        "https://www.aafp.org/afp/2022/0700/office-based-urinalysis"
+      ],
+      "docIds": [
+        "ua-microscopic-sediment"
+      ],
+      "tags": [
+        "calcium oxalate",
+        "ethylene glycol",
+        "crystals",
+        "acute kidney injury"
+      ],
+      "verified": true,
+      "verificationNote": "Checked against Indian Journal of Nephrology and AFP reviews; mapped to ua-microscopic-sediment; aligned with LabWatch urgent-escalation principles (LW-CRIT-005)."
+    },
+    {
+      "id": "q-ua-012",
+      "discipline": "Urinalysis & Body Fluids",
+      "type": "mcq",
+      "difficulty": "advanced",
+      "question": "A spot urine reports albumin 6 mg/dL and creatinine 100 mg/dL. What is the albumin-to-creatinine ratio, and how should it be interpreted?",
+      "options": [
+        "6 mg/g; normal",
+        "60 mg/g; consistent with increased albuminuria and requiring confirmation",
+        "600 mg/g; nephrotic range",
+        "16.7 mg/g; normal"
+      ],
+      "answerIndex": 1,
+      "explanation": "When both values are in mg/dL, ACR in mg/g = (urine albumin divided by urine creatinine) x 1000 = (6 divided by 100) x 1000 = 60 mg/g. A value above the normal range of roughly 30 mg/g or less indicates increased albuminuria and should be confirmed on repeat testing because transient elevations are common. The 6 mg/g option omits the unit conversion; 600 mg/g would correspond to 60 mg/dL albumin; 16.7 mg/g inverts the calculation and is not ACR.",
+      "sourceUrls": [
+        "https://kdigo.org/wp-content/uploads/2024/03/KDIGO-2024-CKD-Guideline.pdf",
+        "https://www.niddk.nih.gov/health-information/kidney-disease/chronic-kidney-disease-ckd/tests-diagnosis"
+      ],
+      "docIds": [
+        "ua-renal-disease-patterns"
+      ],
+      "tags": [
+        "albumin-to-creatinine ratio",
+        "calculation",
+        "albuminuria",
+        "kidney disease"
+      ],
+      "verified": true,
+      "verificationNote": "Arithmetic and unit conversion verified; interpretation checked against KDIGO 2024 CKD guideline and NIDDK CKD testing page; mapped to ua-renal-disease-patterns."
+    },
+    {
+      "id": "q-ua-013",
+      "discipline": "Urinalysis & Body Fluids",
+      "type": "mcq",
+      "difficulty": "intermediate",
+      "question": "Synthetic teaching scenario: A patient with diabetes has a dipstick protein of trace, an albumin-to-creatinine ratio of 450 mg/g, and an eGFR of 42 mL/min/1.73 m2 on repeat testing. Which interpretation is most appropriate?",
+      "options": [
+        "The trace dipstick excludes clinically important proteinuria.",
+        "The ACR is normal because it is below 500 mg/g.",
+        "The quantitative ACR shows significant albuminuria that the dipstick underestimated, and it should be interpreted together with the reduced eGFR and confirmed trend.",
+        "Only eGFR matters; the urine result can be ignored."
+      ],
+      "answerIndex": 2,
+      "explanation": "The dipstick is an albumin-oriented semiquantitative screen that can understate albuminuria, whereas the quantitative ACR demonstrates persistent albuminuria; paired with reduced eGFR, it provides complementary information for kidney-disease assessment and monitoring. A trace dipstick does not exclude significant albuminuria, and there is no rule that an ACR below 500 mg/g is normal; 450 mg/g is elevated. Ignoring the urine result discards a key marker that informs risk and monitoring.",
+      "sourceUrls": [
+        "https://kdigo.org/wp-content/uploads/2024/03/KDIGO-2024-CKD-Guideline.pdf",
+        "https://www.niddk.nih.gov/health-information/kidney-disease/chronic-kidney-disease-ckd/tests-diagnosis"
+      ],
+      "docIds": [
+        "ua-renal-disease-patterns"
+      ],
+      "tags": [
+        "albuminuria",
+        "ACR",
+        "diabetes",
+        "eGFR"
+      ],
+      "verified": true,
+      "verificationNote": "Checked against KDIGO 2024 CKD guideline and NIDDK CKD testing page; mapped to ua-renal-disease-patterns."
+    },
+    {
+      "id": "q-ua-014",
+      "discipline": "Urinalysis & Body Fluids",
+      "type": "mcq",
+      "difficulty": "intermediate",
+      "question": "Synthetic teaching scenario: An adolescent has 1+ protein on a random afternoon urinalysis after vigorous exercise, with no other urinary abnormalities. What is the most appropriate next step?",
+      "options": [
+        "Diagnose persistent proteinuria and refer immediately for kidney biopsy.",
+        "Ignore the result entirely because the patient is young.",
+        "Repeat the dipstick only after six months.",
+        "Repeat testing on a first-morning specimen, ideally with a quantitative albumin-to-creatinine ratio, and interpret in clinical context before labeling the proteinuria persistent."
+      ],
+      "answerIndex": 3,
+      "explanation": "Transient or orthostatic proteinuria can follow exercise or posture, and a first-morning repeat with a quantitative ratio helps determine whether the finding is persistent before further work-up. Escalating to biopsy on a single potentially transient result is premature. Ignoring the result may miss persistent disease, and waiting six months delays assessment. Confirmation and trend matter more than one random specimen.",
+      "sourceUrls": [
+        "https://www.aafp.org/afp/2022/0700/office-based-urinalysis",
+        "https://kdigo.org/wp-content/uploads/2024/03/KDIGO-2024-CKD-Guideline.pdf"
+      ],
+      "docIds": [
+        "ua-renal-disease-patterns"
+      ],
+      "tags": [
+        "proteinuria",
+        "transient",
+        "first-morning",
+        "confirmation"
+      ],
+      "verified": true,
+      "verificationNote": "Checked against AFP review and KDIGO 2024 CKD guideline; mapped to ua-renal-disease-patterns."
+    },
+    {
+      "id": "q-ua-015",
+      "discipline": "Urinalysis & Body Fluids",
+      "type": "mcq",
+      "difficulty": "foundational",
+      "question": "An ascitic fluid sample has a serum-ascites albumin gradient (SAAG) of 1.3 g/dL. Which interpretation is most consistent with this result?",
+      "options": [
+        "Portal hypertension is a likely driver of the ascites",
+        "The ascites is definitely malignant",
+        "The result excludes cirrhosis",
+        "The gradient is too low to be clinically useful"
+      ],
+      "answerIndex": 0,
+      "explanation": "A SAAG at or above 1.1 g/dL suggests portal hypertension, for example cirrhosis, heart failure, or portal vein thrombosis. A lower gradient suggests non-portal causes such as peritoneal carcinomatosis, tuberculosis, or pancreatitis. The gradient is a physiologic classifier, not a tissue diagnosis, so a high value does not exclude cirrhosis or prove malignancy. A value of 1.3 g/dL is above the commonly used 1.1 g/dL threshold, although local thresholds should be verified.",
+      "sourceUrls": [
+        "https://www.ncbi.nlm.nih.gov/books/NBK435998/"
+      ],
+      "docIds": [
+        "ua-body-fluids-cell-counts"
+      ],
+      "tags": [
+        "ascites",
+        "SAAG",
+        "portal hypertension",
+        "body fluids"
+      ],
+      "verified": true,
+      "verificationNote": "Checked against StatPearls 'Paracentesis' (SAAG interpretation); mapped to ua-body-fluids-cell-counts."
+    },
+    {
+      "id": "q-ua-016",
+      "discipline": "Urinalysis & Body Fluids",
+      "type": "mcq",
+      "difficulty": "intermediate",
+      "question": "A pleural fluid sample has a pleural/serum protein ratio of 0.7, a pleural/serum LDH ratio of 0.5, and a pleural LDH of 0.4 times the upper limit of normal for serum. How should the fluid be classified using Light's criteria?",
+      "options": [
+        "Exudate, because the protein ratio exceeds 0.5",
+        "Transudate, because only one criterion is abnormal",
+        "Transudate, because the LDH ratio is below 0.6",
+        "Indeterminate, because the criteria conflict"
+      ],
+      "answerIndex": 0,
+      "explanation": "Light's criteria classify a pleural fluid as an exudate if any one of the following is met: pleural/serum protein above 0.5, pleural/serum LDH above 0.6, or pleural LDH above two-thirds the serum upper limit of normal. Here the protein ratio of 0.7 alone qualifies the fluid as an exudate. More than one abnormal criterion is not required, so the transudate and indeterminate options are incorrect. Clinical correlation remains important because Light's criteria can misclassify some transudates.",
+      "sourceUrls": [
+        "https://thorax.bmj.com/content/78/11/1143"
+      ],
+      "docIds": [
+        "ua-body-fluids-cell-counts"
+      ],
+      "tags": [
+        "pleural effusion",
+        "Light's criteria",
+        "exudate",
+        "transudate"
+      ],
+      "verified": true,
+      "verificationNote": "Checked against the BTS Guideline for Pleural Disease (Light's criteria); mapped to ua-body-fluids-cell-counts."
+    },
+    {
+      "id": "q-ua-017",
+      "discipline": "Urinalysis & Body Fluids",
+      "type": "mcq",
+      "difficulty": "advanced",
+      "question": "Synthetic teaching scenario: A hot, swollen knee is aspirated. The synovial white cell count is 60,000/microliter with 88% neutrophils, and no urate crystals are seen. What is the most appropriate laboratory action?",
+      "options": [
+        "Report the fluid as non-inflammatory because no crystals were seen.",
+        "Report the fluid as gout and do not send microbiology.",
+        "Ensure Gram stain and culture are performed and communicated urgently, and report the critical findings while recognizing that septic arthritis must be excluded.",
+        "Discard the specimen because the white cell count is too high to be meaningful."
+      ],
+      "answerIndex": 2,
+      "explanation": "A markedly elevated synovial white cell count with neutrophil predominance is a critical finding that raises concern for septic arthritis; Gram stain and culture are essential and should be communicated promptly. The high cell count is inflammatory even without crystals. Absence of crystals does not exclude crystal disease or infection, and gout does not explain a fluid this inflammatory without correlation. A count of this magnitude is highly meaningful, so discarding the specimen is unjustified.",
+      "sourceUrls": [
+        "https://www.ncbi.nlm.nih.gov/books/NBK537114/"
+      ],
+      "docIds": [
+        "ua-body-fluids-cell-counts"
+      ],
+      "tags": [
+        "synovial fluid",
+        "septic arthritis",
+        "cell count",
+        "critical result"
+      ],
+      "verified": true,
+      "verificationNote": "Checked against StatPearls 'Synovial Fluid Analysis'; mapped to ua-body-fluids-cell-counts; aligned with LabWatch critical-result communication principles (LW-CRIT-005)."
+    },
+    {
+      "id": "q-ua-018",
+      "discipline": "Urinalysis & Body Fluids",
+      "type": "mcq",
+      "difficulty": "foundational",
+      "question": "A urine pregnancy test is positive. What does this result establish?",
+      "options": [
+        "That the pregnancy is intrauterine",
+        "That the pregnancy is viable",
+        "That the patient has an ectopic pregnancy",
+        "That hCG is present; the location and viability of a pregnancy are not determined by the test"
+      ],
+      "answerIndex": 3,
+      "explanation": "Qualitative urine tests detect hCG, which is produced by trophoblastic tissue; a positive result does not establish whether the pregnancy is intrauterine, ectopic, or viable. Each of the other options claims information the test cannot provide and requires clinical evaluation, imaging, and/or quantitative hCG testing. The laboratory should report the result with its limitations rather than implying a diagnosis.",
+      "sourceUrls": [
+        "https://pubmed.ncbi.nlm.nih.gov/30422545/",
+        "https://webstore.ansi.org/standards/clsi/gp16a3"
+      ],
+      "docIds": [
+        "ua-pregnancy-poc-qc"
+      ],
+      "tags": [
+        "pregnancy test",
+        "hCG",
+        "interpretation",
+        "limitations"
+      ],
+      "verified": true,
+      "verificationNote": "Checked against StatPearls 'Human Chorionic Gonadotropin' and CLSI GP16-A3; mapped to ua-pregnancy-poc-qc."
+    },
+    {
+      "id": "q-ua-019",
+      "discipline": "Urinalysis & Body Fluids",
+      "type": "mcq",
+      "difficulty": "advanced",
+      "question": "Synthetic teaching scenario: A patient with a missed period and abdominal discomfort has a negative point-of-care urine hCG, but a serum hCG is elevated. What should the laboratory do?",
+      "options": [
+        "Report the urine result as definitive and disregard the serum result.",
+        "Tell the clinical team the serum result is a false positive.",
+        "Wait one week and repeat only the urine test without communicating.",
+        "Investigate the discordance: consider early pregnancy, dilute urine, or the hook effect; repeat with dilution or quantitative serum testing and communicate the limitation to the clinical team."
+      ],
+      "answerIndex": 3,
+      "explanation": "Urine hCG can be falsely negative with early pregnancy, dilute urine, or the hook effect at very high hCG concentrations; the laboratory should investigate, consider dilution or quantitative testing, and communicate the discrepancy. Disregarding the more sensitive serum result or declaring it a false positive is unjustified. Waiting a week to repeat only the urine test delays evaluation in a patient with symptoms and fails to communicate a potentially urgent discordance.",
+      "sourceUrls": [
+        "https://pubmed.ncbi.nlm.nih.gov/30422545/",
+        "https://webstore.ansi.org/standards/clsi/gp16a3"
+      ],
+      "docIds": [
+        "ua-pregnancy-poc-qc"
+      ],
+      "tags": [
+        "hCG discordance",
+        "false negative",
+        "hook effect",
+        "communication",
+        "safety"
+      ],
+      "verified": true,
+      "verificationNote": "Checked against StatPearls hCG and CLSI GP16-A3; mapped to ua-pregnancy-poc-qc; aligned with LabWatch critical-result communication principles (LW-CRIT-005)."
+    },
+    {
+      "id": "q-ua-020",
+      "discipline": "Urinalysis & Body Fluids",
+      "type": "mcq",
+      "difficulty": "intermediate",
+      "question": "A point-of-care hCG device fails its external quality-control check. What should the operator do?",
+      "options": [
+        "Hold results from the affected period, repeat the control with fresh material, check storage and expiry, and investigate before releasing results; escalate if results were already reported.",
+        "Continue testing and add a comment that controls failed.",
+        "Release results because the device has internal controls.",
+        "Reset the device and resume testing without repeating controls."
+      ],
+      "answerIndex": 0,
+      "explanation": "A failed control means the testing system is not verified; results from the affected period must be held while the cause is investigated and recovery is documented with passing controls. Releasing results with a comment still reports unverified results. Internal controls reduce but do not eliminate the need for external checks. Resetting the device and resuming without repeating controls skips the evidence needed to show that performance has recovered.",
+      "sourceUrls": [
+        "https://www.cdc.gov/lab-quality/php/iqcp/index.html",
+        "https://webstore.ansi.org/standards/clsi/gp16a3"
+      ],
+      "docIds": [
+        "ua-pregnancy-poc-qc"
+      ],
+      "tags": [
+        "point-of-care testing",
+        "quality control",
+        "hCG",
+        "hold"
+      ],
+      "verified": true,
+      "verificationNote": "Checked against CDC IQCP guidance and CLSI GP16-A3; mapped to ua-pregnancy-poc-qc; aligned with LabWatch QC-hold principles (LW-QC-001)."
+    }
+  ]
+}

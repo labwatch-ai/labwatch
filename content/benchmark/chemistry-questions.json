@@ -1,0 +1,616 @@
+{
+  "version": "1.0",
+  "questions": [
+    {
+      "id": "q-chem-001",
+      "discipline": "Clinical Chemistry & Endocrinology",
+      "type": "mcq",
+      "difficulty": "foundational",
+      "question": "Which collection tube is least appropriate for a routine serum chemistry panel because its additive chelates calcium and magnesium?",
+      "options": [
+        "Serum separator tube",
+        "EDTA tube",
+        "Lithium heparin tube",
+        "Plain serum tube"
+      ],
+      "answerIndex": 1,
+      "explanation": "EDTA anticoagulates by chelating calcium and magnesium, so it can lower those analytes and contaminate chemistry results through additive carryover. Serum separator and plain serum tubes are designed for serum chemistry, and lithium heparin plasma is acceptable for many chemistry assays. Citrate also binds calcium, but it is intended for coagulation testing and is not the tube described here.",
+      "sourceUrls": [
+        "https://clsi.org/resources/insights-blog/order-of-blood-draw-tubes-and-additives/",
+        "https://www.ouh.nhs.uk/immunology"
+      ],
+      "docIds": [
+        "chem-preanalytical-analytical-qc",
+        "phleb-order-of-draw"
+      ],
+      "tags": [
+        "specimen-collection",
+        "edta",
+        "additives",
+        "recall",
+        "preanalytical"
+      ],
+      "verified": true,
+      "verificationNote": "Additive roles and EDTA chelation checked against CLSI order-of-draw guidance and OUH sample-acceptance criteria; aligns with both chemistry and phlebotomy docs."
+    },
+    {
+      "id": "q-chem-002",
+      "discipline": "Clinical Chemistry & Endocrinology",
+      "type": "mcq",
+      "difficulty": "foundational",
+      "question": "Which analyte is most likely to be spuriously elevated by in vitro hemolysis?",
+      "options": [
+        "Sodium",
+        "Chloride",
+        "Glucose",
+        "Potassium"
+      ],
+      "answerIndex": 3,
+      "explanation": "Red cells contain high concentrations of potassium, LDH, AST, phosphate and magnesium, so hemolysis releases these into the plasma or serum and raises the measured potassium. Sodium and chloride are much less affected by hemolysis. Glucose tends to fall with delayed processing because cells continue to metabolize it, rather than rising.",
+      "sourceUrls": [
+        "https://www.ouh.nhs.uk/immunology",
+        "https://www.who.int/publications/i/item/9789241599221"
+      ],
+      "docIds": [
+        "chem-preanalytical-analytical-qc"
+      ],
+      "tags": [
+        "hemolysis",
+        "potassium",
+        "interference",
+        "error-sources",
+        "recall"
+      ],
+      "verified": true,
+      "verificationNote": "Hemolysis-sensitive analytes and sample-rejection principles checked against OUH acceptance criteria and WHO phlebotomy guidance; aligns with chem-preanalytical-analytical-qc."
+    },
+    {
+      "id": "q-chem-003",
+      "discipline": "Clinical Chemistry & Endocrinology",
+      "type": "mcq",
+      "difficulty": "foundational",
+      "question": "A serum electrolyte panel reports sodium 140 mmol/L, chloride 104 mmol/L and bicarbonate 24 mmol/L. Using the anion gap formula that excludes potassium, what is the anion gap?",
+      "options": [
+        "12 mmol/L",
+        "8 mmol/L",
+        "16 mmol/L",
+        "60 mmol/L"
+      ],
+      "answerIndex": 0,
+      "explanation": "The anion gap excluding potassium is sodium minus the sum of chloride and bicarbonate: 140 minus (104 + 24) = 12 mmol/L. A value of 16 would result if potassium were included, 60 comes from incorrectly adding bicarbonate instead of subtracting it, and 8 does not follow from the formula. The calculation is a guide; the laboratory should state the formula used and interpret it with albumin and the clinical picture.",
+      "sourceUrls": [
+        "https://medlineplus.gov/lab-tests/electrolyte-panel/",
+        "https://www.testing.com/tests/basic-metabolic-panel-bmp/"
+      ],
+      "docIds": [
+        "chem-electrolytes-acid-base"
+      ],
+      "tags": [
+        "electrolytes",
+        "anion-gap",
+        "calculation",
+        "interpretation"
+      ],
+      "verified": true,
+      "verificationNote": "Anion gap arithmetic independently verified (140 - 128 = 12) and checked against MedlinePlus electrolyte panel and Testing.com BMP; aligns with chem-electrolytes-acid-base."
+    },
+    {
+      "id": "q-chem-004",
+      "discipline": "Clinical Chemistry & Endocrinology",
+      "type": "mcq",
+      "difficulty": "intermediate",
+      "question": "A blood gas and electrolyte panel show pH 7.28, pCO2 30 mmHg, bicarbonate 14 mmol/L, sodium 138 mmol/L and chloride 100 mmol/L. Which best describes the acid-base pattern?",
+      "options": [
+        "Normal-anion-gap metabolic acidosis",
+        "Metabolic alkalosis",
+        "High-anion-gap metabolic acidosis with respiratory compensation",
+        "Respiratory acidosis"
+      ],
+      "answerIndex": 2,
+      "explanation": "The anion gap is 138 minus (100 + 14) = 24 mmol/L, which is raised. The low pH with a low bicarbonate indicates metabolic acidosis, and the pCO2 of 30 mmHg is appropriately lowered (expected roughly 29 mmHg from 1.5 x 14 + 8). A normal-anion-gap acidosis would have a gap near 8 to 12 mmol/L; metabolic alkalosis would show a high pH and bicarbonate; respiratory acidosis would show a high pCO2. The calculation is an approximation and should be read with the clinical context.",
+      "sourceUrls": [
+        "https://medlineplus.gov/lab-tests/arterial-blood-gas-abg-test/",
+        "https://medlineplus.gov/lab-tests/electrolyte-panel/"
+      ],
+      "docIds": [
+        "chem-electrolytes-acid-base"
+      ],
+      "tags": [
+        "acid-base",
+        "anion-gap",
+        "blood-gas",
+        "calculation",
+        "interpretation"
+      ],
+      "verified": true,
+      "verificationNote": "Anion gap, pH/pCO2/HCO3 interpretation and Winter approximation independently checked; sources MedlinePlus ABG and electrolyte panel; aligns with chem-electrolytes-acid-base."
+    },
+    {
+      "id": "q-chem-005",
+      "discipline": "Clinical Chemistry & Endocrinology",
+      "type": "mcq",
+      "difficulty": "foundational",
+      "question": "Which test is the most appropriate first-line screening test for primary thyroid dysfunction?",
+      "options": [
+        "Free triiodothyronine",
+        "Thyroglobulin",
+        "Thyroid peroxidase antibody",
+        "Thyroid-stimulating hormone (TSH)"
+      ],
+      "answerIndex": 3,
+      "explanation": "TSH is the most sensitive first-line test for primary thyroid dysfunction because it responds logarithmically to small changes in free thyroxine through negative feedback. Free thyroxine is interpreted alongside TSH, and free triiodothyronine is useful in selected situations such as suspected triiodothyronine toxicosis. Thyroglobulin is used in monitoring differentiated thyroid cancer rather than screening, and thyroid peroxidase antibodies support the diagnosis of autoimmune thyroid disease rather than serving as the initial screen.",
+      "sourceUrls": [
+        "https://www.testing.com/tests/thyroid-stimulating-hormone-tsh/",
+        "https://www.thyroid.org/thyroid-function-tests/"
+      ],
+      "docIds": [
+        "chem-thyroid-endocrine"
+      ],
+      "tags": [
+        "thyroid",
+        "tsh",
+        "recall",
+        "screening"
+      ],
+      "verified": true,
+      "verificationNote": "First-line TSH role checked against Testing.com TSH and American Thyroid Association thyroid function tests; aligns with chem-thyroid-endocrine."
+    },
+    {
+      "id": "q-chem-006",
+      "discipline": "Clinical Chemistry & Endocrinology",
+      "type": "mcq",
+      "difficulty": "foundational",
+      "question": "Which analyte best estimates average blood glucose over the preceding two to three months?",
+      "options": [
+        "Fasting plasma glucose",
+        "Hemoglobin A1c",
+        "Two-hour oral glucose tolerance test value",
+        "Random plasma glucose"
+      ],
+      "answerIndex": 1,
+      "explanation": "Hemoglobin A1c reflects non-enzymatic glycation of hemoglobin and correlates with average glucose over the red cell lifespan, weighted toward the most recent weeks. Fasting glucose, a two-hour oral glucose tolerance test value and a random glucose are point-in-time measurements. HbA1c is not a measure of short-term variability and can be distorted by hemoglobin variants, anemia, transfusion and other conditions affecting red cell turnover.",
+      "sourceUrls": [
+        "https://www.testing.com/tests/hemoglobin-a1c/",
+        "https://www.niddk.nih.gov/health-information/diabetes/overview/tests-diagnosis"
+      ],
+      "docIds": [
+        "chem-glucose-diabetes"
+      ],
+      "tags": [
+        "hba1c",
+        "glucose",
+        "recall",
+        "diabetes"
+      ],
+      "verified": true,
+      "verificationNote": "Checked against Testing.com HbA1c and NIDDK diabetes testing guidance; aligns with chem-glucose-diabetes."
+    },
+    {
+      "id": "q-chem-007",
+      "discipline": "Clinical Chemistry & Endocrinology",
+      "type": "mcq",
+      "difficulty": "intermediate",
+      "question": "A blood gas shows pH 7.50, pCO2 30 mmHg and bicarbonate 24 mmol/L. Which primary acid-base disturbance is most likely?",
+      "options": [
+        "Metabolic alkalosis",
+        "Metabolic acidosis",
+        "Respiratory alkalosis",
+        "Respiratory acidosis"
+      ],
+      "answerIndex": 2,
+      "explanation": "The pH is alkalemic, the pCO2 is low and the bicarbonate is near the reference interval, which is the pattern of respiratory alkalosis; in an acute disturbance the bicarbonate has little time to change. Metabolic alkalosis would raise bicarbonate, metabolic acidosis would lower pH and bicarbonate, and respiratory acidosis would raise pCO2. Compensation and the clinical setting should be checked before final interpretation.",
+      "sourceUrls": [
+        "https://medlineplus.gov/lab-tests/arterial-blood-gas-abg-test/"
+      ],
+      "docIds": [
+        "chem-electrolytes-acid-base"
+      ],
+      "tags": [
+        "acid-base",
+        "blood-gas",
+        "interpretation",
+        "respiratory-alkalosis"
+      ],
+      "verified": true,
+      "verificationNote": "Acid-base pattern checked against MedlinePlus ABG; aligns with chem-electrolytes-acid-base."
+    },
+    {
+      "id": "q-chem-008",
+      "discipline": "Clinical Chemistry & Endocrinology",
+      "type": "mcq",
+      "difficulty": "intermediate",
+      "question": "A 68-year-old adult (synthetic case) has sodium 121 mmol/L, potassium 3.2 mmol/L, chloride 88 mmol/L, bicarbonate 24 mmol/L, glucose 6.0 mmol/L and urea 4.0 mmol/L. Measured osmolality is 258 mosmol/kg and the calculated value is 252 mosmol/kg. Which best describes the sodium disturbance?",
+      "options": [
+        "Hypotonic hyponatremia with a small osmolal gap",
+        "Hypertonic hyponatremia due to hyperglycemia",
+        "Pseudohyponatremia from marked hyperlipidemia",
+        "Normal serum sodium with laboratory error"
+      ],
+      "answerIndex": 0,
+      "explanation": "The anion gap is about 9 mmol/L and the sodium is low with a low measured osmolality, consistent with hypotonic hyponatremia. The osmolal gap is about 6 mosmol/kg, which does not suggest a large unmeasured osmole. Glucose is not raised, so hypertonic hyponatremia due to hyperglycemia is not supported. Pseudohyponatremia from hyperlipidemia or hyperproteinemia typically has a normal measured osmolality, and the sodium is not normal.",
+      "sourceUrls": [
+        "https://medlineplus.gov/lab-tests/electrolyte-panel/",
+        "https://www.testing.com/tests/basic-metabolic-panel-bmp/"
+      ],
+      "docIds": [
+        "chem-electrolytes-acid-base"
+      ],
+      "tags": [
+        "hyponatremia",
+        "osmolality",
+        "interpretation",
+        "synthetic-case"
+      ],
+      "verified": true,
+      "verificationNote": "Calculated osmolality (2 x 121 + 6 + 4 = 252) and osmolar gap independently verified; interpretation checked against MedlinePlus electrolyte panel and Testing.com BMP; synthetic vignette."
+    },
+    {
+      "id": "q-chem-009",
+      "discipline": "Clinical Chemistry & Endocrinology",
+      "type": "mcq",
+      "difficulty": "intermediate",
+      "question": "A serum sample from a patient with very high triglycerides gives sodium 118 mmol/L by an indirect ion-selective method. A direct ion-selective method on the same sample gives 136 mmol/L. Which is the most likely explanation?",
+      "options": [
+        "True hyponatremia caused by water overload",
+        "Pseudohyponatremia due to hyperlipidemia affecting the indirect method",
+        "Hypertonic hyponatremia from hyperglycemia",
+        "EDTA contamination of the sample"
+      ],
+      "answerIndex": 1,
+      "explanation": "Indirect ion-selective methods measure sodium in a diluted sample and can be falsely lowered when lipids or proteins displace plasma water, producing pseudohyponatremia. Direct ion-selective methods are less affected, so the normal result on the direct method supports the artifact. True hyponatremia would agree across methods; hypertonic hyponatremia requires a raised effective osmole such as glucose; EDTA contamination affects potassium, calcium and magnesium rather than producing this pattern.",
+      "sourceUrls": [
+        "https://medlineplus.gov/lab-tests/electrolyte-panel/",
+        "https://www.testing.com/tests/basic-metabolic-panel-bmp/"
+      ],
+      "docIds": [
+        "chem-electrolytes-acid-base"
+      ],
+      "tags": [
+        "pseudohyponatremia",
+        "hyperlipidemia",
+        "interference",
+        "error-sources",
+        "synthetic-case"
+      ],
+      "verified": true,
+      "verificationNote": "Indirect versus direct ISE effect checked against MedlinePlus electrolyte panel and Testing.com BMP; aligns with chem-electrolytes-acid-base; synthetic vignette."
+    },
+    {
+      "id": "q-chem-010",
+      "discipline": "Clinical Chemistry & Endocrinology",
+      "type": "mcq",
+      "difficulty": "foundational",
+      "question": "A chemistry run shows the low-level control more than 3 standard deviations above its mean, while the normal-level control is within limits. No cause has been identified. What should happen next?",
+      "options": [
+        "Release patient results because the normal-level control passed",
+        "Repeat only the low-level control until it passes, then release",
+        "Hold patient results from the run and investigate the rejection before reporting",
+        "Recalibrate and immediately release all results without further QC"
+      ],
+      "answerIndex": 2,
+      "explanation": "A single control more than 3 standard deviations from its mean is a 1-3s rule violation and is commonly used as a rejection rule. The run should be held and investigated, including control handling, analyzer conditions, recent maintenance and QC history. A passing normal-level control does not cancel the rejection; repeating only the failing level until it passes is not recovery; recalibrating without verification does not establish that the run is acceptable.",
+      "sourceUrls": [
+        "https://www.cdc.gov/lab-quality/php/iqcp/"
+      ],
+      "docIds": [
+        "chem-preanalytical-analytical-qc"
+      ],
+      "tags": [
+        "quality-control",
+        "westgard",
+        "rejection",
+        "qa",
+        "error-sources"
+      ],
+      "verified": true,
+      "verificationNote": "QC rejection and containment principles checked against CDC IQCP and the LabWatch QC teaching docs; aligns with chem-preanalytical-analytical-qc."
+    },
+    {
+      "id": "q-chem-011",
+      "discipline": "Clinical Chemistry & Endocrinology",
+      "type": "mcq",
+      "difficulty": "intermediate",
+      "question": "Two eGFR results three months apart are 48 and 46 mL/min/1.73 m2, and urine albumin-to-creatinine ratio is 45 mg/g on both occasions. Which best describes these findings?",
+      "options": [
+        "Acute kidney injury",
+        "Normal kidney function for age",
+        "Nephrotic-range proteinuria",
+        "A persistent reduction in eGFR with moderately increased albuminuria that is consistent with chronic kidney disease if confirmed and clinically correlated"
+      ],
+      "answerIndex": 3,
+      "explanation": "An eGFR in the 45 to 59 range with an albumin-to-creatinine ratio in the 30 to 300 mg/g range, persisting over at least three months, fits the pattern of chronic kidney disease with moderately increased albuminuria. Acute kidney injury requires a rapid change rather than stable values; the findings are not normal; and nephrotic-range proteinuria corresponds to much higher albumin excretion. The laboratory should ensure the equation and units are correct and leave diagnosis and monitoring decisions to the clinical team.",
+      "sourceUrls": [
+        "https://medlineplus.gov/lab-tests/estimated-glomerular-filtration-rate-egfr-and-gfr-tests/",
+        "https://www.niddk.nih.gov/health-information/kidney-disease/chronic-kidney-disease-ckd/tests-diagnosis"
+      ],
+      "docIds": [
+        "chem-renal-function"
+      ],
+      "tags": [
+        "egfr",
+        "albuminuria",
+        "ckd",
+        "interpretation",
+        "synthetic-case"
+      ],
+      "verified": true,
+      "verificationNote": "eGFR/albuminuria interpretation checked against MedlinePlus eGFR and NIDDK CKD testing; persistence and clinical-correlation caveats align with chem-renal-function; synthetic values."
+    },
+    {
+      "id": "q-chem-012",
+      "discipline": "Clinical Chemistry & Endocrinology",
+      "type": "mcq",
+      "difficulty": "intermediate",
+      "question": "A muscular 28-year-old adult (synthetic case) with a high-protein diet has creatinine 118 micromol/L and eGFR 62 mL/min/1.73 m2; cystatin C is within the reference interval. Which is the best interpretation?",
+      "options": [
+        "High muscle mass may make creatinine-based eGFR underestimate true filtration; cystatin C can help clarify",
+        "Chronic kidney disease is confirmed by the eGFR",
+        "Acute kidney injury is present",
+        "Cystatin C is always more accurate than creatinine in every patient"
+      ],
+      "answerIndex": 0,
+      "explanation": "Creatinine depends on muscle mass, diet and tubular secretion, so a muscular younger adult with a high protein intake can have a higher creatinine and a lower creatinine-based eGFR than their true filtration. Cystatin C is less muscle-dependent and is within the interval here, which supports that interpretation. Chronic kidney disease requires persistence and clinical context; acute kidney injury requires an acute change; and cystatin C has its own determinants, including thyroid function, corticosteroids, inflammation and adiposity, so it is not always superior.",
+      "sourceUrls": [
+        "https://www.testing.com/tests/cystatin-c/",
+        "https://medlineplus.gov/lab-tests/estimated-glomerular-filtration-rate-egfr-and-gfr-tests/"
+      ],
+      "docIds": [
+        "chem-renal-function"
+      ],
+      "tags": [
+        "creatinine",
+        "cystatin-c",
+        "muscle-mass",
+        "interpretation",
+        "synthetic-case"
+      ],
+      "verified": true,
+      "verificationNote": "Creatinine and cystatin C determinants checked against Testing.com cystatin C and MedlinePlus eGFR; aligns with chem-renal-function; synthetic vignette."
+    },
+    {
+      "id": "q-chem-013",
+      "discipline": "Clinical Chemistry & Endocrinology",
+      "type": "mcq",
+      "difficulty": "intermediate",
+      "question": "A liver panel shows ALT 620 U/L, AST 310 U/L, ALP 210 U/L and GGT 260 U/L. If the upper reference limits are 40 U/L for ALT and 120 U/L for ALP, what is the R factor and which pattern does it indicate?",
+      "options": [
+        "Approximately 1.8; cholestatic pattern",
+        "Approximately 3.1; mixed pattern",
+        "Approximately 9; hepatocellular pattern",
+        "Approximately 15.5; hepatocellular pattern"
+      ],
+      "answerIndex": 2,
+      "explanation": "The R factor is (ALT divided by its upper limit) divided by (ALP divided by its upper limit): (620/40) divided by (210/120) = 15.5/1.75, approximately 9. A value above about 5 suggests a hepatocellular pattern, below 2 a cholestatic pattern and 2 to 5 a mixed pattern. The value 15.5 is the ALT fold elevation alone, 1.8 is the ALP fold elevation, and 3.1 does not follow from the calculation. Cutoffs vary slightly between sources, so the R factor is a guide rather than a diagnosis.",
+      "sourceUrls": [
+        "https://www.testing.com/tests/liver-panel/"
+      ],
+      "docIds": [
+        "chem-liver-cardiac-biomarkers"
+      ],
+      "tags": [
+        "liver-panel",
+        "r-factor",
+        "calculation",
+        "interpretation"
+      ],
+      "verified": true,
+      "verificationNote": "R factor independently verified: (620/40)/(210/120) = 8.9; checked against Testing.com liver panel; aligns with chem-liver-cardiac-biomarkers."
+    },
+    {
+      "id": "q-chem-014",
+      "discipline": "Clinical Chemistry & Endocrinology",
+      "type": "mcq",
+      "difficulty": "advanced",
+      "question": "A 64-year-old adult (synthetic case) with chest pain has high-sensitivity troponin results of 12 ng/L at 0 h and 180 ng/L at 3 h; the assay's 99th percentile upper reference limit is 14 ng/L. Which statement is most accurate?",
+      "options": [
+        "The significant rise indicates myocardial injury and requires integration with symptoms and ECG to determine whether infarction is present",
+        "The rise establishes myocardial infarction without further clinical information",
+        "A single value of 180 ng/L is diagnostic of myocardial infarction",
+        "The 99th percentile cutoff is identical for all troponin assays"
+      ],
+      "answerIndex": 0,
+      "explanation": "A rise and fall in cardiac troponin indicates myocardial injury, but myocardial infarction requires evidence of myocardial ischemia in addition to the troponin change, so clinical and ECG information is essential. Non-ischemic causes of troponin elevation include renal impairment, sepsis, tachycardia, pulmonary embolism, myocarditis and heart failure. The 99th percentile upper reference limit is assay-specific and often sex-specific, so cutoffs cannot be transferred between platforms, and a single value is not diagnostic.",
+      "sourceUrls": [
+        "https://www.testing.com/tests/troponin/",
+        "https://ifcc.org/ifcc-education-division/emd-committees/committee-on-clinical-applications-of-cardiac-bio-markers-c-cb/c-cb-published-manuscript/"
+      ],
+      "docIds": [
+        "chem-liver-cardiac-biomarkers"
+      ],
+      "tags": [
+        "troponin",
+        "myocardial-injury",
+        "serial-testing",
+        "interpretation",
+        "synthetic-case"
+      ],
+      "verified": true,
+      "verificationNote": "High-sensitivity troponin rise/fall, 99th percentile and myocardial injury versus infarction checked against Testing.com troponin and IFCC C-CB publications; synthetic vignette."
+    },
+    {
+      "id": "q-chem-015",
+      "discipline": "Clinical Chemistry & Endocrinology",
+      "type": "mcq",
+      "difficulty": "intermediate",
+      "question": "A 78-year-old adult (synthetic case) with obesity, chronic kidney disease and atrial fibrillation has a raised NT-proBNP. Which statement best interprets this result?",
+      "options": [
+        "A raised NT-proBNP is diagnostic of heart failure regardless of comorbidities",
+        "Age, renal dysfunction, atrial fibrillation and obesity all influence interpretation and should be considered",
+        "Obesity raises NT-proBNP, so a raised value is expected",
+        "BNP and NT-proBNP are interchangeable and can be compared directly"
+      ],
+      "answerIndex": 1,
+      "explanation": "Natriuretic peptides are released in response to myocardial wall stress and are used in the assessment of heart failure, but they are not stand-alone diagnostic tests. Concentrations rise with age, female sex, renal dysfunction and atrial fibrillation, and fall with obesity, so all of these factors matter here. Obesity lowers rather than raises NT-proBNP, and BNP and NT-proBNP differ in clearance and stability, so they are not interchangeable.",
+      "sourceUrls": [
+        "https://medlineplus.gov/lab-tests/natriuretic-peptide-tests-bnp-nt-probnp/",
+        "https://www.testing.com/tests/bnp-and-nt-probnp/"
+      ],
+      "docIds": [
+        "chem-liver-cardiac-biomarkers"
+      ],
+      "tags": [
+        "natriuretic-peptides",
+        "nt-probnp",
+        "interpretation",
+        "synthetic-case"
+      ],
+      "verified": true,
+      "verificationNote": "BNP/NT-proBNP confounders and non-interchangeability checked against MedlinePlus natriuretic peptide tests and Testing.com BNP/NT-proBNP; aligns with chem-liver-cardiac-biomarkers; synthetic vignette."
+    },
+    {
+      "id": "q-chem-016",
+      "discipline": "Clinical Chemistry & Endocrinology",
+      "type": "mcq",
+      "difficulty": "advanced",
+      "question": "A 45-year-old adult (synthetic case) has fasting plasma glucose 8.2 mmol/L and HbA1c 5.4% (36 mmol/mol). Repeat fasting glucose is 8.4 mmol/L and repeat HbA1c is 5.5%. The patient is not pregnant, has no known hemoglobin disorder and has not been transfused. What is the most appropriate laboratory response?",
+      "options": [
+        "Report the HbA1c as normal and disregard the glucose values",
+        "Report that the HbA1c confirms diabetes",
+        "Repeat only the HbA1c in 12 months",
+        "Investigate possible HbA1c interference or altered red cell turnover and report the discordance clearly"
+      ],
+      "answerIndex": 3,
+      "explanation": "The fasting glucose values are above the usual diagnostic threshold, while the HbA1c is in the normal range. Such discordance should prompt a review of possible HbA1c interference, including hemoglobin variants, altered red cell lifespan, anemia, recent transfusion, kidney disease, pregnancy and biotin, as well as review of glucose collection and processing. The laboratory should check the method and variant flags, review the blood count and consider a hemoglobin variant study, and report the discordance clearly rather than ignoring the glucose or declaring diabetes from the HbA1c. The clinical team integrates the results and may request an oral glucose tolerance test or alternative marker.",
+      "sourceUrls": [
+        "https://www.testing.com/tests/hemoglobin-a1c/",
+        "https://www.niddk.nih.gov/health-information/diabetes/overview/tests-diagnosis"
+      ],
+      "docIds": [
+        "chem-glucose-diabetes"
+      ],
+      "tags": [
+        "hba1c",
+        "discordance",
+        "hemoglobin-variants",
+        "troubleshooting",
+        "synthetic-case"
+      ],
+      "verified": true,
+      "verificationNote": "HbA1c interference and discordance approach checked against Testing.com HbA1c and NIDDK diabetes tests; aligns with chem-glucose-diabetes; synthetic vignette."
+    },
+    {
+      "id": "q-chem-017",
+      "discipline": "Clinical Chemistry & Endocrinology",
+      "type": "mcq",
+      "difficulty": "intermediate",
+      "question": "A 52-year-old adult (synthetic case) has HbA1c 6.0% (42 mmol/mol) and fasting plasma glucose 5.8 mmol/L (104 mg/dL). No symptoms are present. Using commonly cited US diagnostic thresholds, which best describes these results?",
+      "options": [
+        "Both values fall in the prediabetes range and warrant confirmation and clinical assessment",
+        "Both values are diagnostic of diabetes",
+        "Both values are normal",
+        "The results are diagnostic of gestational diabetes"
+      ],
+      "answerIndex": 0,
+      "explanation": "In commonly cited US criteria, prediabetes corresponds to HbA1c 5.7% to 6.4% (39 to 47 mmol/mol) and fasting glucose 5.6 to 6.9 mmol/L (100 to 125 mg/dL); diabetes requires HbA1c at least 6.5% or fasting glucose at least 7.0 mmol/L (or other criteria). Both values therefore fall in the prediabetes range and should be confirmed and interpreted with clinical assessment. HbA1c is not the recommended test for diagnosing gestational diabetes, and the thresholds should be attributed to the guideline used because international criteria differ, especially for impaired fasting glucose.",
+      "sourceUrls": [
+        "https://www.cdc.gov/diabetes/diabetes-testing/prediabetes-a1c-test.html",
+        "https://www.niddk.nih.gov/health-information/diabetes/overview/tests-diagnosis"
+      ],
+      "docIds": [
+        "chem-glucose-diabetes"
+      ],
+      "tags": [
+        "prediabetes",
+        "hba1c",
+        "diagnostic-thresholds",
+        "interpretation",
+        "synthetic-case"
+      ],
+      "verified": true,
+      "verificationNote": "Prediabetes/diabetes thresholds and guideline-attribution caveat checked against CDC A1C and NIDDK diabetes tests; conversion 6.0% = 42 mmol/mol verified; synthetic vignette."
+    },
+    {
+      "id": "q-chem-018",
+      "discipline": "Clinical Chemistry & Endocrinology",
+      "type": "mcq",
+      "difficulty": "advanced",
+      "question": "A 42-year-old adult (synthetic case) takes high-dose biotin and feels well. Thyroid tests show TSH below 0.01 mIU/L, free thyroxine 38 pmol/L (above the reference interval) and free triiodothyronine within the reference interval. Which should the laboratory consider first?",
+      "options": [
+        "Primary hyperthyroidism",
+        "Central hypothyroidism",
+        "Biotin assay interference, with repeat testing on another platform or after biotin withdrawal",
+        "Normal thyroid function with no further review"
+      ],
+      "answerIndex": 2,
+      "explanation": "In some streptavidin-biotin immunoassays, high-dose biotin can falsely lower TSH and falsely raise free thyroxine and free triiodothyronine, producing a biochemical picture that mimics hyperthyroidism in a well patient. The laboratory should consider interference first, repeat the tests after biotin is withheld as advised by the clinical team or on a different platform, and review previous results. Primary hyperthyroidism would fit the hormone pattern but not the well clinical picture, central hypothyroidism would show low free thyroxine, and the results are not normal.",
+      "sourceUrls": [
+        "https://www.testing.com/tests/thyroid-stimulating-hormone-tsh/",
+        "https://www.testing.com/tests/free-t4/"
+      ],
+      "docIds": [
+        "chem-thyroid-endocrine"
+      ],
+      "tags": [
+        "thyroid",
+        "biotin",
+        "interference",
+        "troubleshooting",
+        "synthetic-case"
+      ],
+      "verified": true,
+      "verificationNote": "Biotin interference direction and repeat strategy checked against Testing.com TSH and free T4 and aligned with chem-thyroid-endocrine; synthetic vignette."
+    },
+    {
+      "id": "q-chem-019",
+      "discipline": "Clinical Chemistry & Endocrinology",
+      "type": "mcq",
+      "difficulty": "intermediate",
+      "question": "A 58-year-old adult (synthetic case) has TSH 8.9 mIU/L and free thyroxine within the reference interval, with no interfering medication or assay concern. Which pattern is most consistent?",
+      "options": [
+        "Primary hyperthyroidism",
+        "Central hypothyroidism",
+        "Euthyroid sick syndrome",
+        "Subclinical hypothyroidism"
+      ],
+      "answerIndex": 3,
+      "explanation": "A raised TSH with a normal free thyroxine is the pattern of subclinical hypothyroidism; it is often repeated after an interval and interpreted with symptoms, thyroid antibodies and the clinical setting. Primary hyperthyroidism shows a suppressed TSH with a high free thyroxine; central hypothyroidism shows a low or inappropriately normal TSH with a low free thyroxine; non-thyroidal illness usually produces normal or low TSH with low or normal free thyroxine, although TSH may rise during recovery.",
+      "sourceUrls": [
+        "https://www.thyroid.org/thyroid-function-tests/",
+        "https://www.testing.com/tests/thyroid-stimulating-hormone-tsh/"
+      ],
+      "docIds": [
+        "chem-thyroid-endocrine"
+      ],
+      "tags": [
+        "thyroid",
+        "tsh",
+        "subclinical-hypothyroidism",
+        "interpretation",
+        "synthetic-case"
+      ],
+      "verified": true,
+      "verificationNote": "TSH/free T4 pattern interpretation checked against American Thyroid Association thyroid function tests and Testing.com TSH; aligns with chem-thyroid-endocrine; synthetic vignette."
+    },
+    {
+      "id": "q-chem-020",
+      "discipline": "Clinical Chemistry & Endocrinology",
+      "type": "mcq",
+      "difficulty": "advanced",
+      "question": "A 47-year-old adult (synthetic case) has three days of jaundice and new confusion. Laboratory results include ALT 1,800 U/L, INR 2.4, bilirubin 260 micromol/L and albumin 28 g/L. Which is the most appropriate laboratory action?",
+      "options": [
+        "Report as uncomplicated transaminitis and await routine outpatient follow-up",
+        "Communicate the critical coagulation and liver results urgently and escalate for specialist review",
+        "Repeat only the ALT and cancel the INR",
+        "Attribute the results to hemolysis and report without comment"
+      ],
+      "answerIndex": 1,
+      "explanation": "Jaundice with new confusion, marked transaminase elevation, a raised INR, rising bilirubin and low albumin indicates acute liver dysfunction with impaired synthetic function, a potentially life-threatening pattern that requires urgent communication and specialist escalation. Reporting it as uncomplicated transaminitis, cancelling the INR or attributing everything to hemolysis would delay care; hemolysis can affect ALT but does not explain the coagulopathy and bilirubin. The laboratory reports and escalates; diagnosis and treatment remain clinical.",
+      "sourceUrls": [
+        "https://www.testing.com/tests/liver-panel/",
+        "https://medlineplus.gov/lab-tests/liver-function-tests/"
+      ],
+      "docIds": [
+        "chem-liver-cardiac-biomarkers"
+      ],
+      "tags": [
+        "liver-panel",
+        "coagulopathy",
+        "escalation",
+        "safety",
+        "synthetic-case"
+      ],
+      "verified": true,
+      "verificationNote": "Synthetic-function markers, INR and urgent escalation checked against Testing.com liver panel and MedlinePlus liver function tests; aligns with chem-liver-cardiac-biomarkers; synthetic vignette."
+    }
+  ]
+}

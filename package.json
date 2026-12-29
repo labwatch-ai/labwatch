@@ -1,0 +1,30 @@
+{
+  "name": "labwatch",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "LABWATCH — an AI-powered, evidence-grounded medical laboratory supervisor for simulated training on Fly.io Sprites.",
+  "homepage": "https://labwatch-caqrw.sprites.app",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/labwatch-ai/labwatch.git"
+  },
+  "engines": {
+    "node": ">=22.5"
+  },
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node server.js",
+    "test": "node --test tests/*.test.js",
+    "smoke": "node scripts/smoke-api.js",
+    "eval": "node scripts/run-benchmark.js",
+    "eval:urls": "node scripts/run-benchmark.js --check-urls",
+    "eval:model": "node scripts/run-mcq-eval.js",
+    "validate:library": "node scripts/validate-library.js",
+    "seed:box": "node scripts/seed-box.js"
+  },
+  "license": "MIT",
+  "devDependencies": {
+    "playwright-core": "1.66.1"
+  }
+}

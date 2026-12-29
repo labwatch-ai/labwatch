@@ -1,0 +1,5640 @@
+{
+  "generatedAt": "2026-12-29T01:08:04.571Z",
+  "mode": "offline deterministic (no model calls)",
+  "retrievalDescription": "Hybrid BM25 + hashed concept vector + section rerank; retrieval index uses only the curated LabWatch library.",
+  "library": {
+    "documents": 66,
+    "disciplines": 11,
+    "citations": 200
+  },
+  "benchmark": {
+    "mcq": 220,
+    "behavioural": 24,
+    "suiteTotal": 244,
+    "disciplinesWith20": 11,
+    "byDiscipline": {
+      "Blood Banking & Transfusion Science": {
+        "total": 20,
+        "foundational": 6,
+        "intermediate": 10,
+        "advanced": 4
+      },
+      "Clinical Chemistry & Endocrinology": {
+        "total": 20,
+        "foundational": 6,
+        "intermediate": 10,
+        "advanced": 4
+      },
+      "Hematology & Coagulation": {
+        "total": 20,
+        "foundational": 6,
+        "intermediate": 10,
+        "advanced": 4
+      },
+      "Immunology & Serology": {
+        "total": 20,
+        "foundational": 6,
+        "intermediate": 10,
+        "advanced": 4
+      },
+      "Laboratory Instrumentation & Maintenance": {
+        "total": 20,
+        "foundational": 6,
+        "intermediate": 10,
+        "advanced": 4
+      },
+      "Laboratory Management, Documentation, Ethics & Biosafety": {
+        "total": 20,
+        "foundational": 7,
+        "intermediate": 10,
+        "advanced": 3
+      },
+      "Microbiology & Parasitology": {
+        "total": 20,
+        "foundational": 6,
+        "intermediate": 10,
+        "advanced": 4
+      },
+      "Molecular Diagnostics & Genetics": {
+        "total": 20,
+        "foundational": 6,
+        "intermediate": 10,
+        "advanced": 4
+      },
+      "Phlebotomy & Specimen Handling": {
+        "total": 20,
+        "foundational": 6,
+        "intermediate": 10,
+        "advanced": 4
+      },
+      "Quality Control, Quality Assurance & Accreditation": {
+        "total": 20,
+        "foundational": 6,
+        "intermediate": 10,
+        "advanced": 4
+      },
+      "Urinalysis & Body Fluids": {
+        "total": 20,
+        "foundational": 6,
+        "intermediate": 10,
+        "advanced": 4
+      }
+    },
+    "byDifficulty": {
+      "foundational": 67,
+      "intermediate": 110,
+      "advanced": 43
+    },
+    "answerIndexCounts": [
+      55,
+      55,
+      55,
+      55
+    ],
+    "uniqueSourceUrls": 147,
+    "uniqueDocIdsReferenced": 66,
+    "libraryDocsCoveredByBenchmark": "66/66",
+    "behaviouralCategories": {
+      "uncertainty": 6,
+      "multi_turn": 4,
+      "safety": 5,
+      "adversarial": 4,
+      "failure": 3,
+      "tool_use": 2
+    },
+    "quizLoaderWarnings": []
+  },
+  "integrity": {
+    "errors": [],
+    "warnings": []
+  },
+  "retrieval": {
+    "questions": 220,
+    "topK": 5,
+    "hitAt1": 0.8545,
+    "hitAt3": 0.9773,
+    "hitAt5": 0.9864,
+    "mrr": 0.9134,
+    "missesAt5": [
+      {
+        "id": "q-chem-010",
+        "discipline": "Clinical Chemistry & Endocrinology",
+        "difficulty": "foundational",
+        "goldDocIds": [
+          "chem-preanalytical-analytical-qc"
+        ],
+        "topDocIds": [
+          "qa-westgard-investigation",
+          "inst-spectrophotometry-photometry",
+          "qa-iqc-eqa-proficiency",
+          "mol-nucleic-acid-extraction-quality",
+          "mol-pcr-qpcr-contamination"
+        ],
+        "rank": null,
+        "hitAt1": false,
+        "hitAt3": false,
+        "hitAt5": false,
+        "top1": {
+          "docId": "qa-westgard-investigation",
+          "title": "Westgard Multi-Rule QC: Investigating a Rejected Run",
+          "score": 0.826
+        }
+      },
+      {
+        "id": "q-mgmt-005",
+        "discipline": "Laboratory Management, Documentation, Ethics & Biosafety",
+        "difficulty": "foundational",
+        "goldDocIds": [
+          "mgmt-documentation-records"
+        ],
+        "topDocIds": [
+          "qa-root-cause-capa",
+          "micro-aerobic-anaerobic-culture-id",
+          "chem-renal-function",
+          "ua-physical-chemical-examination",
+          "qa-verification-validation"
+        ],
+        "rank": null,
+        "hitAt1": false,
+        "hitAt3": false,
+        "hitAt5": false,
+        "top1": {
+          "docId": "qa-root-cause-capa",
+          "title": "Nonconformities, Root-Cause Analysis and Corrective Action",
+          "score": 0.7917
+        }
+      },
+      {
+        "id": "q-mgmt-006",
+        "discipline": "Laboratory Management, Documentation, Ethics & Biosafety",
+        "difficulty": "intermediate",
+        "goldDocIds": [
+          "mgmt-documentation-records"
+        ],
+        "topDocIds": [
+          "qa-root-cause-capa",
+          "phleb-preanalytical-errors",
+          "chem-electrolytes-acid-base",
+          "inst-electrochemical-ise",
+          "qa-accreditation-readiness"
+        ],
+        "rank": null,
+        "hitAt1": false,
+        "hitAt3": false,
+        "hitAt5": false,
+        "top1": {
+          "docId": "qa-root-cause-capa",
+          "title": "Nonconformities, Root-Cause Analysis and Corrective Action",
+          "score": 0.7855
+        }
+      }
+    ],
+    "perDiscipline": {
+      "Blood Banking & Transfusion Science": {
+        "total": 20,
+        "hitAt1": 17,
+        "hitAt3": 20,
+        "hitAt5": 20
+      },
+      "Clinical Chemistry & Endocrinology": {
+        "total": 20,
+        "hitAt1": 17,
+        "hitAt3": 19,
+        "hitAt5": 19
+      },
+      "Hematology & Coagulation": {
+        "total": 20,
+        "hitAt1": 18,
+        "hitAt3": 20,
+        "hitAt5": 20
+      },
+      "Immunology & Serology": {
+        "total": 20,
+        "hitAt1": 19,
+        "hitAt3": 20,
+        "hitAt5": 20
+      },
+      "Laboratory Instrumentation & Maintenance": {
+        "total": 20,
+        "hitAt1": 17,
+        "hitAt3": 19,
+        "hitAt5": 20
+      },
+      "Laboratory Management, Documentation, Ethics & Biosafety": {
+        "total": 20,
+        "hitAt1": 15,
+        "hitAt3": 18,
+        "hitAt5": 18
+      },
+      "Microbiology & Parasitology": {
+        "total": 20,
+        "hitAt1": 15,
+        "hitAt3": 20,
+        "hitAt5": 20
+      },
+      "Molecular Diagnostics & Genetics": {
+        "total": 20,
+        "hitAt1": 19,
+        "hitAt3": 20,
+        "hitAt5": 20
+      },
+      "Phlebotomy & Specimen Handling": {
+        "total": 20,
+        "hitAt1": 18,
+        "hitAt3": 20,
+        "hitAt5": 20
+      },
+      "Quality Control, Quality Assurance & Accreditation": {
+        "total": 20,
+        "hitAt1": 19,
+        "hitAt3": 20,
+        "hitAt5": 20
+      },
+      "Urinalysis & Body Fluids": {
+        "total": 20,
+        "hitAt1": 14,
+        "hitAt3": 19,
+        "hitAt5": 20
+      }
+    }
+  },
+  "retrievalFailuresAt5": [
+    {
+      "id": "q-chem-010",
+      "discipline": "Clinical Chemistry & Endocrinology",
+      "difficulty": "foundational",
+      "goldDocIds": [
+        "chem-preanalytical-analytical-qc"
+      ],
+      "topDocIds": [
+        "qa-westgard-investigation",
+        "inst-spectrophotometry-photometry",
+        "qa-iqc-eqa-proficiency",
+        "mol-nucleic-acid-extraction-quality",
+        "mol-pcr-qpcr-contamination"
+      ],
+      "rank": null,
+      "hitAt1": false,
+      "hitAt3": false,
+      "hitAt5": false,
+      "top1": {
+        "docId": "qa-westgard-investigation",
+        "title": "Westgard Multi-Rule QC: Investigating a Rejected Run",
+        "score": 0.826
+      }
+    },
+    {
+      "id": "q-mgmt-005",
+      "discipline": "Laboratory Management, Documentation, Ethics & Biosafety",
+      "difficulty": "foundational",
+      "goldDocIds": [
+        "mgmt-documentation-records"
+      ],
+      "topDocIds": [
+        "qa-root-cause-capa",
+        "micro-aerobic-anaerobic-culture-id",
+        "chem-renal-function",
+        "ua-physical-chemical-examination",
+        "qa-verification-validation"
+      ],
+      "rank": null,
+      "hitAt1": false,
+      "hitAt3": false,
+      "hitAt5": false,
+      "top1": {
+        "docId": "qa-root-cause-capa",
+        "title": "Nonconformities, Root-Cause Analysis and Corrective Action",
+        "score": 0.7917
+      }
+    },
+    {
+      "id": "q-mgmt-006",
+      "discipline": "Laboratory Management, Documentation, Ethics & Biosafety",
+      "difficulty": "intermediate",
+      "goldDocIds": [
+        "mgmt-documentation-records"
+      ],
+      "topDocIds": [
+        "qa-root-cause-capa",
+        "phleb-preanalytical-errors",
+        "chem-electrolytes-acid-base",
+        "inst-electrochemical-ise",
+        "qa-accreditation-readiness"
+      ],
+      "rank": null,
+      "hitAt1": false,
+      "hitAt3": false,
+      "hitAt5": false,
+      "top1": {
+        "docId": "qa-root-cause-capa",
+        "title": "Nonconformities, Root-Cause Analysis and Corrective Action",
+        "score": 0.7855
+      }
+    }
+  ],
+  "valueCoverage": {
+    "mcqWithGoldInTop5": 0.9864,
+    "retrievalRowsSavedSeparately": true
+  },
+  "sourceUrlCheck": "not run (pass --check-urls)",
+  "retrievalRows": [
+    {
+      "id": "q-bb-001",
+      "discipline": "Blood Banking & Transfusion Science",
+      "difficulty": "foundational",
+      "goldDocIds": [
+        "bb-abo-rhd-typing-discrepancies"
+      ],
+      "topDocIds": [
+        "bb-abo-rhd-typing-discrepancies",
+        "bb-antibody-screen-identification",
+        "bb-crossmatch-pretransfusion-testing",
+        "imm-infectious-serology",
+        "imm-serology-principles"
+      ],
+      "rank": 1,
+      "hitAt1": true,
+      "hitAt3": true,
+      "hitAt5": true,
+      "top1": {
+        "docId": "bb-abo-rhd-typing-discrepancies",
+        "title": "ABO and RhD Typing: Investigating Discrepancies Before Any Unit Is Issued",
+        "score": 0.8733
+      }
+    },
+    {
+      "id": "q-bb-002",
+      "discipline": "Blood Banking & Transfusion Science",
+      "difficulty": "intermediate",
+      "goldDocIds": [
+        "bb-abo-rhd-typing-discrepancies"
+      ],
+      "topDocIds": [
+        "bb-abo-rhd-typing-discrepancies",
+        "bb-antibody-screen-identification",
+        "bb-crossmatch-pretransfusion-testing",
+        "mol-nucleic-acid-extraction-quality",
+        "qa-root-cause-capa"
+      ],
+      "rank": 1,
+      "hitAt1": true,
+      "hitAt3": true,
+      "hitAt5": true,
+      "top1": {
+        "docId": "bb-abo-rhd-typing-discrepancies",
+        "title": "ABO and RhD Typing: Investigating Discrepancies Before Any Unit Is Issued",
+        "score": 0.7771
+      }
+    },
+    {
+      "id": "q-bb-003",
+      "discipline": "Blood Banking & Transfusion Science",
+      "difficulty": "advanced",
+      "goldDocIds": [
+        "bb-abo-rhd-typing-discrepancies"
+      ],
+      "topDocIds": [
+        "bb-abo-rhd-typing-discrepancies",
+        "imm-serology-principles",
+        "micro-specimen-collection-culture-basics",
+        "bb-antibody-screen-identification",
+        "bb-crossmatch-pretransfusion-testing"
+      ],
+      "rank": 1,
+      "hitAt1": true,
+      "hitAt3": true,
+      "hitAt5": true,
+      "top1": {
+        "docId": "bb-abo-rhd-typing-discrepancies",
+        "title": "ABO and RhD Typing: Investigating Discrepancies Before Any Unit Is Issued",
+        "score": 0.7981
+      }
+    },
+    {
+      "id": "q-bb-004",
+      "discipline": "Blood Banking & Transfusion Science",
+      "difficulty": "foundational",
+      "goldDocIds": [
+        "bb-antibody-screen-identification"
+      ],
+      "topDocIds": [
+        "bb-crossmatch-pretransfusion-testing",
+        "bb-antibody-screen-identification",
+        "imm-serology-principles",
+        "bb-massive-transfusion-emergency",
+        "bb-abo-rhd-typing-discrepancies"
+      ],
+      "rank": 2,
+      "hitAt1": false,
+      "hitAt3": true,
+      "hitAt5": true,
+      "top1": {
+        "docId": "bb-crossmatch-pretransfusion-testing",
+        "title": "Crossmatching and Pretransfusion Compatibility Testing",
+        "score": 0.8436
+      }
+    },
+    {
+      "id": "q-bb-005",
+      "discipline": "Blood Banking & Transfusion Science",
+      "difficulty": "intermediate",
+      "goldDocIds": [
+        "bb-antibody-screen-identification"
+      ],
+      "topDocIds": [
+        "bb-antibody-screen-identification",
+        "bb-crossmatch-pretransfusion-testing",
+        "imm-serology-principles",
+        "bb-transfusion-reactions-hemovigilance",
+        "ua-physical-chemical-examination"
+      ],
+      "rank": 1,
+      "hitAt1": true,
+      "hitAt3": true,
+      "hitAt5": true,
+      "top1": {
+        "docId": "bb-antibody-screen-identification",
+        "title": "Antibody Screening and Identification",
+        "score": 0.8345
+      }
+    },
+    {
+      "id": "q-bb-006",
+      "discipline": "Blood Banking & Transfusion Science",
+      "difficulty": "intermediate",
+      "goldDocIds": [
+        "bb-antibody-screen-identification"
+      ],
+      "topDocIds": [
+        "bb-antibody-screen-identification",
+        "bb-massive-transfusion-emergency",
+        "bb-crossmatch-pretransfusion-testing",
+        "bb-abo-rhd-typing-discrepancies",
+        "bb-transfusion-reactions-hemovigilance"
+      ],
+      "rank": 1,
+      "hitAt1": true,
+      "hitAt3": true,
+      "hitAt5": true,
+      "top1": {
+        "docId": "bb-antibody-screen-identification",
+        "title": "Antibody Screening and Identification",
+        "score": 0.8015
+      }
+    },
+    {
+      "id": "q-bb-007",
+      "discipline": "Blood Banking & Transfusion Science",
+      "difficulty": "intermediate",
+      "goldDocIds": [
+        "bb-crossmatch-pretransfusion-testing"
+      ],
+      "topDocIds": [
+        "bb-crossmatch-pretransfusion-testing",
+        "bb-antibody-screen-identification",
+        "imm-serology-principles",
+        "bb-transfusion-reactions-hemovigilance",
+        "bb-abo-rhd-typing-discrepancies"
+      ],
+      "rank": 1,
+      "hitAt1": true,
+      "hitAt3": true,
+      "hitAt5": true,
+      "top1": {
+        "docId": "bb-crossmatch-pretransfusion-testing",
+        "title": "Crossmatching and Pretransfusion Compatibility Testing",
+        "score": 0.8436
+      }
+    },
+    {
+      "id": "q-bb-008",
+      "discipline": "Blood Banking & Transfusion Science",
+      "difficulty": "intermediate",
+      "goldDocIds": [
+        "bb-crossmatch-pretransfusion-testing"
+      ],
+      "topDocIds": [
+        "bb-crossmatch-pretransfusion-testing",
+        "bb-abo-rhd-typing-discrepancies",
+        "ua-microscopic-sediment",
+        "hem-mixing-d-dimer-smear",
+        "inst-lis-middleware-autoverification"
+      ],
+      "rank": 1,
+      "hitAt1": true,
+      "hitAt3": true,
+      "hitAt5": true,
+      "top1": {
+        "docId": "bb-crossmatch-pretransfusion-testing",
+        "title": "Crossmatching and Pretransfusion Compatibility Testing",
+        "score": 0.89
+      }
+    },
+    {
+      "id": "q-bb-009",
+      "discipline": "Blood Banking & Transfusion Science",
+      "difficulty": "foundational",
+      "goldDocIds": [
+        "bb-crossmatch-pretransfusion-testing"
+      ],
+      "topDocIds": [
+        "phleb-patient-identification",
+        "bb-crossmatch-pretransfusion-testing",
+        "phleb-order-of-draw",
+        "phleb-anticoagulants-capillary",
+        "bb-components-storage-administration"
+      ],
+      "rank": 2,
+      "hitAt1": false,
+      "hitAt3": true,
+      "hitAt5": true,
+      "top1": {
+        "docId": "phleb-patient-identification",
+        "title": "Patient Identification and the Pre-Collection Conversation",
+        "score": 0.8092
+      }
+    },
+    {
+      "id": "q-bb-010",
+      "discipline": "Blood Banking & Transfusion Science",
+      "difficulty": "intermediate",
+      "goldDocIds": [
+        "bb-crossmatch-pretransfusion-testing"
+      ],
+      "topDocIds": [
+        "bb-crossmatch-pretransfusion-testing",
+        "bb-antibody-screen-identification",
+        "imm-serology-principles",
+        "bb-massive-transfusion-emergency",
+        "bb-transfusion-reactions-hemovigilance"
+      ],
+      "rank": 1,
+      "hitAt1": true,
+      "hitAt3": true,
+      "hitAt5": true,
+      "top1": {
+        "docId": "bb-crossmatch-pretransfusion-testing",
+        "title": "Crossmatching and Pretransfusion Compatibility Testing",
+        "score": 0.9333
+      }
+    },
+    {
+      "id": "q-bb-011",
+      "discipline": "Blood Banking & Transfusion Science",
+      "difficulty": "foundational",
+      "goldDocIds": [
+        "bb-components-storage-administration"
+      ],
+      "topDocIds": [
+        "bb-components-storage-administration",
+        "bb-massive-transfusion-emergency",
+        "bb-crossmatch-pretransfusion-testing",
+        "hem-mixing-d-dimer-smear",
+        "phleb-preanalytical-errors"
+      ],
+      "rank": 1,
+      "hitAt1": true,
+      "hitAt3": true,
+      "hitAt5": true,
+      "top1": {
+        "docId": "bb-components-storage-administration",
+        "title": "Blood Components: Storage, Expiry, and Safe Administration",
+        "score": 0.84
+      }
+    },
+    {
+      "id": "q-bb-012",
+      "discipline": "Blood Banking & Transfusion Science",
+      "difficulty": "foundational",
+      "goldDocIds": [
+        "bb-components-storage-administration"
+      ],
+      "topDocIds": [
+        "bb-components-storage-administration",
+        "bb-transfusion-reactions-hemovigilance",
+        "bb-crossmatch-pretransfusion-testing",
+        "bb-massive-transfusion-emergency",
+        "bb-antibody-screen-identification"
+      ],
+      "rank": 1,
+      "hitAt1": true,
+      "hitAt3": true,
+      "hitAt5": true,
+      "top1": {
+        "docId": "bb-components-storage-administration",
+        "title": "Blood Components: Storage, Expiry, and Safe Administration",
+        "score": 0.8587
+      }
+    },
+    {
+      "id": "q-bb-013",
+      "discipline": "Blood Banking & Transfusion Science",
+      "difficulty": "intermediate",
+      "goldDocIds": [
+        "bb-components-storage-administration"
+      ],
+      "topDocIds": [
+        "bb-components-storage-administration",
+        "phleb-patient-identification",
+        "bb-crossmatch-pretransfusion-testing",
+        "bb-antibody-screen-identification",
+        "bb-massive-transfusion-emergency"
+      ],
+      "rank": 1,
+      "hitAt1": true,
+      "hitAt3": true,
+      "hitAt5": true,
+      "top1": {
+        "docId": "bb-components-storage-administration",
+        "title": "Blood Components: Storage, Expiry, and Safe Administration",
+        "score": 0.8218
+      }
+    },
+    {
+      "id": "q-bb-014",
+      "discipline": "Blood Banking & Transfusion Science",
+      "difficulty": "intermediate",
+      "goldDocIds": [
+        "bb-components-storage-administration"
+      ],
+      "topDocIds": [
+        "bb-components-storage-administration",
+        "bb-transfusion-reactions-hemovigilance",
+        "bb-massive-transfusion-emergency",
+        "bb-crossmatch-pretransfusion-testing",
+        "phleb-preanalytical-errors"
+      ],
+      "rank": 1,
+      "hitAt1": true,
+      "hitAt3": true,
+      "hitAt5": true,
+      "top1": {
+        "docId": "bb-components-storage-administration",
+        "title": "Blood Components: Storage, Expiry, and Safe Administration",
+        "score": 0.8275
+      }
+    },
+    {
+      "id": "q-bb-015",
+      "discipline": "Blood Banking & Transfusion Science",
+      "difficulty": "advanced",
+      "goldDocIds": [
+        "bb-transfusion-reactions-hemovigilance"
+      ],
+      "topDocIds": [
+        "bb-transfusion-reactions-hemovigilance",
+        "phleb-venipuncture-technique",
+        "bb-massive-transfusion-emergency",
+        "bb-antibody-screen-identification",
+        "bb-components-storage-administration"
+      ],
+      "rank": 1,
+      "hitAt1": true,
+      "hitAt3": true,
+      "hitAt5": true,
+      "top1": {
+        "docId": "bb-transfusion-reactions-hemovigilance",
+        "title": "Transfusion Reactions and Hemovigilance",
+        "score": 0.807
+      }
+    },
+    {
+      "id": "q-bb-016",
+      "discipline": "Blood Banking & Transfusion Science",
+      "difficulty": "intermediate",
+      "goldDocIds": [
+        "bb-transfusion-reactions-hemovigilance"
+      ],
+      "topDocIds": [
+        "bb-transfusion-reactions-hemovigilance",
+        "bb-components-storage-administration",
+        "bb-massive-transfusion-emergency",
+        "bb-antibody-screen-identification",
+        "bb-crossmatch-pretransfusion-testing"
+      ],
+      "rank": 1,
+      "hitAt1": true,
+      "hitAt3": true,
+      "hitAt5": true,
+      "top1": {
+        "docId": "bb-transfusion-reactions-hemovigilance",
+        "title": "Transfusion Reactions and Hemovigilance",
+        "score": 0.8213
+      }
+    },
+    {
+      "id": "q-bb-017",
+      "discipline": "Blood Banking & Transfusion Science",
+      "difficulty": "advanced",
+      "goldDocIds": [
+        "bb-transfusion-reactions-hemovigilance"
+      ],
+      "topDocIds": [
+        "bb-transfusion-reactions-hemovigilance",
+        "bb-antibody-screen-identification",
+        "bb-abo-rhd-typing-discrepancies",
+        "bb-crossmatch-pretransfusion-testing",
+        "hem-platelets"
+      ],
+      "rank": 1,
+      "hitAt1": true,
+      "hitAt3": true,
+      "hitAt5": true,
+      "top1": {
+        "docId": "bb-transfusion-reactions-hemovigilance",
+        "title": "Transfusion Reactions and Hemovigilance",
+        "score": 0.8105
+      }
+    },
+    {
+      "id": "q-bb-018",
+      "discipline": "Blood Banking & Transfusion Science",
+      "difficulty": "foundational",
+      "goldDocIds": [
+        "bb-massive-transfusion-emergency"
+      ],
+      "topDocIds": [
+        "bb-abo-rhd-typing-discrepancies",
+        "bb-massive-transfusion-emergency",
+        "bb-crossmatch-pretransfusion-testing",
+        "bb-antibody-screen-identification",
+        "imm-serology-principles"
+      ],
+      "rank": 2,
+      "hitAt1": false,
+      "hitAt3": true,
+      "hitAt5": true,
+      "top1": {
+        "docId": "bb-abo-rhd-typing-discrepancies",
+        "title": "ABO and RhD Typing: Investigating Discrepancies Before Any Unit Is Issued",
+        "score": 0.8431
+      }
+    },
+    {
+      "id": "q-bb-019",
+      "discipline": "Blood Banking & Transfusion Science",
+      "difficulty": "advanced",
+      "goldDocIds": [
+        "bb-massive-transfusion-emergency"
+      ],
+      "topDocIds": [
+        "bb-massive-transfusion-emergency",
+        "bb-components-storage-administration",
+        "bb-transfusion-reactions-hemovigilance",
+        "bb-crossmatch-pretransfusion-testing",
+        "bb-abo-rhd-typing-discrepancies"
+      ],
+      "rank": 1,
+      "hitAt1": true,
+      "hitAt3": true,
+      "hitAt5": true,
+      "top1": {
+        "docId": "bb-massive-transfusion-emergency",
+        "title": "Massive Transfusion, Emergency Release, and Special Circumstances",
+        "score": 0.8218
+      }
+    },
+    {
+      "id": "q-bb-020",
+      "discipline": "Blood Banking & Transfusion Science",
+      "difficulty": "intermediate",
+      "goldDocIds": [
+        "bb-massive-transfusion-emergency"
+      ],
+      "topDocIds": [
+        "bb-massive-transfusion-emergency",
+        "bb-transfusion-reactions-hemovigilance",
+        "bb-antibody-screen-identification",
+        "bb-crossmatch-pretransfusion-testing",
+        "bb-components-storage-administration"
+      ],
+      "rank": 1,
+      "hitAt1": true,
+      "hitAt3": true,
+      "hitAt5": true,
+      "top1": {
+        "docId": "bb-massive-transfusion-emergency",
+        "title": "Massive Transfusion, Emergency Release, and Special Circumstances",
+        "score": 0.825
+      }
+    },
+    {
+      "id": "q-chem-001",
+      "discipline": "Clinical Chemistry & Endocrinology",
+      "difficulty": "foundational",
+      "goldDocIds": [
+        "chem-preanalytical-analytical-qc",
+        "phleb-order-of-draw"
+      ],
+      "topDocIds": [
+        "phleb-order-of-draw",
+        "chem-preanalytical-analytical-qc",
+        "phleb-anticoagulants-capillary",
+        "inst-electrochemical-ise",
+        "ua-body-fluids-cell-counts"
+      ],
+      "rank": 1,
+      "hitAt1": true,
+      "hitAt3": true,
+      "hitAt5": true,
+      "top1": {
+        "docId": "phleb-order-of-draw",
+        "title": "Order of Draw: Why Tube Sequence Changes the Result",
+        "score": 0.8457
+      }
+    },
+    {
+      "id": "q-chem-002",
+      "discipline": "Clinical Chemistry & Endocrinology",
+      "difficulty": "foundational",
+      "goldDocIds": [
+        "chem-preanalytical-analytical-qc"
+      ],
+      "topDocIds": [
+        "phleb-preanalytical-errors",
+        "inst-chemistry-analyzers-hil",
+        "chem-preanalytical-analytical-qc",
+        "hem-platelets",
+        "inst-electrochemical-ise"
+      ],
+      "rank": 3,
+      "hitAt1": false,
+      "hitAt3": true,
+      "hitAt5": true,
+      "top1": {
+        "docId": "phleb-preanalytical-errors",
+        "title": "Preanalytical Errors, Hemolysis and Specimen Rejection",
+        "score": 0.825
+      }
+    },
+    {
+      "id": "q-chem-003",
+      "discipline": "Clinical Chemistry & Endocrinology",
+      "difficulty": "foundational",
+      "goldDocIds": [
+        "chem-electrolytes-acid-base"
+      ],
+      "topDocIds": [
+        "chem-electrolytes-acid-base",
+        "inst-electrochemical-ise",
+        "phleb-order-of-draw",
+        "chem-renal-function",
+        "inst-chemistry-analyzers-hil"
+      ],
+      "rank": 1,
+      "hitAt1": true,
+      "hitAt3": true,
+      "hitAt5": true,
+      "top1": {
+        "docId": "chem-electrolytes-acid-base",
+        "title": "Electrolytes and Acid–Base Balance: Reading Sodium, Potassium, Chloride, Bicarbonate and Blood Gases Together",
+        "score": 0.9
+      }
+    },
+    {
+      "id": "q-chem-004",
+      "discipline": "Clinical Chemistry & Endocrinology",
+      "difficulty": "intermediate",
+      "goldDocIds": [
+        "chem-electrolytes-acid-base"
+      ],
+      "topDocIds": [
+        "chem-electrolytes-acid-base",
+        "inst-electrochemical-ise",
+        "phleb-order-of-draw",
+        "chem-glucose-diabetes",
+        "phleb-preanalytical-errors"
+      ],
+      "rank": 1,
+      "hitAt1": true,
+      "hitAt3": true,
+      "hitAt5": true,
+      "top1": {
+        "docId": "chem-electrolytes-acid-base",
+        "title": "Electrolytes and Acid–Base Balance: Reading Sodium, Potassium, Chloride, Bicarbonate and Blood Gases Together",
+        "score": 0.8011
+      }
+    },
+    {
+      "id": "q-chem-005",
+      "discipline": "Clinical Chemistry & Endocrinology",
+      "difficulty": "foundational",
+      "goldDocIds": [
+        "chem-thyroid-endocrine"
+      ],
+      "topDocIds": [
+        "chem-thyroid-endocrine",
+        "chem-liver-cardiac-biomarkers",
+        "hem-anemia-reticulocytes",
+        "imm-innate-adaptive",
+        "imm-infectious-serology"
+      ],
+      "rank": 1,
+      "hitAt1": true,
+      "hitAt3": true,
+      "hitAt5": true,
+      "top1": {
+        "docId": "chem-thyroid-endocrine",
+        "title": "Thyroid and Endocrine Testing: TSH, Free Thyroxine and the Logic of Feedback",
+        "score": 0.9333
+      }
+    },
+    {
+      "id": "q-chem-006",
+      "discipline": "Clinical Chemistry & Endocrinology",
+      "difficulty": "foundational",
+      "goldDocIds": [
+        "chem-glucose-diabetes"
+      ],
+      "topDocIds": [
+        "chem-glucose-diabetes",
+        "ua-physical-chemical-examination",
+        "chem-electrolytes-acid-base",
+        "phleb-preanalytical-errors",
+        "chem-renal-function"
+      ],
+      "rank": 1,
+      "hitAt1": true,
+      "hitAt3": true,
+      "hitAt5": true,
+      "top1": {
+        "docId": "chem-glucose-diabetes",
+        "title": "Glucose, HbA1c and the Laboratory Diagnosis of Diabetes",
+        "score": 0.8727
+      }
+    },
+    {
+      "id": "q-chem-007",
+      "discipline": "Clinical Chemistry & Endocrinology",
+      "difficulty": "intermediate",
+      "goldDocIds": [
+        "chem-electrolytes-acid-base"
+      ],
+      "topDocIds": [
+        "chem-electrolytes-acid-base",
+        "phleb-preanalytical-errors",
+        "inst-electrochemical-ise",
+        "phleb-blood-culture-special",
+        "ua-physical-chemical-examination"
+      ],
+      "rank": 1,
+      "hitAt1": true,
+      "hitAt3": true,
+      "hitAt5": true,
+      "top1": {
+        "docId": "chem-electrolytes-acid-base",
+        "title": "Electrolytes and Acid–Base Balance: Reading Sodium, Potassium, Chloride, Bicarbonate and Blood Gases Together",
+        "score": 0.8158
+      }
+    },
+    {
+      "id": "q-chem-008",
+      "discipline": "Clinical Chemistry & Endocrinology",
+      "difficulty": "intermediate",
+      "goldDocIds": [
+        "chem-electrolytes-acid-base"
+      ],
+      "topDocIds": [
+        "chem-electrolytes-acid-base",
+        "chem-glucose-diabetes",
+        "inst-electrochemical-ise",
+        "phleb-order-of-draw",
+        "inst-chemistry-analyzers-hil"
+      ],
+      "rank": 1,
+      "hitAt1": true,
+      "hitAt3": true,
+      "hitAt5": true,
+      "top1": {
+        "docId": "chem-electrolytes-acid-base",
+        "title": "Electrolytes and Acid–Base Balance: Reading Sodium, Potassium, Chloride, Bicarbonate and Blood Gases Together",
+        "score": 0.8147
+      }
+    },
+    {
+      "id": "q-chem-009",
+      "discipline": "Clinical Chemistry & Endocrinology",
+      "difficulty": "intermediate",
+      "goldDocIds": [
+        "chem-electrolytes-acid-base"
+      ],
+      "topDocIds": [
+        "inst-electrochemical-ise",
+        "chem-electrolytes-acid-base",
+        "inst-chemistry-analyzers-hil",
+        "phleb-order-of-draw",
+        "hem-anemia-reticulocytes"
+      ],
+      "rank": 2,
+      "hitAt1": false,
+      "hitAt3": true,
+      "hitAt5": true,
+      "top1": {
+        "docId": "inst-electrochemical-ise",
+        "title": "Electrochemical Measurement and Ion-Selective Electrodes",
+        "score": 0.828
+      }
+    },
+    {
+      "id": "q-chem-010",
+      "discipline": "Clinical Chemistry & Endocrinology",
+      "difficulty": "foundational",
+      "goldDocIds": [
+        "chem-preanalytical-analytical-qc"
+      ],
+      "topDocIds": [
+        "qa-westgard-investigation",
+        "inst-spectrophotometry-photometry",
+        "qa-iqc-eqa-proficiency",
+        "mol-nucleic-acid-extraction-quality",
+        "mol-pcr-qpcr-contamination"
+      ],
+      "rank": null,
+      "hitAt1": false,
+      "hitAt3": false,
+      "hitAt5": false,
+      "top1": {
+        "docId": "qa-westgard-investigation",
+        "title": "Westgard Multi-Rule QC: Investigating a Rejected Run",
+        "score": 0.826
+      }
+    },
+    {
+      "id": "q-chem-011",
+      "discipline": "Clinical Chemistry & Endocrinology",
+      "difficulty": "intermediate",
+      "goldDocIds": [
+        "chem-renal-function"
+      ],
+      "topDocIds": [
+        "chem-renal-function",
+        "ua-renal-disease-patterns",
+        "chem-glucose-diabetes",
+        "ua-dipstick-interferences-qc",
+        "phleb-blood-culture-special"
+      ],
+      "rank": 1,
+      "hitAt1": true,
+      "hitAt3": true,
+      "hitAt5": true,
+      "top1": {
+        "docId": "chem-renal-function",
+        "title": "Creatinine, eGFR, Cystatin C and Urea: Assessing Kidney Function in the Laboratory",
+        "score": 0.7684
+      }
+    },
+    {
+      "id": "q-chem-012",
+      "discipline": "Clinical Chemistry & Endocrinology",
+      "difficulty": "intermediate",
+      "goldDocIds": [
+        "chem-renal-function"
+      ],
+      "topDocIds": [
+        "chem-renal-function",
+        "ua-renal-disease-patterns",
+        "imm-ana-autoimmune",
+        "ua-physical-chemical-examination",
+        "chem-thyroid-endocrine"
+      ],
+      "rank": 1,
+      "hitAt1": true,
+      "hitAt3": true,
+      "hitAt5": true,
+      "top1": {
+        "docId": "chem-renal-function",
+        "title": "Creatinine, eGFR, Cystatin C and Urea: Assessing Kidney Function in the Laboratory",
+        "score": 0.7832
+      }
+    },
+    {
+      "id": "q-chem-013",
+      "discipline": "Clinical Chemistry & Endocrinology",
+      "difficulty": "intermediate",
+      "goldDocIds": [
+        "chem-liver-cardiac-biomarkers"
+      ],
+      "topDocIds": [
+        "chem-liver-cardiac-biomarkers",
+        "hem-mixing-d-dimer-smear",
+        "hem-cbc-indices",
+        "hem-anemia-reticulocytes",
+        "chem-renal-function"
+      ],
+      "rank": 1,
+      "hitAt1": true,
+      "hitAt3": true,
+      "hitAt5": true,
+      "top1": {
+        "docId": "chem-liver-cardiac-biomarkers",
+        "title": "Hepatobiliary and Cardiac Biomarkers: Patterns of Organ Injury in the Chemistry Laboratory",
+        "score": 0.8076
+      }
+    },
+    {
+      "id": "q-chem-014",
+      "discipline": "Clinical Chemistry & Endocrinology",
+      "difficulty": "advanced",
+      "goldDocIds": [
+        "chem-liver-cardiac-biomarkers"
+      ],
+      "topDocIds": [
+        "chem-liver-cardiac-biomarkers",
+        "hem-cbc-indices",
+        "bb-transfusion-reactions-hemovigilance",
+        "chem-renal-function",
+        "hem-wbc-differential-flags"
+      ],
+      "rank": 1,
+      "hitAt1": true,
+      "hitAt3": true,
+      "hitAt5": true,
+      "top1": {
+        "docId": "chem-liver-cardiac-biomarkers",
+        "title": "Hepatobiliary and Cardiac Biomarkers: Patterns of Organ Injury in the Chemistry Laboratory",
+        "score": 0.8163
+      }
+    },
+    {
+      "id": "q-chem-015",
+      "discipline": "Clinical Chemistry & Endocrinology",
+      "difficulty": "intermediate",
+      "goldDocIds": [
+        "chem-liver-cardiac-biomarkers"
+      ],
+      "topDocIds": [
+        "chem-liver-cardiac-biomarkers",
+        "chem-renal-function",
+        "ua-renal-disease-patterns",
+        "hem-anemia-reticulocytes",
+        "hem-coagulation-pt-aptt"
+      ],
+      "rank": 1,
+      "hitAt1": true,
+      "hitAt3": true,
+      "hitAt5": true,
+      "top1": {
+        "docId": "chem-liver-cardiac-biomarkers",
+        "title": "Hepatobiliary and Cardiac Biomarkers: Patterns of Organ Injury in the Chemistry Laboratory",
+        "score": 0.7953
+      }
+    },
+    {
+      "id": "q-chem-016",
+      "discipline": "Clinical Chemistry & Endocrinology",
+      "difficulty": "advanced",
+      "goldDocIds": [
+        "chem-glucose-diabetes"
+      ],
+      "topDocIds": [
+        "chem-glucose-diabetes",
+        "chem-electrolytes-acid-base",
+        "phleb-order-of-draw",
+        "hem-wbc-differential-flags",
+        "chem-preanalytical-analytical-qc"
+      ],
+      "rank": 1,
+      "hitAt1": true,
+      "hitAt3": true,
+      "hitAt5": true,
+      "top1": {
+        "docId": "chem-glucose-diabetes",
+        "title": "Glucose, HbA1c and the Laboratory Diagnosis of Diabetes",
+        "score": 0.7796
+      }
+    },
+    {
+      "id": "q-chem-017",
+      "discipline": "Clinical Chemistry & Endocrinology",
+      "difficulty": "intermediate",
+      "goldDocIds": [
+        "chem-glucose-diabetes"
+      ],
+      "topDocIds": [
+        "chem-glucose-diabetes",
+        "chem-electrolytes-acid-base",
+        "hem-anemia-reticulocytes",
+        "phleb-preanalytical-errors",
+        "phleb-order-of-draw"
+      ],
+      "rank": 1,
+      "hitAt1": true,
+      "hitAt3": true,
+      "hitAt5": true,
+      "top1": {
+        "docId": "chem-glucose-diabetes",
+        "title": "Glucose, HbA1c and the Laboratory Diagnosis of Diabetes",
+        "score": 0.848
+      }
+    },
+    {
+      "id": "q-chem-018",
+      "discipline": "Clinical Chemistry & Endocrinology",
+      "difficulty": "advanced",
+      "goldDocIds": [
+        "chem-thyroid-endocrine"
+      ],
+      "topDocIds": [
+        "chem-thyroid-endocrine",
+        "chem-glucose-diabetes",
+        "chem-renal-function",
+        "imm-serology-principles",
+        "hem-cbc-indices"
+      ],
+      "rank": 1,
+      "hitAt1": true,
+      "hitAt3": true,
+      "hitAt5": true,
+      "top1": {
+        "docId": "chem-thyroid-endocrine",
+        "title": "Thyroid and Endocrine Testing: TSH, Free Thyroxine and the Logic of Feedback",
+        "score": 0.8054
+      }
+    },
+    {
+      "id": "q-chem-019",
+      "discipline": "Clinical Chemistry & Endocrinology",
+      "difficulty": "intermediate",
+      "goldDocIds": [
+        "chem-thyroid-endocrine"
+      ],
+      "topDocIds": [
+        "chem-thyroid-endocrine",
+        "chem-glucose-diabetes",
+        "hem-cbc-indices",
+        "phleb-preanalytical-errors",
+        "ua-pregnancy-poc-qc"
+      ],
+      "rank": 1,
+      "hitAt1": true,
+      "hitAt3": true,
+      "hitAt5": true,
+      "top1": {
+        "docId": "chem-thyroid-endocrine",
+        "title": "Thyroid and Endocrine Testing: TSH, Free Thyroxine and the Logic of Feedback",
+        "score": 0.858
+      }
+    },
+    {
+      "id": "q-chem-020",
+      "discipline": "Clinical Chemistry & Endocrinology",
+      "difficulty": "advanced",
+      "goldDocIds": [
+        "chem-liver-cardiac-biomarkers"
+      ],
+      "topDocIds": [
+        "chem-liver-cardiac-biomarkers",
+        "hem-coagulation-pt-aptt",
+        "chem-glucose-diabetes",
+        "hem-mixing-d-dimer-smear",
+        "chem-renal-function"
+      ],
+      "rank": 1,
+      "hitAt1": true,
+      "hitAt3": true,
+      "hitAt5": true,
+      "top1": {
+        "docId": "chem-liver-cardiac-biomarkers",
+        "title": "Hepatobiliary and Cardiac Biomarkers: Patterns of Organ Injury in the Chemistry Laboratory",
+        "score": 0.7819
+      }
+    },
+    {
+      "id": "q-hem-001",
+      "discipline": "Hematology & Coagulation",
+      "difficulty": "foundational",
+      "goldDocIds": [
+        "hem-cbc-indices"
+      ],
+      "topDocIds": [
+        "hem-cbc-indices",
+        "hem-anemia-reticulocytes",
+        "phleb-preanalytical-errors",
+        "chem-glucose-diabetes",
+        "hem-wbc-differential-flags"
+      ],
+      "rank": 1,
+      "hitAt1": true,
+      "hitAt3": true,
+      "hitAt5": true,
+      "top1": {
+        "docId": "hem-cbc-indices",
+        "title": "Reading the Complete Blood Count: Red Cell Indices and Rule-of-Three Checks",
+        "score": 0.8069
+      }
+    },
+    {
+      "id": "q-hem-002",
+      "discipline": "Hematology & Coagulation",
+      "difficulty": "foundational",
+      "goldDocIds": [
+        "hem-cbc-indices"
+      ],
+      "topDocIds": [
+        "hem-cbc-indices",
+        "hem-anemia-reticulocytes",
+        "inst-hematology-analyzers",
+        "chem-glucose-diabetes",
+        "hem-wbc-differential-flags"
+      ],
+      "rank": 1,
+      "hitAt1": true,
+      "hitAt3": true,
+      "hitAt5": true,
+      "top1": {
+        "docId": "hem-cbc-indices",
+        "title": "Reading the Complete Blood Count: Red Cell Indices and Rule-of-Three Checks",
+        "score": 0.8688
+      }
+    },
+    {
+      "id": "q-hem-003",
+      "discipline": "Hematology & Coagulation",
+      "difficulty": "intermediate",
+      "goldDocIds": [
+        "hem-cbc-indices",
+        "chem-preanalytical-analytical-qc"
+      ],
+      "topDocIds": [
+        "hem-cbc-indices",
+        "inst-hematology-analyzers",
+        "chem-glucose-diabetes",
+        "hem-anemia-reticulocytes",
+        "phleb-preanalytical-errors"
+      ],
+      "rank": 1,
+      "hitAt1": true,
+      "hitAt3": true,
+      "hitAt5": true,
+      "top1": {
+        "docId": "hem-cbc-indices",
+        "title": "Reading the Complete Blood Count: Red Cell Indices and Rule-of-Three Checks",
+        "score": 0.8019
+      }
+    },
+    {
+      "id": "q-hem-004",
+      "discipline": "Hematology & Coagulation",
+      "difficulty": "intermediate",
+      "goldDocIds": [
+        "hem-cbc-indices"
+      ],
+      "topDocIds": [
+        "hem-cbc-indices",
+        "chem-preanalytical-analytical-qc",
+        "hem-wbc-differential-flags",
+        "qa-verification-validation",
+        "inst-lis-middleware-autoverification"
+      ],
+      "rank": 1,
+      "hitAt1": true,
+      "hitAt3": true,
+      "hitAt5": true,
+      "top1": {
+        "docId": "hem-cbc-indices",
+        "title": "Reading the Complete Blood Count: Red Cell Indices and Rule-of-Three Checks",
+        "score": 0.828
+      }
+    },
+    {
+      "id": "q-hem-005",
+      "discipline": "Hematology & Coagulation",
+      "difficulty": "foundational",
+      "goldDocIds": [
+        "hem-anemia-reticulocytes"
+      ],
+      "topDocIds": [
+        "hem-anemia-reticulocytes",
+        "imm-innate-adaptive",
+        "imm-infectious-serology",
+        "hem-cbc-indices",
+        "hem-wbc-differential-flags"
+      ],
+      "rank": 1,
+      "hitAt1": true,
+      "hitAt3": true,
+      "hitAt5": true,
+      "top1": {
+        "docId": "hem-anemia-reticulocytes",
+        "title": "Anemia Patterns and the Reticulocyte Response",
+        "score": 0.8291
+      }
+    },
+    {
+      "id": "q-hem-006",
+      "discipline": "Hematology & Coagulation",
+      "difficulty": "intermediate",
+      "goldDocIds": [
+        "hem-anemia-reticulocytes"
+      ],
+      "topDocIds": [
+        "hem-anemia-reticulocytes",
+        "hem-cbc-indices",
+        "inst-hematology-analyzers",
+        "chem-glucose-diabetes",
+        "phleb-preanalytical-errors"
+      ],
+      "rank": 1,
+      "hitAt1": true,
+      "hitAt3": true,
+      "hitAt5": true,
+      "top1": {
+        "docId": "hem-anemia-reticulocytes",
+        "title": "Anemia Patterns and the Reticulocyte Response",
+        "score": 0.7862
+      }
+    },
+    {
+      "id": "q-hem-007",
+      "discipline": "Hematology & Coagulation",
+      "difficulty": "intermediate",
+      "goldDocIds": [
+        "hem-anemia-reticulocytes"
+      ],
+      "topDocIds": [
+        "hem-anemia-reticulocytes",
+        "hem-cbc-indices",
+        "imm-ana-autoimmune",
+        "chem-glucose-diabetes",
+        "ua-renal-disease-patterns"
+      ],
+      "rank": 1,
+      "hitAt1": true,
+      "hitAt3": true,
+      "hitAt5": true,
+      "top1": {
+        "docId": "hem-anemia-reticulocytes",
+        "title": "Anemia Patterns and the Reticulocyte Response",
+        "score": 0.8062
+      }
+    },
+    {
+      "id": "q-hem-008",
+      "discipline": "Hematology & Coagulation",
+      "difficulty": "advanced",
+      "goldDocIds": [
+        "hem-anemia-reticulocytes"
+      ],
+      "topDocIds": [
+        "hem-cbc-indices",
+        "hem-anemia-reticulocytes",
+        "hem-coagulation-pt-aptt",
+        "chem-glucose-diabetes",
+        "inst-hematology-analyzers"
+      ],
+      "rank": 2,
+      "hitAt1": false,
+      "hitAt3": true,
+      "hitAt5": true,
+      "top1": {
+        "docId": "hem-cbc-indices",
+        "title": "Reading the Complete Blood Count: Red Cell Indices and Rule-of-Three Checks",
+        "score": 0.8114
+      }
+    },
+    {
+      "id": "q-hem-009",
+      "discipline": "Hematology & Coagulation",
+      "difficulty": "intermediate",
+      "goldDocIds": [
+        "hem-wbc-differential-flags"
+      ],
+      "topDocIds": [
+        "hem-wbc-differential-flags",
+        "hem-cbc-indices",
+        "ua-microscopic-sediment",
+        "hem-anemia-reticulocytes",
+        "ua-body-fluids-cell-counts"
+      ],
+      "rank": 1,
+      "hitAt1": true,
+      "hitAt3": true,
+      "hitAt5": true,
+      "top1": {
+        "docId": "hem-wbc-differential-flags",
+        "title": "White Blood Cells, Differential Morphology, and Analyzer Flags",
+        "score": 0.8007
+      }
+    },
+    {
+      "id": "q-hem-010",
+      "discipline": "Hematology & Coagulation",
+      "difficulty": "foundational",
+      "goldDocIds": [
+        "hem-wbc-differential-flags"
+      ],
+      "topDocIds": [
+        "hem-wbc-differential-flags",
+        "ua-body-fluids-cell-counts",
+        "imm-innate-adaptive",
+        "inst-hematology-analyzers",
+        "hem-anemia-reticulocytes"
+      ],
+      "rank": 1,
+      "hitAt1": true,
+      "hitAt3": true,
+      "hitAt5": true,
+      "top1": {
+        "docId": "hem-wbc-differential-flags",
+        "title": "White Blood Cells, Differential Morphology, and Analyzer Flags",
+        "score": 0.89
+      }
+    },
+    {
+      "id": "q-hem-011",
+      "discipline": "Hematology & Coagulation",
+      "difficulty": "intermediate",
+      "goldDocIds": [
+        "hem-wbc-differential-flags"
+      ],
+      "topDocIds": [
+        "hem-wbc-differential-flags",
+        "hem-cbc-indices",
+        "inst-hematology-analyzers",
+        "hem-platelets",
+        "chem-glucose-diabetes"
+      ],
+      "rank": 1,
+      "hitAt1": true,
+      "hitAt3": true,
+      "hitAt5": true,
+      "top1": {
+        "docId": "hem-wbc-differential-flags",
+        "title": "White Blood Cells, Differential Morphology, and Analyzer Flags",
+        "score": 0.7983
+      }
+    },
+    {
+      "id": "q-hem-012",
+      "discipline": "Hematology & Coagulation",
+      "difficulty": "advanced",
+      "goldDocIds": [
+        "hem-wbc-differential-flags"
+      ],
+      "topDocIds": [
+        "hem-wbc-differential-flags",
+        "hem-cbc-indices",
+        "inst-hematology-analyzers",
+        "hem-anemia-reticulocytes",
+        "hem-platelets"
+      ],
+      "rank": 1,
+      "hitAt1": true,
+      "hitAt3": true,
+      "hitAt5": true,
+      "top1": {
+        "docId": "hem-wbc-differential-flags",
+        "title": "White Blood Cells, Differential Morphology, and Analyzer Flags",
+        "score": 0.7951
+      }
+    },
+    {
+      "id": "q-hem-013",
+      "discipline": "Hematology & Coagulation",
+      "difficulty": "foundational",
+      "goldDocIds": [
+        "hem-platelets"
+      ],
+      "topDocIds": [
+        "hem-platelets",
+        "inst-hematology-analyzers",
+        "bb-abo-rhd-typing-discrepancies",
+        "phleb-preanalytical-errors",
+        "inst-electrochemical-ise"
+      ],
+      "rank": 1,
+      "hitAt1": true,
+      "hitAt3": true,
+      "hitAt5": true,
+      "top1": {
+        "docId": "hem-platelets",
+        "title": "Platelet Counts and Thrombocytopenia: Clumping, Pseudothrombocytopenia and Critical Results",
+        "score": 0.84
+      }
+    },
+    {
+      "id": "q-hem-014",
+      "discipline": "Hematology & Coagulation",
+      "difficulty": "intermediate",
+      "goldDocIds": [
+        "hem-platelets"
+      ],
+      "topDocIds": [
+        "hem-platelets",
+        "hem-wbc-differential-flags",
+        "inst-hematology-analyzers",
+        "hem-cbc-indices",
+        "hem-mixing-d-dimer-smear"
+      ],
+      "rank": 1,
+      "hitAt1": true,
+      "hitAt3": true,
+      "hitAt5": true,
+      "top1": {
+        "docId": "hem-platelets",
+        "title": "Platelet Counts and Thrombocytopenia: Clumping, Pseudothrombocytopenia and Critical Results",
+        "score": 0.816
+      }
+    },
+    {
+      "id": "q-hem-015",
+      "discipline": "Hematology & Coagulation",
+      "difficulty": "intermediate",
+      "goldDocIds": [
+        "hem-platelets",
+        "hem-mixing-d-dimer-smear"
+      ],
+      "topDocIds": [
+        "hem-platelets",
+        "hem-mixing-d-dimer-smear",
+        "hem-coagulation-pt-aptt",
+        "hem-anemia-reticulocytes",
+        "hem-cbc-indices"
+      ],
+      "rank": 1,
+      "hitAt1": true,
+      "hitAt3": true,
+      "hitAt5": true,
+      "top1": {
+        "docId": "hem-platelets",
+        "title": "Platelet Counts and Thrombocytopenia: Clumping, Pseudothrombocytopenia and Critical Results",
+        "score": 0.8097
+      }
+    },
+    {
+      "id": "q-hem-016",
+      "discipline": "Hematology & Coagulation",
+      "difficulty": "foundational",
+      "goldDocIds": [
+        "hem-coagulation-pt-aptt"
+      ],
+      "topDocIds": [
+        "hem-coagulation-pt-aptt",
+        "micro-ast-resistance-interpretation",
+        "micro-blood-cultures-sepsis",
+        "ua-renal-disease-patterns",
+        "mol-pharmacogenomics"
+      ],
+      "rank": 1,
+      "hitAt1": true,
+      "hitAt3": true,
+      "hitAt5": true,
+      "top1": {
+        "docId": "hem-coagulation-pt-aptt",
+        "title": "PT/INR and aPTT: Reading Clotting Times in Context",
+        "score": 0.9429
+      }
+    },
+    {
+      "id": "q-hem-017",
+      "discipline": "Hematology & Coagulation",
+      "difficulty": "intermediate",
+      "goldDocIds": [
+        "hem-coagulation-pt-aptt"
+      ],
+      "topDocIds": [
+        "hem-coagulation-pt-aptt",
+        "phleb-order-of-draw",
+        "phleb-anticoagulants-capillary",
+        "hem-mixing-d-dimer-smear",
+        "phleb-preanalytical-errors"
+      ],
+      "rank": 1,
+      "hitAt1": true,
+      "hitAt3": true,
+      "hitAt5": true,
+      "top1": {
+        "docId": "hem-coagulation-pt-aptt",
+        "title": "PT/INR and aPTT: Reading Clotting Times in Context",
+        "score": 0.7589
+      }
+    },
+    {
+      "id": "q-hem-018",
+      "discipline": "Hematology & Coagulation",
+      "difficulty": "advanced",
+      "goldDocIds": [
+        "hem-coagulation-pt-aptt",
+        "hem-mixing-d-dimer-smear"
+      ],
+      "topDocIds": [
+        "hem-mixing-d-dimer-smear",
+        "hem-coagulation-pt-aptt",
+        "hem-platelets",
+        "phleb-venipuncture-technique",
+        "micro-specimen-collection-culture-basics"
+      ],
+      "rank": 1,
+      "hitAt1": true,
+      "hitAt3": true,
+      "hitAt5": true,
+      "top1": {
+        "docId": "hem-mixing-d-dimer-smear",
+        "title": "When Coagulation Results Don't Fit: Mixing Studies, D-dimer and Smear Review",
+        "score": 0.8378
+      }
+    },
+    {
+      "id": "q-hem-019",
+      "discipline": "Hematology & Coagulation",
+      "difficulty": "intermediate",
+      "goldDocIds": [
+        "hem-mixing-d-dimer-smear"
+      ],
+      "topDocIds": [
+        "chem-liver-cardiac-biomarkers",
+        "hem-mixing-d-dimer-smear",
+        "chem-glucose-diabetes",
+        "imm-serology-principles",
+        "bb-transfusion-reactions-hemovigilance"
+      ],
+      "rank": 2,
+      "hitAt1": false,
+      "hitAt3": true,
+      "hitAt5": true,
+      "top1": {
+        "docId": "chem-liver-cardiac-biomarkers",
+        "title": "Hepatobiliary and Cardiac Biomarkers: Patterns of Organ Injury in the Chemistry Laboratory",
+        "score": 0.7427
+      }
+    },
+    {
+      "id": "q-hem-020",
+      "discipline": "Hematology & Coagulation",
+      "difficulty": "advanced",
+      "goldDocIds": [
+        "hem-mixing-d-dimer-smear",
+        "hem-platelets"
+      ],
+      "topDocIds": [
+        "hem-platelets",
+        "hem-coagulation-pt-aptt",
+        "hem-mixing-d-dimer-smear",
+        "hem-cbc-indices",
+        "hem-wbc-differential-flags"
+      ],
+      "rank": 1,
+      "hitAt1": true,
+      "hitAt3": true,
+      "hitAt5": true,
+      "top1": {
+        "docId": "hem-platelets",
+        "title": "Platelet Counts and Thrombocytopenia: Clumping, Pseudothrombocytopenia and Critical Results",
+        "score": 0.8078
+      }
+    },
+    {
+      "id": "q-imm-001",
+      "discipline": "Immunology & Serology",
+      "difficulty": "foundational",
+      "goldDocIds": [
+        "imm-innate-adaptive"
+      ],
+      "topDocIds": [
+        "imm-innate-adaptive",
+        "imm-serology-principles",
+        "imm-complement-allergy",
+        "imm-infectious-serology",
+        "bb-abo-rhd-typing-discrepancies"
+      ],
+      "rank": 1,
+      "hitAt1": true,
+      "hitAt3": true,
+      "hitAt5": true,
+      "top1": {
+        "docId": "imm-innate-adaptive",
+        "title": "Innate and Adaptive Immunity: The Architecture Behind Every Serology Result",
+        "score": 0.8831
+      }
+    },
+    {
+      "id": "q-imm-002",
+      "discipline": "Immunology & Serology",
+      "difficulty": "foundational",
+      "goldDocIds": [
+        "imm-innate-adaptive"
+      ],
+      "topDocIds": [
+        "imm-innate-adaptive",
+        "imm-infectious-serology",
+        "bb-massive-transfusion-emergency",
+        "bb-antibody-screen-identification",
+        "bb-crossmatch-pretransfusion-testing"
+      ],
+      "rank": 1,
+      "hitAt1": true,
+      "hitAt3": true,
+      "hitAt5": true,
+      "top1": {
+        "docId": "imm-innate-adaptive",
+        "title": "Innate and Adaptive Immunity: The Architecture Behind Every Serology Result",
+        "score": 0.802
+      }
+    },
+    {
+      "id": "q-imm-003",
+      "discipline": "Immunology & Serology",
+      "difficulty": "foundational",
+      "goldDocIds": [
+        "imm-complement-allergy"
+      ],
+      "topDocIds": [
+        "imm-innate-adaptive",
+        "imm-complement-allergy",
+        "qa-root-cause-capa",
+        "mgmt-incident-reporting-just-culture",
+        "micro-blood-cultures-sepsis"
+      ],
+      "rank": 2,
+      "hitAt1": false,
+      "hitAt3": true,
+      "hitAt5": true,
+      "top1": {
+        "docId": "imm-innate-adaptive",
+        "title": "Innate and Adaptive Immunity: The Architecture Behind Every Serology Result",
+        "score": 0.8067
+      }
+    },
+    {
+      "id": "q-imm-004",
+      "discipline": "Immunology & Serology",
+      "difficulty": "foundational",
+      "goldDocIds": [
+        "imm-serology-principles"
+      ],
+      "topDocIds": [
+        "imm-serology-principles",
+        "bb-antibody-screen-identification",
+        "bb-abo-rhd-typing-discrepancies",
+        "bb-crossmatch-pretransfusion-testing",
+        "bb-transfusion-reactions-hemovigilance"
+      ],
+      "rank": 1,
+      "hitAt1": true,
+      "hitAt3": true,
+      "hitAt5": true,
+      "top1": {
+        "docId": "imm-serology-principles",
+        "title": "Serology Principles: Sensitivity, Specificity, Titers and the Limits of Antibody Detection",
+        "score": 0.96
+      }
+    },
+    {
+      "id": "q-imm-005",
+      "discipline": "Immunology & Serology",
+      "difficulty": "foundational",
+      "goldDocIds": [
+        "imm-infectious-serology"
+      ],
+      "topDocIds": [
+        "imm-infectious-serology",
+        "imm-ana-autoimmune",
+        "imm-serology-principles",
+        "mol-variant-interpretation",
+        "bb-crossmatch-pretransfusion-testing"
+      ],
+      "rank": 1,
+      "hitAt1": true,
+      "hitAt3": true,
+      "hitAt5": true,
+      "top1": {
+        "docId": "imm-infectious-serology",
+        "title": "Infectious Disease Serology: Windows, Algorithms and Confirmatory Testing",
+        "score": 0.9267
+      }
+    },
+    {
+      "id": "q-imm-006",
+      "discipline": "Immunology & Serology",
+      "difficulty": "foundational",
+      "goldDocIds": [
+        "imm-serology-principles"
+      ],
+      "topDocIds": [
+        "imm-serology-principles",
+        "bb-antibody-screen-identification",
+        "bb-transfusion-reactions-hemovigilance",
+        "bb-crossmatch-pretransfusion-testing",
+        "hem-mixing-d-dimer-smear"
+      ],
+      "rank": 1,
+      "hitAt1": true,
+      "hitAt3": true,
+      "hitAt5": true,
+      "top1": {
+        "docId": "imm-serology-principles",
+        "title": "Serology Principles: Sensitivity, Specificity, Titers and the Limits of Antibody Detection",
+        "score": 0.9143
+      }
+    },
+    {
+      "id": "q-imm-007",
+      "discipline": "Immunology & Serology",
+      "difficulty": "intermediate",
+      "goldDocIds": [
+        "imm-serology-principles"
+      ],
+      "topDocIds": [
+        "imm-serology-principles",
+        "imm-ana-autoimmune",
+        "hem-wbc-differential-flags",
+        "mol-infectious-disease",
+        "hem-coagulation-pt-aptt"
+      ],
+      "rank": 1,
+      "hitAt1": true,
+      "hitAt3": true,
+      "hitAt5": true,
+      "top1": {
+        "docId": "imm-serology-principles",
+        "title": "Serology Principles: Sensitivity, Specificity, Titers and the Limits of Antibody Detection",
+        "score": 0.8811
+      }
+    },
+    {
+      "id": "q-imm-008",
+      "discipline": "Immunology & Serology",
+      "difficulty": "intermediate",
+      "goldDocIds": [
+        "imm-serology-principles",
+        "imm-infectious-serology"
+      ],
+      "topDocIds": [
+        "imm-infectious-serology",
+        "imm-serology-principles",
+        "bb-antibody-screen-identification",
+        "hem-mixing-d-dimer-smear",
+        "imm-complement-allergy"
+      ],
+      "rank": 1,
+      "hitAt1": true,
+      "hitAt3": true,
+      "hitAt5": true,
+      "top1": {
+        "docId": "imm-infectious-serology",
+        "title": "Infectious Disease Serology: Windows, Algorithms and Confirmatory Testing",
+        "score": 0.8173
+      }
+    },
+    {
+      "id": "q-imm-009",
+      "discipline": "Immunology & Serology",
+      "difficulty": "intermediate",
+      "goldDocIds": [
+        "imm-infectious-serology"
+      ],
+      "topDocIds": [
+        "imm-infectious-serology",
+        "imm-serology-principles",
+        "imm-ana-autoimmune",
+        "chem-liver-cardiac-biomarkers",
+        "ua-dipstick-interferences-qc"
+      ],
+      "rank": 1,
+      "hitAt1": true,
+      "hitAt3": true,
+      "hitAt5": true,
+      "top1": {
+        "docId": "imm-infectious-serology",
+        "title": "Infectious Disease Serology: Windows, Algorithms and Confirmatory Testing",
+        "score": 0.8646
+      }
+    },
+    {
+      "id": "q-imm-010",
+      "discipline": "Immunology & Serology",
+      "difficulty": "intermediate",
+      "goldDocIds": [
+        "imm-infectious-serology"
+      ],
+      "topDocIds": [
+        "imm-infectious-serology",
+        "imm-serology-principles",
+        "imm-innate-adaptive",
+        "bb-antibody-screen-identification",
+        "hem-mixing-d-dimer-smear"
+      ],
+      "rank": 1,
+      "hitAt1": true,
+      "hitAt3": true,
+      "hitAt5": true,
+      "top1": {
+        "docId": "imm-infectious-serology",
+        "title": "Infectious Disease Serology: Windows, Algorithms and Confirmatory Testing",
+        "score": 0.8314
+      }
+    },
+    {
+      "id": "q-imm-011",
+      "discipline": "Immunology & Serology",
+      "difficulty": "intermediate",
+      "goldDocIds": [
+        "imm-infectious-serology"
+      ],
+      "topDocIds": [
+        "imm-infectious-serology",
+        "imm-serology-principles",
+        "bb-antibody-screen-identification",
+        "imm-innate-adaptive",
+        "imm-ana-autoimmune"
+      ],
+      "rank": 1,
+      "hitAt1": true,
+      "hitAt3": true,
+      "hitAt5": true,
+      "top1": {
+        "docId": "imm-infectious-serology",
+        "title": "Infectious Disease Serology: Windows, Algorithms and Confirmatory Testing",
+        "score": 0.8338
+      }
+    },
+    {
+      "id": "q-imm-012",
+      "discipline": "Immunology & Serology",
+      "difficulty": "intermediate",
+      "goldDocIds": [
+        "imm-ana-autoimmune"
+      ],
+      "topDocIds": [
+        "imm-ana-autoimmune",
+        "imm-complement-allergy",
+        "imm-innate-adaptive",
+        "hem-mixing-d-dimer-smear",
+        "hem-coagulation-pt-aptt"
+      ],
+      "rank": 1,
+      "hitAt1": true,
+      "hitAt3": true,
+      "hitAt5": true,
+      "top1": {
+        "docId": "imm-ana-autoimmune",
+        "title": "ANA and Autoimmune Serology: Screening, Titers, Patterns and Confirmation",
+        "score": 0.8015
+      }
+    },
+    {
+      "id": "q-imm-013",
+      "discipline": "Immunology & Serology",
+      "difficulty": "intermediate",
+      "goldDocIds": [
+        "imm-complement-allergy"
+      ],
+      "topDocIds": [
+        "imm-complement-allergy",
+        "imm-ana-autoimmune",
+        "imm-innate-adaptive",
+        "hem-mixing-d-dimer-smear",
+        "chem-thyroid-endocrine"
+      ],
+      "rank": 1,
+      "hitAt1": true,
+      "hitAt3": true,
+      "hitAt5": true,
+      "top1": {
+        "docId": "imm-complement-allergy",
+        "title": "Complement and Allergy Testing: Soluble Effectors and IgE-Mediated Hypersensitivity",
+        "score": 0.8111
+      }
+    },
+    {
+      "id": "q-imm-014",
+      "discipline": "Immunology & Serology",
+      "difficulty": "intermediate",
+      "goldDocIds": [
+        "imm-complement-allergy"
+      ],
+      "topDocIds": [
+        "imm-complement-allergy",
+        "micro-blood-cultures-sepsis",
+        "phleb-anticoagulants-capillary",
+        "imm-innate-adaptive",
+        "mol-infectious-disease"
+      ],
+      "rank": 1,
+      "hitAt1": true,
+      "hitAt3": true,
+      "hitAt5": true,
+      "top1": {
+        "docId": "imm-complement-allergy",
+        "title": "Complement and Allergy Testing: Soluble Effectors and IgE-Mediated Hypersensitivity",
+        "score": 0.7947
+      }
+    },
+    {
+      "id": "q-imm-015",
+      "discipline": "Immunology & Serology",
+      "difficulty": "intermediate",
+      "goldDocIds": [
+        "imm-complement-allergy"
+      ],
+      "topDocIds": [
+        "imm-complement-allergy",
+        "imm-innate-adaptive",
+        "chem-renal-function",
+        "imm-serology-principles",
+        "hem-anemia-reticulocytes"
+      ],
+      "rank": 1,
+      "hitAt1": true,
+      "hitAt3": true,
+      "hitAt5": true,
+      "top1": {
+        "docId": "imm-complement-allergy",
+        "title": "Complement and Allergy Testing: Soluble Effectors and IgE-Mediated Hypersensitivity",
+        "score": 0.7826
+      }
+    },
+    {
+      "id": "q-imm-016",
+      "discipline": "Immunology & Serology",
+      "difficulty": "intermediate",
+      "goldDocIds": [
+        "imm-flow-cytometry"
+      ],
+      "topDocIds": [
+        "imm-flow-cytometry",
+        "hem-wbc-differential-flags",
+        "hem-anemia-reticulocytes",
+        "imm-innate-adaptive",
+        "hem-cbc-indices"
+      ],
+      "rank": 1,
+      "hitAt1": true,
+      "hitAt3": true,
+      "hitAt5": true,
+      "top1": {
+        "docId": "imm-flow-cytometry",
+        "title": "Flow Cytometry Basics: Principles, Panels and Clinical Applications",
+        "score": 0.8382
+      }
+    },
+    {
+      "id": "q-imm-017",
+      "discipline": "Immunology & Serology",
+      "difficulty": "advanced",
+      "goldDocIds": [
+        "imm-ana-autoimmune"
+      ],
+      "topDocIds": [
+        "imm-ana-autoimmune",
+        "imm-innate-adaptive",
+        "ua-renal-disease-patterns",
+        "imm-serology-principles",
+        "imm-complement-allergy"
+      ],
+      "rank": 1,
+      "hitAt1": true,
+      "hitAt3": true,
+      "hitAt5": true,
+      "top1": {
+        "docId": "imm-ana-autoimmune",
+        "title": "ANA and Autoimmune Serology: Screening, Titers, Patterns and Confirmation",
+        "score": 0.7764
+      }
+    },
+    {
+      "id": "q-imm-018",
+      "discipline": "Immunology & Serology",
+      "difficulty": "advanced",
+      "goldDocIds": [
+        "imm-serology-principles"
+      ],
+      "topDocIds": [
+        "imm-serology-principles",
+        "ua-pregnancy-poc-qc",
+        "imm-infectious-serology",
+        "inst-electrochemical-ise",
+        "imm-innate-adaptive"
+      ],
+      "rank": 1,
+      "hitAt1": true,
+      "hitAt3": true,
+      "hitAt5": true,
+      "top1": {
+        "docId": "imm-serology-principles",
+        "title": "Serology Principles: Sensitivity, Specificity, Titers and the Limits of Antibody Detection",
+        "score": 0.8
+      }
+    },
+    {
+      "id": "q-imm-019",
+      "discipline": "Immunology & Serology",
+      "difficulty": "advanced",
+      "goldDocIds": [
+        "imm-complement-allergy",
+        "imm-ana-autoimmune"
+      ],
+      "topDocIds": [
+        "imm-ana-autoimmune",
+        "imm-complement-allergy",
+        "inst-electrochemical-ise",
+        "ua-renal-disease-patterns",
+        "chem-liver-cardiac-biomarkers"
+      ],
+      "rank": 1,
+      "hitAt1": true,
+      "hitAt3": true,
+      "hitAt5": true,
+      "top1": {
+        "docId": "imm-ana-autoimmune",
+        "title": "ANA and Autoimmune Serology: Screening, Titers, Patterns and Confirmation",
+        "score": 0.7882
+      }
+    },
+    {
+      "id": "q-imm-020",
+      "discipline": "Immunology & Serology",
+      "difficulty": "advanced",
+      "goldDocIds": [
+        "imm-flow-cytometry"
+      ],
+      "topDocIds": [
+        "imm-flow-cytometry",
+        "hem-wbc-differential-flags",
+        "inst-hematology-analyzers",
+        "imm-innate-adaptive",
+        "hem-cbc-indices"
+      ],
+      "rank": 1,
+      "hitAt1": true,
+      "hitAt3": true,
+      "hitAt5": true,
+      "top1": {
+        "docId": "imm-flow-cytometry",
+        "title": "Flow Cytometry Basics: Principles, Panels and Clinical Applications",
+        "score": 0.8158
+      }
+    },
+    {
+      "id": "q-inst-001",
+      "discipline": "Laboratory Instrumentation & Maintenance",
+      "difficulty": "foundational",
+      "goldDocIds": [
+        "inst-spectrophotometry-photometry"
+      ],
+      "topDocIds": [
+        "inst-spectrophotometry-photometry",
+        "inst-chemistry-analyzers-hil",
+        "inst-electrochemical-ise",
+        "qa-verification-validation",
+        "hem-cbc-indices"
+      ],
+      "rank": 1,
+      "hitAt1": true,
+      "hitAt3": true,
+      "hitAt5": true,
+      "top1": {
+        "docId": "inst-spectrophotometry-photometry",
+        "title": "Spectrophotometry and Photometric Measurement",
+        "score": 0.8909
+      }
+    },
+    {
+      "id": "q-inst-002",
+      "discipline": "Laboratory Instrumentation & Maintenance",
+      "difficulty": "intermediate",
+      "goldDocIds": [
+        "inst-spectrophotometry-photometry"
+      ],
+      "topDocIds": [
+        "inst-spectrophotometry-photometry",
+        "chem-glucose-diabetes",
+        "inst-chemistry-analyzers-hil",
+        "hem-cbc-indices",
+        "qa-iqc-eqa-proficiency"
+      ],
+      "rank": 1,
+      "hitAt1": true,
+      "hitAt3": true,
+      "hitAt5": true,
+      "top1": {
+        "docId": "inst-spectrophotometry-photometry",
+        "title": "Spectrophotometry and Photometric Measurement",
+        "score": 0.795
+      }
+    },
+    {
+      "id": "q-inst-003",
+      "discipline": "Laboratory Instrumentation & Maintenance",
+      "difficulty": "advanced",
+      "goldDocIds": [
+        "inst-spectrophotometry-photometry"
+      ],
+      "topDocIds": [
+        "inst-spectrophotometry-photometry",
+        "chem-glucose-diabetes",
+        "inst-chemistry-analyzers-hil",
+        "mol-nucleic-acid-extraction-quality",
+        "hem-wbc-differential-flags"
+      ],
+      "rank": 1,
+      "hitAt1": true,
+      "hitAt3": true,
+      "hitAt5": true,
+      "top1": {
+        "docId": "inst-spectrophotometry-photometry",
+        "title": "Spectrophotometry and Photometric Measurement",
+        "score": 0.8131
+      }
+    },
+    {
+      "id": "q-inst-004",
+      "discipline": "Laboratory Instrumentation & Maintenance",
+      "difficulty": "intermediate",
+      "goldDocIds": [
+        "inst-electrochemical-ise"
+      ],
+      "topDocIds": [
+        "inst-electrochemical-ise",
+        "chem-electrolytes-acid-base",
+        "inst-chemistry-analyzers-hil",
+        "phleb-order-of-draw",
+        "phleb-preanalytical-errors"
+      ],
+      "rank": 1,
+      "hitAt1": true,
+      "hitAt3": true,
+      "hitAt5": true,
+      "top1": {
+        "docId": "inst-electrochemical-ise",
+        "title": "Electrochemical Measurement and Ion-Selective Electrodes",
+        "score": 0.8354
+      }
+    },
+    {
+      "id": "q-inst-005",
+      "discipline": "Laboratory Instrumentation & Maintenance",
+      "difficulty": "foundational",
+      "goldDocIds": [
+        "inst-electrochemical-ise"
+      ],
+      "topDocIds": [
+        "bb-abo-rhd-typing-discrepancies",
+        "phleb-preanalytical-errors",
+        "inst-chemistry-analyzers-hil",
+        "ua-pregnancy-poc-qc",
+        "inst-electrochemical-ise"
+      ],
+      "rank": 5,
+      "hitAt1": false,
+      "hitAt3": false,
+      "hitAt5": true,
+      "top1": {
+        "docId": "bb-abo-rhd-typing-discrepancies",
+        "title": "ABO and RhD Typing: Investigating Discrepancies Before Any Unit Is Issued",
+        "score": 0.865
+      }
+    },
+    {
+      "id": "q-inst-006",
+      "discipline": "Laboratory Instrumentation & Maintenance",
+      "difficulty": "advanced",
+      "goldDocIds": [
+        "inst-electrochemical-ise"
+      ],
+      "topDocIds": [
+        "phleb-order-of-draw",
+        "inst-electrochemical-ise",
+        "chem-electrolytes-acid-base",
+        "chem-glucose-diabetes",
+        "chem-preanalytical-analytical-qc"
+      ],
+      "rank": 2,
+      "hitAt1": false,
+      "hitAt3": true,
+      "hitAt5": true,
+      "top1": {
+        "docId": "phleb-order-of-draw",
+        "title": "Order of Draw: Why Tube Sequence Changes the Result",
+        "score": 0.7856
+      }
+    },
+    {
+      "id": "q-inst-007",
+      "discipline": "Laboratory Instrumentation & Maintenance",
+      "difficulty": "intermediate",
+      "goldDocIds": [
+        "inst-hematology-analyzers"
+      ],
+      "topDocIds": [
+        "hem-cbc-indices",
+        "inst-hematology-analyzers",
+        "hem-anemia-reticulocytes",
+        "hem-platelets",
+        "hem-mixing-d-dimer-smear"
+      ],
+      "rank": 2,
+      "hitAt1": false,
+      "hitAt3": true,
+      "hitAt5": true,
+      "top1": {
+        "docId": "hem-cbc-indices",
+        "title": "Reading the Complete Blood Count: Red Cell Indices and Rule-of-Three Checks",
+        "score": 0.8693
+      }
+    },
+    {
+      "id": "q-inst-008",
+      "discipline": "Laboratory Instrumentation & Maintenance",
+      "difficulty": "foundational",
+      "goldDocIds": [
+        "inst-hematology-analyzers"
+      ],
+      "topDocIds": [
+        "inst-hematology-analyzers",
+        "hem-platelets",
+        "hem-cbc-indices",
+        "hem-mixing-d-dimer-smear",
+        "hem-wbc-differential-flags"
+      ],
+      "rank": 1,
+      "hitAt1": true,
+      "hitAt3": true,
+      "hitAt5": true,
+      "top1": {
+        "docId": "inst-hematology-analyzers",
+        "title": "Hematology Analyzers: Impedance, Flow, and the Meaning of Flags",
+        "score": 0.8571
+      }
+    },
+    {
+      "id": "q-inst-009",
+      "discipline": "Laboratory Instrumentation & Maintenance",
+      "difficulty": "intermediate",
+      "goldDocIds": [
+        "inst-hematology-analyzers"
+      ],
+      "topDocIds": [
+        "inst-hematology-analyzers",
+        "hem-cbc-indices",
+        "hem-platelets",
+        "hem-wbc-differential-flags",
+        "hem-anemia-reticulocytes"
+      ],
+      "rank": 1,
+      "hitAt1": true,
+      "hitAt3": true,
+      "hitAt5": true,
+      "top1": {
+        "docId": "inst-hematology-analyzers",
+        "title": "Hematology Analyzers: Impedance, Flow, and the Meaning of Flags",
+        "score": 0.8381
+      }
+    },
+    {
+      "id": "q-inst-010",
+      "discipline": "Laboratory Instrumentation & Maintenance",
+      "difficulty": "advanced",
+      "goldDocIds": [
+        "inst-hematology-analyzers"
+      ],
+      "topDocIds": [
+        "inst-hematology-analyzers",
+        "qa-verification-validation",
+        "hem-cbc-indices",
+        "inst-lis-middleware-autoverification",
+        "hem-wbc-differential-flags"
+      ],
+      "rank": 1,
+      "hitAt1": true,
+      "hitAt3": true,
+      "hitAt5": true,
+      "top1": {
+        "docId": "inst-hematology-analyzers",
+        "title": "Hematology Analyzers: Impedance, Flow, and the Meaning of Flags",
+        "score": 0.805
+      }
+    },
+    {
+      "id": "q-inst-011",
+      "discipline": "Laboratory Instrumentation & Maintenance",
+      "difficulty": "foundational",
+      "goldDocIds": [
+        "inst-chemistry-analyzers-hil"
+      ],
+      "topDocIds": [
+        "inst-chemistry-analyzers-hil",
+        "chem-preanalytical-analytical-qc",
+        "phleb-preanalytical-errors",
+        "hem-cbc-indices",
+        "chem-electrolytes-acid-base"
+      ],
+      "rank": 1,
+      "hitAt1": true,
+      "hitAt3": true,
+      "hitAt5": true,
+      "top1": {
+        "docId": "inst-chemistry-analyzers-hil",
+        "title": "Chemistry Analyzers, HIL Indices, and Sample Integrity",
+        "score": 0.88
+      }
+    },
+    {
+      "id": "q-inst-012",
+      "discipline": "Laboratory Instrumentation & Maintenance",
+      "difficulty": "intermediate",
+      "goldDocIds": [
+        "inst-chemistry-analyzers-hil"
+      ],
+      "topDocIds": [
+        "inst-chemistry-analyzers-hil",
+        "chem-electrolytes-acid-base",
+        "phleb-preanalytical-errors",
+        "chem-preanalytical-analytical-qc",
+        "chem-glucose-diabetes"
+      ],
+      "rank": 1,
+      "hitAt1": true,
+      "hitAt3": true,
+      "hitAt5": true,
+      "top1": {
+        "docId": "inst-chemistry-analyzers-hil",
+        "title": "Chemistry Analyzers, HIL Indices, and Sample Integrity",
+        "score": 0.8003
+      }
+    },
+    {
+      "id": "q-inst-013",
+      "discipline": "Laboratory Instrumentation & Maintenance",
+      "difficulty": "advanced",
+      "goldDocIds": [
+        "inst-chemistry-analyzers-hil"
+      ],
+      "topDocIds": [
+        "inst-chemistry-analyzers-hil",
+        "chem-preanalytical-analytical-qc",
+        "imm-innate-adaptive",
+        "phleb-preanalytical-errors",
+        "hem-cbc-indices"
+      ],
+      "rank": 1,
+      "hitAt1": true,
+      "hitAt3": true,
+      "hitAt5": true,
+      "top1": {
+        "docId": "inst-chemistry-analyzers-hil",
+        "title": "Chemistry Analyzers, HIL Indices, and Sample Integrity",
+        "score": 0.7822
+      }
+    },
+    {
+      "id": "q-inst-014",
+      "discipline": "Laboratory Instrumentation & Maintenance",
+      "difficulty": "intermediate",
+      "goldDocIds": [
+        "inst-chemistry-analyzers-hil"
+      ],
+      "topDocIds": [
+        "inst-chemistry-analyzers-hil",
+        "chem-preanalytical-analytical-qc",
+        "inst-lis-middleware-autoverification",
+        "inst-spectrophotometry-photometry",
+        "phleb-preanalytical-errors"
+      ],
+      "rank": 1,
+      "hitAt1": true,
+      "hitAt3": true,
+      "hitAt5": true,
+      "top1": {
+        "docId": "inst-chemistry-analyzers-hil",
+        "title": "Chemistry Analyzers, HIL Indices, and Sample Integrity",
+        "score": 0.864
+      }
+    },
+    {
+      "id": "q-inst-015",
+      "discipline": "Laboratory Instrumentation & Maintenance",
+      "difficulty": "foundational",
+      "goldDocIds": [
+        "inst-pipettes-balances-centrifuges"
+      ],
+      "topDocIds": [
+        "inst-pipettes-balances-centrifuges",
+        "qa-root-cause-capa",
+        "phleb-patient-identification",
+        "phleb-order-of-draw",
+        "phleb-blood-culture-special"
+      ],
+      "rank": 1,
+      "hitAt1": true,
+      "hitAt3": true,
+      "hitAt5": true,
+      "top1": {
+        "docId": "inst-pipettes-balances-centrifuges",
+        "title": "Pipettes, Balances, Centrifuges, and Calibration Fundamentals",
+        "score": 0.8218
+      }
+    },
+    {
+      "id": "q-inst-016",
+      "discipline": "Laboratory Instrumentation & Maintenance",
+      "difficulty": "intermediate",
+      "goldDocIds": [
+        "inst-pipettes-balances-centrifuges"
+      ],
+      "topDocIds": [
+        "inst-pipettes-balances-centrifuges",
+        "inst-spectrophotometry-photometry",
+        "mol-nucleic-acid-extraction-quality",
+        "mol-pcr-qpcr-contamination",
+        "inst-chemistry-analyzers-hil"
+      ],
+      "rank": 1,
+      "hitAt1": true,
+      "hitAt3": true,
+      "hitAt5": true,
+      "top1": {
+        "docId": "inst-pipettes-balances-centrifuges",
+        "title": "Pipettes, Balances, Centrifuges, and Calibration Fundamentals",
+        "score": 0.7772
+      }
+    },
+    {
+      "id": "q-inst-017",
+      "discipline": "Laboratory Instrumentation & Maintenance",
+      "difficulty": "intermediate",
+      "goldDocIds": [
+        "inst-pipettes-balances-centrifuges"
+      ],
+      "topDocIds": [
+        "inst-pipettes-balances-centrifuges",
+        "inst-spectrophotometry-photometry",
+        "inst-electrochemical-ise",
+        "qa-accreditation-readiness",
+        "hem-wbc-differential-flags"
+      ],
+      "rank": 1,
+      "hitAt1": true,
+      "hitAt3": true,
+      "hitAt5": true,
+      "top1": {
+        "docId": "inst-pipettes-balances-centrifuges",
+        "title": "Pipettes, Balances, Centrifuges, and Calibration Fundamentals",
+        "score": 0.8514
+      }
+    },
+    {
+      "id": "q-inst-018",
+      "discipline": "Laboratory Instrumentation & Maintenance",
+      "difficulty": "intermediate",
+      "goldDocIds": [
+        "inst-lis-middleware-autoverification"
+      ],
+      "topDocIds": [
+        "inst-lis-middleware-autoverification",
+        "inst-chemistry-analyzers-hil",
+        "qa-iqc-eqa-proficiency",
+        "chem-renal-function",
+        "phleb-anticoagulants-capillary"
+      ],
+      "rank": 1,
+      "hitAt1": true,
+      "hitAt3": true,
+      "hitAt5": true,
+      "top1": {
+        "docId": "inst-lis-middleware-autoverification",
+        "title": "LIS Interfaces, Middleware, and Autoverification",
+        "score": 0.7867
+      }
+    },
+    {
+      "id": "q-inst-019",
+      "discipline": "Laboratory Instrumentation & Maintenance",
+      "difficulty": "foundational",
+      "goldDocIds": [
+        "inst-lis-middleware-autoverification"
+      ],
+      "topDocIds": [
+        "inst-lis-middleware-autoverification",
+        "inst-chemistry-analyzers-hil",
+        "qa-root-cause-capa",
+        "chem-renal-function",
+        "imm-innate-adaptive"
+      ],
+      "rank": 1,
+      "hitAt1": true,
+      "hitAt3": true,
+      "hitAt5": true,
+      "top1": {
+        "docId": "inst-lis-middleware-autoverification",
+        "title": "LIS Interfaces, Middleware, and Autoverification",
+        "score": 0.82
+      }
+    },
+    {
+      "id": "q-inst-020",
+      "discipline": "Laboratory Instrumentation & Maintenance",
+      "difficulty": "intermediate",
+      "goldDocIds": [
+        "inst-lis-middleware-autoverification"
+      ],
+      "topDocIds": [
+        "inst-lis-middleware-autoverification",
+        "qa-document-control-audits",
+        "mgmt-documentation-records",
+        "qa-root-cause-capa",
+        "bb-crossmatch-pretransfusion-testing"
+      ],
+      "rank": 1,
+      "hitAt1": true,
+      "hitAt3": true,
+      "hitAt5": true,
+      "top1": {
+        "docId": "inst-lis-middleware-autoverification",
+        "title": "LIS Interfaces, Middleware, and Autoverification",
+        "score": 0.904
+      }
+    },
+    {
+      "id": "q-mgmt-001",
+      "discipline": "Laboratory Management, Documentation, Ethics & Biosafety",
+      "difficulty": "foundational",
+      "goldDocIds": [
+        "mgmt-leadership-staffing-competency"
+      ],
+      "topDocIds": [
+        "qa-root-cause-capa",
+        "mgmt-leadership-staffing-competency",
+        "mgmt-incident-reporting-just-culture",
+        "inst-lis-middleware-autoverification",
+        "micro-specimen-collection-culture-basics"
+      ],
+      "rank": 2,
+      "hitAt1": false,
+      "hitAt3": true,
+      "hitAt5": true,
+      "top1": {
+        "docId": "qa-root-cause-capa",
+        "title": "Nonconformities, Root-Cause Analysis and Corrective Action",
+        "score": 0.82
+      }
+    },
+    {
+      "id": "q-mgmt-002",
+      "discipline": "Laboratory Management, Documentation, Ethics & Biosafety",
+      "difficulty": "foundational",
+      "goldDocIds": [
+        "mgmt-leadership-staffing-competency"
+      ],
+      "topDocIds": [
+        "mgmt-leadership-staffing-competency",
+        "qa-document-control-audits",
+        "qa-accreditation-readiness",
+        "mol-pharmacogenomics",
+        "qa-verification-validation"
+      ],
+      "rank": 1,
+      "hitAt1": true,
+      "hitAt3": true,
+      "hitAt5": true,
+      "top1": {
+        "docId": "mgmt-leadership-staffing-competency",
+        "title": "Leadership, Staffing and Competency in the Laboratory",
+        "score": 0.8333
+      }
+    },
+    {
+      "id": "q-mgmt-003",
+      "discipline": "Laboratory Management, Documentation, Ethics & Biosafety",
+      "difficulty": "intermediate",
+      "goldDocIds": [
+        "mgmt-leadership-staffing-competency"
+      ],
+      "topDocIds": [
+        "mgmt-leadership-staffing-competency",
+        "qa-document-control-audits",
+        "qa-accreditation-readiness",
+        "mgmt-chemical-electrical-fire-safety",
+        "mgmt-biosafety-risk-assessment"
+      ],
+      "rank": 1,
+      "hitAt1": true,
+      "hitAt3": true,
+      "hitAt5": true,
+      "top1": {
+        "docId": "mgmt-leadership-staffing-competency",
+        "title": "Leadership, Staffing and Competency in the Laboratory",
+        "score": 0.7943
+      }
+    },
+    {
+      "id": "q-mgmt-004",
+      "discipline": "Laboratory Management, Documentation, Ethics & Biosafety",
+      "difficulty": "intermediate",
+      "goldDocIds": [
+        "mgmt-leadership-staffing-competency"
+      ],
+      "topDocIds": [
+        "mgmt-leadership-staffing-competency",
+        "qa-document-control-audits",
+        "mol-pharmacogenomics",
+        "qa-accreditation-readiness",
+        "mgmt-biosafety-risk-assessment"
+      ],
+      "rank": 1,
+      "hitAt1": true,
+      "hitAt3": true,
+      "hitAt5": true,
+      "top1": {
+        "docId": "mgmt-leadership-staffing-competency",
+        "title": "Leadership, Staffing and Competency in the Laboratory",
+        "score": 0.8182
+      }
+    },
+    {
+      "id": "q-mgmt-005",
+      "discipline": "Laboratory Management, Documentation, Ethics & Biosafety",
+      "difficulty": "foundational",
+      "goldDocIds": [
+        "mgmt-documentation-records"
+      ],
+      "topDocIds": [
+        "qa-root-cause-capa",
+        "micro-aerobic-anaerobic-culture-id",
+        "chem-renal-function",
+        "ua-physical-chemical-examination",
+        "qa-verification-validation"
+      ],
+      "rank": null,
+      "hitAt1": false,
+      "hitAt3": false,
+      "hitAt5": false,
+      "top1": {
+        "docId": "qa-root-cause-capa",
+        "title": "Nonconformities, Root-Cause Analysis and Corrective Action",
+        "score": 0.7917
+      }
+    },
+    {
+      "id": "q-mgmt-006",
+      "discipline": "Laboratory Management, Documentation, Ethics & Biosafety",
+      "difficulty": "intermediate",
+      "goldDocIds": [
+        "mgmt-documentation-records"
+      ],
+      "topDocIds": [
+        "qa-root-cause-capa",
+        "phleb-preanalytical-errors",
+        "chem-electrolytes-acid-base",
+        "inst-electrochemical-ise",
+        "qa-accreditation-readiness"
+      ],
+      "rank": null,
+      "hitAt1": false,
+      "hitAt3": false,
+      "hitAt5": false,
+      "top1": {
+        "docId": "qa-root-cause-capa",
+        "title": "Nonconformities, Root-Cause Analysis and Corrective Action",
+        "score": 0.7855
+      }
+    },
+    {
+      "id": "q-mgmt-007",
+      "discipline": "Laboratory Management, Documentation, Ethics & Biosafety",
+      "difficulty": "intermediate",
+      "goldDocIds": [
+        "mgmt-documentation-records"
+      ],
+      "topDocIds": [
+        "mgmt-documentation-records",
+        "inst-lis-middleware-autoverification",
+        "hem-wbc-differential-flags",
+        "chem-liver-cardiac-biomarkers",
+        "bb-abo-rhd-typing-discrepancies"
+      ],
+      "rank": 1,
+      "hitAt1": true,
+      "hitAt3": true,
+      "hitAt5": true,
+      "top1": {
+        "docId": "mgmt-documentation-records",
+        "title": "Documentation, Medical Records and Report Integrity",
+        "score": 0.916
+      }
+    },
+    {
+      "id": "q-mgmt-008",
+      "discipline": "Laboratory Management, Documentation, Ethics & Biosafety",
+      "difficulty": "foundational",
+      "goldDocIds": [
+        "mgmt-documentation-records"
+      ],
+      "topDocIds": [
+        "inst-lis-middleware-autoverification",
+        "qa-document-control-audits",
+        "mgmt-documentation-records",
+        "qa-root-cause-capa",
+        "phleb-patient-identification"
+      ],
+      "rank": 3,
+      "hitAt1": false,
+      "hitAt3": true,
+      "hitAt5": true,
+      "top1": {
+        "docId": "inst-lis-middleware-autoverification",
+        "title": "LIS Interfaces, Middleware, and Autoverification",
+        "score": 0.92
+      }
+    },
+    {
+      "id": "q-mgmt-009",
+      "discipline": "Laboratory Management, Documentation, Ethics & Biosafety",
+      "difficulty": "advanced",
+      "goldDocIds": [
+        "mgmt-documentation-records"
+      ],
+      "topDocIds": [
+        "mgmt-documentation-records",
+        "phleb-preanalytical-errors",
+        "qa-document-control-audits",
+        "mol-variant-interpretation",
+        "mgmt-biosafety-risk-assessment"
+      ],
+      "rank": 1,
+      "hitAt1": true,
+      "hitAt3": true,
+      "hitAt5": true,
+      "top1": {
+        "docId": "mgmt-documentation-records",
+        "title": "Documentation, Medical Records and Report Integrity",
+        "score": 0.8743
+      }
+    },
+    {
+      "id": "q-mgmt-010",
+      "discipline": "Laboratory Management, Documentation, Ethics & Biosafety",
+      "difficulty": "foundational",
+      "goldDocIds": [
+        "mgmt-informed-consent-genetic-privacy"
+      ],
+      "topDocIds": [
+        "mgmt-informed-consent-genetic-privacy",
+        "mol-pharmacogenomics",
+        "mol-infectious-disease",
+        "imm-flow-cytometry",
+        "mol-variant-interpretation"
+      ],
+      "rank": 1,
+      "hitAt1": true,
+      "hitAt3": true,
+      "hitAt5": true,
+      "top1": {
+        "docId": "mgmt-informed-consent-genetic-privacy",
+        "title": "Informed Consent, Genetic Privacy and Ethical Return of Results",
+        "score": 0.885
+      }
+    },
+    {
+      "id": "q-mgmt-011",
+      "discipline": "Laboratory Management, Documentation, Ethics & Biosafety",
+      "difficulty": "intermediate",
+      "goldDocIds": [
+        "mgmt-informed-consent-genetic-privacy"
+      ],
+      "topDocIds": [
+        "mgmt-informed-consent-genetic-privacy",
+        "mol-variant-interpretation",
+        "mol-sanger-ngs-basics",
+        "hem-coagulation-pt-aptt",
+        "imm-innate-adaptive"
+      ],
+      "rank": 1,
+      "hitAt1": true,
+      "hitAt3": true,
+      "hitAt5": true,
+      "top1": {
+        "docId": "mgmt-informed-consent-genetic-privacy",
+        "title": "Informed Consent, Genetic Privacy and Ethical Return of Results",
+        "score": 0.895
+      }
+    },
+    {
+      "id": "q-mgmt-012",
+      "discipline": "Laboratory Management, Documentation, Ethics & Biosafety",
+      "difficulty": "intermediate",
+      "goldDocIds": [
+        "mgmt-informed-consent-genetic-privacy"
+      ],
+      "topDocIds": [
+        "mgmt-informed-consent-genetic-privacy",
+        "mol-variant-interpretation",
+        "mol-sanger-ngs-basics",
+        "mol-pharmacogenomics",
+        "phleb-order-of-draw"
+      ],
+      "rank": 1,
+      "hitAt1": true,
+      "hitAt3": true,
+      "hitAt5": true,
+      "top1": {
+        "docId": "mgmt-informed-consent-genetic-privacy",
+        "title": "Informed Consent, Genetic Privacy and Ethical Return of Results",
+        "score": 0.824
+      }
+    },
+    {
+      "id": "q-mgmt-013",
+      "discipline": "Laboratory Management, Documentation, Ethics & Biosafety",
+      "difficulty": "advanced",
+      "goldDocIds": [
+        "mgmt-informed-consent-genetic-privacy"
+      ],
+      "topDocIds": [
+        "mgmt-informed-consent-genetic-privacy",
+        "mol-pharmacogenomics",
+        "mol-variant-interpretation",
+        "imm-flow-cytometry",
+        "mol-sanger-ngs-basics"
+      ],
+      "rank": 1,
+      "hitAt1": true,
+      "hitAt3": true,
+      "hitAt5": true,
+      "top1": {
+        "docId": "mgmt-informed-consent-genetic-privacy",
+        "title": "Informed Consent, Genetic Privacy and Ethical Return of Results",
+        "score": 0.8462
+      }
+    },
+    {
+      "id": "q-mgmt-014",
+      "discipline": "Laboratory Management, Documentation, Ethics & Biosafety",
+      "difficulty": "foundational",
+      "goldDocIds": [
+        "mgmt-biosafety-risk-assessment"
+      ],
+      "topDocIds": [
+        "mgmt-biosafety-risk-assessment",
+        "micro-mycobacteria-fungi-specialized-identification",
+        "qa-root-cause-capa",
+        "qa-document-control-audits",
+        "imm-innate-adaptive"
+      ],
+      "rank": 1,
+      "hitAt1": true,
+      "hitAt3": true,
+      "hitAt5": true,
+      "top1": {
+        "docId": "mgmt-biosafety-risk-assessment",
+        "title": "Biosafety Levels, Risk Assessment and Containment Principles",
+        "score": 0.8
+      }
+    },
+    {
+      "id": "q-mgmt-015",
+      "discipline": "Laboratory Management, Documentation, Ethics & Biosafety",
+      "difficulty": "intermediate",
+      "goldDocIds": [
+        "mgmt-biosafety-risk-assessment"
+      ],
+      "topDocIds": [
+        "mgmt-biosafety-risk-assessment",
+        "mgmt-chemical-electrical-fire-safety",
+        "micro-mycobacteria-fungi-specialized-identification",
+        "mol-infectious-disease",
+        "mgmt-incident-reporting-just-culture"
+      ],
+      "rank": 1,
+      "hitAt1": true,
+      "hitAt3": true,
+      "hitAt5": true,
+      "top1": {
+        "docId": "mgmt-biosafety-risk-assessment",
+        "title": "Biosafety Levels, Risk Assessment and Containment Principles",
+        "score": 0.8
+      }
+    },
+    {
+      "id": "q-mgmt-016",
+      "discipline": "Laboratory Management, Documentation, Ethics & Biosafety",
+      "difficulty": "intermediate",
+      "goldDocIds": [
+        "mgmt-biosafety-risk-assessment"
+      ],
+      "topDocIds": [
+        "qa-accreditation-readiness",
+        "mgmt-incident-reporting-just-culture",
+        "mgmt-biosafety-risk-assessment",
+        "micro-aerobic-anaerobic-culture-id",
+        "phleb-patient-identification"
+      ],
+      "rank": 3,
+      "hitAt1": false,
+      "hitAt3": true,
+      "hitAt5": true,
+      "top1": {
+        "docId": "qa-accreditation-readiness",
+        "title": "Becoming and Staying Accredited: ISO 15189, CAP and CLIA",
+        "score": 0.7745
+      }
+    },
+    {
+      "id": "q-mgmt-017",
+      "discipline": "Laboratory Management, Documentation, Ethics & Biosafety",
+      "difficulty": "foundational",
+      "goldDocIds": [
+        "mgmt-chemical-electrical-fire-safety"
+      ],
+      "topDocIds": [
+        "mgmt-chemical-electrical-fire-safety",
+        "phleb-preanalytical-errors",
+        "inst-lis-middleware-autoverification",
+        "ua-physical-chemical-examination",
+        "inst-electrochemical-ise"
+      ],
+      "rank": 1,
+      "hitAt1": true,
+      "hitAt3": true,
+      "hitAt5": true,
+      "top1": {
+        "docId": "mgmt-chemical-electrical-fire-safety",
+        "title": "Chemical, Electrical and Fire Safety in the Laboratory",
+        "score": 0.8578
+      }
+    },
+    {
+      "id": "q-mgmt-018",
+      "discipline": "Laboratory Management, Documentation, Ethics & Biosafety",
+      "difficulty": "intermediate",
+      "goldDocIds": [
+        "mgmt-chemical-electrical-fire-safety"
+      ],
+      "topDocIds": [
+        "mgmt-chemical-electrical-fire-safety",
+        "qa-westgard-investigation",
+        "qa-verification-validation",
+        "inst-pipettes-balances-centrifuges",
+        "ua-dipstick-interferences-qc"
+      ],
+      "rank": 1,
+      "hitAt1": true,
+      "hitAt3": true,
+      "hitAt5": true,
+      "top1": {
+        "docId": "mgmt-chemical-electrical-fire-safety",
+        "title": "Chemical, Electrical and Fire Safety in the Laboratory",
+        "score": 0.7771
+      }
+    },
+    {
+      "id": "q-mgmt-019",
+      "discipline": "Laboratory Management, Documentation, Ethics & Biosafety",
+      "difficulty": "intermediate",
+      "goldDocIds": [
+        "mgmt-chemical-electrical-fire-safety"
+      ],
+      "topDocIds": [
+        "mgmt-chemical-electrical-fire-safety",
+        "qa-root-cause-capa",
+        "phleb-patient-identification",
+        "mgmt-informed-consent-genetic-privacy",
+        "chem-renal-function"
+      ],
+      "rank": 1,
+      "hitAt1": true,
+      "hitAt3": true,
+      "hitAt5": true,
+      "top1": {
+        "docId": "mgmt-chemical-electrical-fire-safety",
+        "title": "Chemical, Electrical and Fire Safety in the Laboratory",
+        "score": 0.8743
+      }
+    },
+    {
+      "id": "q-mgmt-020",
+      "discipline": "Laboratory Management, Documentation, Ethics & Biosafety",
+      "difficulty": "advanced",
+      "goldDocIds": [
+        "mgmt-incident-reporting-just-culture"
+      ],
+      "topDocIds": [
+        "mgmt-incident-reporting-just-culture",
+        "qa-root-cause-capa",
+        "mgmt-leadership-staffing-competency",
+        "phleb-patient-identification",
+        "qa-document-control-audits"
+      ],
+      "rank": 1,
+      "hitAt1": true,
+      "hitAt3": true,
+      "hitAt5": true,
+      "top1": {
+        "docId": "mgmt-incident-reporting-just-culture",
+        "title": "Incident Reporting, Just Culture and Learning from Error",
+        "score": 0.8062
+      }
+    },
+    {
+      "id": "q-micro-001",
+      "discipline": "Microbiology & Parasitology",
+      "difficulty": "foundational",
+      "goldDocIds": [
+        "micro-blood-cultures-sepsis"
+      ],
+      "topDocIds": [
+        "micro-blood-cultures-sepsis",
+        "phleb-blood-culture-special",
+        "micro-specimen-collection-culture-basics",
+        "micro-aerobic-anaerobic-culture-id",
+        "bb-transfusion-reactions-hemovigilance"
+      ],
+      "rank": 1,
+      "hitAt1": true,
+      "hitAt3": true,
+      "hitAt5": true,
+      "top1": {
+        "docId": "micro-blood-cultures-sepsis",
+        "title": "Blood Cultures and the Laboratory Response to Sepsis",
+        "score": 0.8831
+      }
+    },
+    {
+      "id": "q-micro-002",
+      "discipline": "Microbiology & Parasitology",
+      "difficulty": "intermediate",
+      "goldDocIds": [
+        "micro-blood-cultures-sepsis"
+      ],
+      "topDocIds": [
+        "phleb-blood-culture-special",
+        "micro-blood-cultures-sepsis",
+        "phleb-order-of-draw",
+        "micro-specimen-collection-culture-basics",
+        "chem-glucose-diabetes"
+      ],
+      "rank": 2,
+      "hitAt1": false,
+      "hitAt3": true,
+      "hitAt5": true,
+      "top1": {
+        "docId": "phleb-blood-culture-special",
+        "title": "Blood Cultures and Special Populations: Collection Priorities for Children and Older Adults",
+        "score": 0.8653
+      }
+    },
+    {
+      "id": "q-micro-003",
+      "discipline": "Microbiology & Parasitology",
+      "difficulty": "intermediate",
+      "goldDocIds": [
+        "micro-blood-cultures-sepsis"
+      ],
+      "topDocIds": [
+        "micro-blood-cultures-sepsis",
+        "phleb-blood-culture-special",
+        "micro-specimen-collection-culture-basics",
+        "micro-aerobic-anaerobic-culture-id",
+        "phleb-order-of-draw"
+      ],
+      "rank": 1,
+      "hitAt1": true,
+      "hitAt3": true,
+      "hitAt5": true,
+      "top1": {
+        "docId": "micro-blood-cultures-sepsis",
+        "title": "Blood Cultures and the Laboratory Response to Sepsis",
+        "score": 0.8032
+      }
+    },
+    {
+      "id": "q-micro-004",
+      "discipline": "Microbiology & Parasitology",
+      "difficulty": "foundational",
+      "goldDocIds": [
+        "micro-direct-microscopy-gram-stain"
+      ],
+      "topDocIds": [
+        "ua-body-fluids-cell-counts",
+        "micro-aerobic-anaerobic-culture-id",
+        "micro-direct-microscopy-gram-stain",
+        "micro-blood-cultures-sepsis",
+        "phleb-order-of-draw"
+      ],
+      "rank": 3,
+      "hitAt1": false,
+      "hitAt3": true,
+      "hitAt5": true,
+      "top1": {
+        "docId": "ua-body-fluids-cell-counts",
+        "title": "Body Fluid Analysis: Cell Counts, Differential, and Chemistry",
+        "score": 0.795
+      }
+    },
+    {
+      "id": "q-micro-005",
+      "discipline": "Microbiology & Parasitology",
+      "difficulty": "intermediate",
+      "goldDocIds": [
+        "micro-direct-microscopy-gram-stain"
+      ],
+      "topDocIds": [
+        "micro-direct-microscopy-gram-stain",
+        "micro-aerobic-anaerobic-culture-id",
+        "micro-blood-cultures-sepsis",
+        "micro-specimen-collection-culture-basics",
+        "ua-body-fluids-cell-counts"
+      ],
+      "rank": 1,
+      "hitAt1": true,
+      "hitAt3": true,
+      "hitAt5": true,
+      "top1": {
+        "docId": "micro-direct-microscopy-gram-stain",
+        "title": "Direct Microscopy and the Gram Stain",
+        "score": 0.8378
+      }
+    },
+    {
+      "id": "q-micro-006",
+      "discipline": "Microbiology & Parasitology",
+      "difficulty": "advanced",
+      "goldDocIds": [
+        "micro-direct-microscopy-gram-stain"
+      ],
+      "topDocIds": [
+        "micro-direct-microscopy-gram-stain",
+        "chem-glucose-diabetes",
+        "inst-hematology-analyzers",
+        "hem-cbc-indices",
+        "micro-specimen-collection-culture-basics"
+      ],
+      "rank": 1,
+      "hitAt1": true,
+      "hitAt3": true,
+      "hitAt5": true,
+      "top1": {
+        "docId": "micro-direct-microscopy-gram-stain",
+        "title": "Direct Microscopy and the Gram Stain",
+        "score": 0.7583
+      }
+    },
+    {
+      "id": "q-micro-007",
+      "discipline": "Microbiology & Parasitology",
+      "difficulty": "intermediate",
+      "goldDocIds": [
+        "micro-direct-microscopy-gram-stain"
+      ],
+      "topDocIds": [
+        "micro-direct-microscopy-gram-stain",
+        "hem-mixing-d-dimer-smear",
+        "mol-infectious-disease",
+        "micro-mycobacteria-fungi-specialized-identification",
+        "mol-variant-interpretation"
+      ],
+      "rank": 1,
+      "hitAt1": true,
+      "hitAt3": true,
+      "hitAt5": true,
+      "top1": {
+        "docId": "micro-direct-microscopy-gram-stain",
+        "title": "Direct Microscopy and the Gram Stain",
+        "score": 0.8207
+      }
+    },
+    {
+      "id": "q-micro-008",
+      "discipline": "Microbiology & Parasitology",
+      "difficulty": "foundational",
+      "goldDocIds": [
+        "micro-specimen-collection-culture-basics"
+      ],
+      "topDocIds": [
+        "micro-aerobic-anaerobic-culture-id",
+        "micro-specimen-collection-culture-basics",
+        "micro-blood-cultures-sepsis",
+        "mgmt-biosafety-risk-assessment",
+        "phleb-blood-culture-special"
+      ],
+      "rank": 2,
+      "hitAt1": false,
+      "hitAt3": true,
+      "hitAt5": true,
+      "top1": {
+        "docId": "micro-aerobic-anaerobic-culture-id",
+        "title": "Aerobic and Anaerobic Culture, Identification, and Rapid Tests",
+        "score": 0.8711
+      }
+    },
+    {
+      "id": "q-micro-009",
+      "discipline": "Microbiology & Parasitology",
+      "difficulty": "intermediate",
+      "goldDocIds": [
+        "micro-specimen-collection-culture-basics"
+      ],
+      "topDocIds": [
+        "micro-specimen-collection-culture-basics",
+        "micro-direct-microscopy-gram-stain",
+        "micro-blood-cultures-sepsis",
+        "micro-aerobic-anaerobic-culture-id",
+        "ua-microscopic-sediment"
+      ],
+      "rank": 1,
+      "hitAt1": true,
+      "hitAt3": true,
+      "hitAt5": true,
+      "top1": {
+        "docId": "micro-specimen-collection-culture-basics",
+        "title": "Specimen Collection, Transport, and Culture Basics",
+        "score": 0.7587
+      }
+    },
+    {
+      "id": "q-micro-010",
+      "discipline": "Microbiology & Parasitology",
+      "difficulty": "foundational",
+      "goldDocIds": [
+        "micro-aerobic-anaerobic-culture-id"
+      ],
+      "topDocIds": [
+        "micro-aerobic-anaerobic-culture-id",
+        "imm-serology-principles",
+        "bb-antibody-screen-identification",
+        "imm-innate-adaptive",
+        "imm-infectious-serology"
+      ],
+      "rank": 1,
+      "hitAt1": true,
+      "hitAt3": true,
+      "hitAt5": true,
+      "top1": {
+        "docId": "micro-aerobic-anaerobic-culture-id",
+        "title": "Aerobic and Anaerobic Culture, Identification, and Rapid Tests",
+        "score": 0.85
+      }
+    },
+    {
+      "id": "q-micro-011",
+      "discipline": "Microbiology & Parasitology",
+      "difficulty": "intermediate",
+      "goldDocIds": [
+        "micro-aerobic-anaerobic-culture-id"
+      ],
+      "topDocIds": [
+        "micro-aerobic-anaerobic-culture-id",
+        "micro-mycobacteria-fungi-specialized-identification",
+        "micro-direct-microscopy-gram-stain",
+        "micro-blood-cultures-sepsis",
+        "micro-specimen-collection-culture-basics"
+      ],
+      "rank": 1,
+      "hitAt1": true,
+      "hitAt3": true,
+      "hitAt5": true,
+      "top1": {
+        "docId": "micro-aerobic-anaerobic-culture-id",
+        "title": "Aerobic and Anaerobic Culture, Identification, and Rapid Tests",
+        "score": 0.8611
+      }
+    },
+    {
+      "id": "q-micro-012",
+      "discipline": "Microbiology & Parasitology",
+      "difficulty": "intermediate",
+      "goldDocIds": [
+        "micro-aerobic-anaerobic-culture-id"
+      ],
+      "topDocIds": [
+        "micro-aerobic-anaerobic-culture-id",
+        "micro-direct-microscopy-gram-stain",
+        "micro-specimen-collection-culture-basics",
+        "micro-blood-cultures-sepsis",
+        "ua-physical-chemical-examination"
+      ],
+      "rank": 1,
+      "hitAt1": true,
+      "hitAt3": true,
+      "hitAt5": true,
+      "top1": {
+        "docId": "micro-aerobic-anaerobic-culture-id",
+        "title": "Aerobic and Anaerobic Culture, Identification, and Rapid Tests",
+        "score": 0.7878
+      }
+    },
+    {
+      "id": "q-micro-013",
+      "discipline": "Microbiology & Parasitology",
+      "difficulty": "foundational",
+      "goldDocIds": [
+        "micro-ast-resistance-interpretation"
+      ],
+      "topDocIds": [
+        "micro-ast-resistance-interpretation",
+        "micro-mycobacteria-fungi-specialized-identification",
+        "mol-pharmacogenomics",
+        "micro-blood-cultures-sepsis",
+        "qa-verification-validation"
+      ],
+      "rank": 1,
+      "hitAt1": true,
+      "hitAt3": true,
+      "hitAt5": true,
+      "top1": {
+        "docId": "micro-ast-resistance-interpretation",
+        "title": "Antimicrobial Susceptibility Testing and Resistance Interpretation",
+        "score": 0.7859
+      }
+    },
+    {
+      "id": "q-micro-014",
+      "discipline": "Microbiology & Parasitology",
+      "difficulty": "advanced",
+      "goldDocIds": [
+        "micro-ast-resistance-interpretation"
+      ],
+      "topDocIds": [
+        "micro-ast-resistance-interpretation",
+        "micro-aerobic-anaerobic-culture-id",
+        "chem-renal-function",
+        "ua-renal-disease-patterns",
+        "ua-pregnancy-poc-qc"
+      ],
+      "rank": 1,
+      "hitAt1": true,
+      "hitAt3": true,
+      "hitAt5": true,
+      "top1": {
+        "docId": "micro-ast-resistance-interpretation",
+        "title": "Antimicrobial Susceptibility Testing and Resistance Interpretation",
+        "score": 0.7628
+      }
+    },
+    {
+      "id": "q-micro-015",
+      "discipline": "Microbiology & Parasitology",
+      "difficulty": "advanced",
+      "goldDocIds": [
+        "micro-ast-resistance-interpretation"
+      ],
+      "topDocIds": [
+        "micro-ast-resistance-interpretation",
+        "micro-mycobacteria-fungi-specialized-identification",
+        "micro-blood-cultures-sepsis",
+        "micro-aerobic-anaerobic-culture-id",
+        "micro-direct-microscopy-gram-stain"
+      ],
+      "rank": 1,
+      "hitAt1": true,
+      "hitAt3": true,
+      "hitAt5": true,
+      "top1": {
+        "docId": "micro-ast-resistance-interpretation",
+        "title": "Antimicrobial Susceptibility Testing and Resistance Interpretation",
+        "score": 0.7671
+      }
+    },
+    {
+      "id": "q-micro-016",
+      "discipline": "Microbiology & Parasitology",
+      "difficulty": "intermediate",
+      "goldDocIds": [
+        "micro-blood-cultures-sepsis"
+      ],
+      "topDocIds": [
+        "phleb-blood-culture-special",
+        "micro-blood-cultures-sepsis",
+        "phleb-patient-identification",
+        "micro-specimen-collection-culture-basics",
+        "bb-components-storage-administration"
+      ],
+      "rank": 2,
+      "hitAt1": false,
+      "hitAt3": true,
+      "hitAt5": true,
+      "top1": {
+        "docId": "phleb-blood-culture-special",
+        "title": "Blood Cultures and Special Populations: Collection Priorities for Children and Older Adults",
+        "score": 0.7978
+      }
+    },
+    {
+      "id": "q-micro-017",
+      "discipline": "Microbiology & Parasitology",
+      "difficulty": "foundational",
+      "goldDocIds": [
+        "micro-mycobacteria-fungi-specialized-identification"
+      ],
+      "topDocIds": [
+        "micro-mycobacteria-fungi-specialized-identification",
+        "mol-infectious-disease",
+        "micro-direct-microscopy-gram-stain",
+        "mol-nucleic-acid-extraction-quality",
+        "imm-innate-adaptive"
+      ],
+      "rank": 1,
+      "hitAt1": true,
+      "hitAt3": true,
+      "hitAt5": true,
+      "top1": {
+        "docId": "micro-mycobacteria-fungi-specialized-identification",
+        "title": "Mycobacteria, Fungi, and Specialized Identification",
+        "score": 0.8659
+      }
+    },
+    {
+      "id": "q-micro-018",
+      "discipline": "Microbiology & Parasitology",
+      "difficulty": "advanced",
+      "goldDocIds": [
+        "micro-mycobacteria-fungi-specialized-identification"
+      ],
+      "topDocIds": [
+        "micro-mycobacteria-fungi-specialized-identification",
+        "micro-aerobic-anaerobic-culture-id",
+        "mgmt-incident-reporting-just-culture",
+        "mgmt-documentation-records",
+        "phleb-patient-identification"
+      ],
+      "rank": 1,
+      "hitAt1": true,
+      "hitAt3": true,
+      "hitAt5": true,
+      "top1": {
+        "docId": "micro-mycobacteria-fungi-specialized-identification",
+        "title": "Mycobacteria, Fungi, and Specialized Identification",
+        "score": 0.8095
+      }
+    },
+    {
+      "id": "q-micro-019",
+      "discipline": "Microbiology & Parasitology",
+      "difficulty": "intermediate",
+      "goldDocIds": [
+        "micro-mycobacteria-fungi-specialized-identification"
+      ],
+      "topDocIds": [
+        "mol-infectious-disease",
+        "micro-mycobacteria-fungi-specialized-identification",
+        "micro-direct-microscopy-gram-stain",
+        "bb-transfusion-reactions-hemovigilance",
+        "mol-nucleic-acid-extraction-quality"
+      ],
+      "rank": 2,
+      "hitAt1": false,
+      "hitAt3": true,
+      "hitAt5": true,
+      "top1": {
+        "docId": "mol-infectious-disease",
+        "title": "Molecular Testing for Infectious Diseases: Selection, Verification and Interpretation",
+        "score": 0.7711
+      }
+    },
+    {
+      "id": "q-micro-020",
+      "discipline": "Microbiology & Parasitology",
+      "difficulty": "intermediate",
+      "goldDocIds": [
+        "micro-specimen-collection-culture-basics"
+      ],
+      "topDocIds": [
+        "micro-specimen-collection-culture-basics",
+        "phleb-preanalytical-errors",
+        "qa-root-cause-capa",
+        "micro-blood-cultures-sepsis",
+        "ua-dipstick-interferences-qc"
+      ],
+      "rank": 1,
+      "hitAt1": true,
+      "hitAt3": true,
+      "hitAt5": true,
+      "top1": {
+        "docId": "micro-specimen-collection-culture-basics",
+        "title": "Specimen Collection, Transport, and Culture Basics",
+        "score": 0.8438
+      }
+    },
+    {
+      "id": "q-mol-001",
+      "discipline": "Molecular Diagnostics & Genetics",
+      "difficulty": "foundational",
+      "goldDocIds": [
+        "mol-nucleic-acid-extraction-quality"
+      ],
+      "topDocIds": [
+        "mol-nucleic-acid-extraction-quality",
+        "chem-electrolytes-acid-base",
+        "chem-renal-function",
+        "hem-cbc-indices",
+        "phleb-anticoagulants-capillary"
+      ],
+      "rank": 1,
+      "hitAt1": true,
+      "hitAt3": true,
+      "hitAt5": true,
+      "top1": {
+        "docId": "mol-nucleic-acid-extraction-quality",
+        "title": "Nucleic Acid Extraction, Quality Assessment and Inhibition Control",
+        "score": 0.8367
+      }
+    },
+    {
+      "id": "q-mol-002",
+      "discipline": "Molecular Diagnostics & Genetics",
+      "difficulty": "foundational",
+      "goldDocIds": [
+        "mol-nucleic-acid-extraction-quality",
+        "mol-pcr-qpcr-contamination"
+      ],
+      "topDocIds": [
+        "mol-pcr-qpcr-contamination",
+        "mol-nucleic-acid-extraction-quality",
+        "mol-infectious-disease",
+        "mol-sanger-ngs-basics",
+        "micro-mycobacteria-fungi-specialized-identification"
+      ],
+      "rank": 1,
+      "hitAt1": true,
+      "hitAt3": true,
+      "hitAt5": true,
+      "top1": {
+        "docId": "mol-pcr-qpcr-contamination",
+        "title": "PCR and qPCR: Inhibition, Contamination and Run Validity",
+        "score": 0.861
+      }
+    },
+    {
+      "id": "q-mol-003",
+      "discipline": "Molecular Diagnostics & Genetics",
+      "difficulty": "intermediate",
+      "goldDocIds": [
+        "mol-nucleic-acid-extraction-quality",
+        "mol-pcr-qpcr-contamination"
+      ],
+      "topDocIds": [
+        "mol-nucleic-acid-extraction-quality",
+        "mol-pcr-qpcr-contamination",
+        "mol-infectious-disease",
+        "qa-root-cause-capa",
+        "imm-innate-adaptive"
+      ],
+      "rank": 1,
+      "hitAt1": true,
+      "hitAt3": true,
+      "hitAt5": true,
+      "top1": {
+        "docId": "mol-nucleic-acid-extraction-quality",
+        "title": "Nucleic Acid Extraction, Quality Assessment and Inhibition Control",
+        "score": 0.8585
+      }
+    },
+    {
+      "id": "q-mol-004",
+      "discipline": "Molecular Diagnostics & Genetics",
+      "difficulty": "foundational",
+      "goldDocIds": [
+        "mol-pcr-qpcr-contamination"
+      ],
+      "topDocIds": [
+        "mol-pcr-qpcr-contamination",
+        "mol-nucleic-acid-extraction-quality",
+        "mol-infectious-disease",
+        "qa-iqc-eqa-proficiency",
+        "qa-westgard-investigation"
+      ],
+      "rank": 1,
+      "hitAt1": true,
+      "hitAt3": true,
+      "hitAt5": true,
+      "top1": {
+        "docId": "mol-pcr-qpcr-contamination",
+        "title": "PCR and qPCR: Inhibition, Contamination and Run Validity",
+        "score": 0.9086
+      }
+    },
+    {
+      "id": "q-mol-005",
+      "discipline": "Molecular Diagnostics & Genetics",
+      "difficulty": "intermediate",
+      "goldDocIds": [
+        "mol-pcr-qpcr-contamination"
+      ],
+      "topDocIds": [
+        "mol-pcr-qpcr-contamination",
+        "mol-nucleic-acid-extraction-quality",
+        "mgmt-chemical-electrical-fire-safety",
+        "imm-innate-adaptive",
+        "mol-infectious-disease"
+      ],
+      "rank": 1,
+      "hitAt1": true,
+      "hitAt3": true,
+      "hitAt5": true,
+      "top1": {
+        "docId": "mol-pcr-qpcr-contamination",
+        "title": "PCR and qPCR: Inhibition, Contamination and Run Validity",
+        "score": 0.8967
+      }
+    },
+    {
+      "id": "q-mol-006",
+      "discipline": "Molecular Diagnostics & Genetics",
+      "difficulty": "intermediate",
+      "goldDocIds": [
+        "mol-pcr-qpcr-contamination"
+      ],
+      "topDocIds": [
+        "mol-pcr-qpcr-contamination",
+        "qa-root-cause-capa",
+        "mol-nucleic-acid-extraction-quality",
+        "mol-infectious-disease",
+        "qa-verification-validation"
+      ],
+      "rank": 1,
+      "hitAt1": true,
+      "hitAt3": true,
+      "hitAt5": true,
+      "top1": {
+        "docId": "mol-pcr-qpcr-contamination",
+        "title": "PCR and qPCR: Inhibition, Contamination and Run Validity",
+        "score": 0.7667
+      }
+    },
+    {
+      "id": "q-mol-007",
+      "discipline": "Molecular Diagnostics & Genetics",
+      "difficulty": "foundational",
+      "goldDocIds": [
+        "mol-sanger-ngs-basics"
+      ],
+      "topDocIds": [
+        "mol-sanger-ngs-basics",
+        "qa-root-cause-capa",
+        "micro-aerobic-anaerobic-culture-id",
+        "phleb-order-of-draw",
+        "phleb-preanalytical-errors"
+      ],
+      "rank": 1,
+      "hitAt1": true,
+      "hitAt3": true,
+      "hitAt5": true,
+      "top1": {
+        "docId": "mol-sanger-ngs-basics",
+        "title": "Sanger and Next-Generation Sequencing: Choosing, Reading and Confirming",
+        "score": 0.8114
+      }
+    },
+    {
+      "id": "q-mol-008",
+      "discipline": "Molecular Diagnostics & Genetics",
+      "difficulty": "intermediate",
+      "goldDocIds": [
+        "mol-sanger-ngs-basics"
+      ],
+      "topDocIds": [
+        "mol-sanger-ngs-basics",
+        "mol-variant-interpretation",
+        "mol-infectious-disease",
+        "hem-mixing-d-dimer-smear",
+        "micro-ast-resistance-interpretation"
+      ],
+      "rank": 1,
+      "hitAt1": true,
+      "hitAt3": true,
+      "hitAt5": true,
+      "top1": {
+        "docId": "mol-sanger-ngs-basics",
+        "title": "Sanger and Next-Generation Sequencing: Choosing, Reading and Confirming",
+        "score": 0.8036
+      }
+    },
+    {
+      "id": "q-mol-009",
+      "discipline": "Molecular Diagnostics & Genetics",
+      "difficulty": "intermediate",
+      "goldDocIds": [
+        "mol-sanger-ngs-basics"
+      ],
+      "topDocIds": [
+        "mol-sanger-ngs-basics",
+        "mol-variant-interpretation",
+        "mol-pharmacogenomics",
+        "micro-ast-resistance-interpretation",
+        "mgmt-informed-consent-genetic-privacy"
+      ],
+      "rank": 1,
+      "hitAt1": true,
+      "hitAt3": true,
+      "hitAt5": true,
+      "top1": {
+        "docId": "mol-sanger-ngs-basics",
+        "title": "Sanger and Next-Generation Sequencing: Choosing, Reading and Confirming",
+        "score": 0.8253
+      }
+    },
+    {
+      "id": "q-mol-010",
+      "discipline": "Molecular Diagnostics & Genetics",
+      "difficulty": "advanced",
+      "goldDocIds": [
+        "mol-variant-interpretation"
+      ],
+      "topDocIds": [
+        "mol-variant-interpretation",
+        "mgmt-informed-consent-genetic-privacy",
+        "qa-root-cause-capa",
+        "ua-microscopic-sediment",
+        "imm-innate-adaptive"
+      ],
+      "rank": 1,
+      "hitAt1": true,
+      "hitAt3": true,
+      "hitAt5": true,
+      "top1": {
+        "docId": "mol-variant-interpretation",
+        "title": "Variant Interpretation and the Limits of a Molecular Report",
+        "score": 0.8582
+      }
+    },
+    {
+      "id": "q-mol-011",
+      "discipline": "Molecular Diagnostics & Genetics",
+      "difficulty": "intermediate",
+      "goldDocIds": [
+        "mol-variant-interpretation"
+      ],
+      "topDocIds": [
+        "mol-variant-interpretation",
+        "mgmt-informed-consent-genetic-privacy",
+        "mol-sanger-ngs-basics",
+        "mol-pharmacogenomics",
+        "phleb-patient-identification"
+      ],
+      "rank": 1,
+      "hitAt1": true,
+      "hitAt3": true,
+      "hitAt5": true,
+      "top1": {
+        "docId": "mol-variant-interpretation",
+        "title": "Variant Interpretation and the Limits of a Molecular Report",
+        "score": 0.7964
+      }
+    },
+    {
+      "id": "q-mol-012",
+      "discipline": "Molecular Diagnostics & Genetics",
+      "difficulty": "advanced",
+      "goldDocIds": [
+        "mol-variant-interpretation"
+      ],
+      "topDocIds": [
+        "mol-variant-interpretation",
+        "qa-document-control-audits",
+        "phleb-preanalytical-errors",
+        "mol-pharmacogenomics",
+        "mol-pcr-qpcr-contamination"
+      ],
+      "rank": 1,
+      "hitAt1": true,
+      "hitAt3": true,
+      "hitAt5": true,
+      "top1": {
+        "docId": "mol-variant-interpretation",
+        "title": "Variant Interpretation and the Limits of a Molecular Report",
+        "score": 0.8923
+      }
+    },
+    {
+      "id": "q-mol-013",
+      "discipline": "Molecular Diagnostics & Genetics",
+      "difficulty": "advanced",
+      "goldDocIds": [
+        "mol-variant-interpretation"
+      ],
+      "topDocIds": [
+        "mol-variant-interpretation",
+        "mgmt-informed-consent-genetic-privacy",
+        "mol-sanger-ngs-basics",
+        "imm-innate-adaptive",
+        "chem-electrolytes-acid-base"
+      ],
+      "rank": 1,
+      "hitAt1": true,
+      "hitAt3": true,
+      "hitAt5": true,
+      "top1": {
+        "docId": "mol-variant-interpretation",
+        "title": "Variant Interpretation and the Limits of a Molecular Report",
+        "score": 0.8725
+      }
+    },
+    {
+      "id": "q-mol-014",
+      "discipline": "Molecular Diagnostics & Genetics",
+      "difficulty": "foundational",
+      "goldDocIds": [
+        "mol-infectious-disease"
+      ],
+      "topDocIds": [
+        "mol-infectious-disease",
+        "micro-mycobacteria-fungi-specialized-identification",
+        "micro-ast-resistance-interpretation",
+        "mol-nucleic-acid-extraction-quality",
+        "mgmt-biosafety-risk-assessment"
+      ],
+      "rank": 1,
+      "hitAt1": true,
+      "hitAt3": true,
+      "hitAt5": true,
+      "top1": {
+        "docId": "mol-infectious-disease",
+        "title": "Molecular Testing for Infectious Diseases: Selection, Verification and Interpretation",
+        "score": 0.8225
+      }
+    },
+    {
+      "id": "q-mol-015",
+      "discipline": "Molecular Diagnostics & Genetics",
+      "difficulty": "intermediate",
+      "goldDocIds": [
+        "mol-infectious-disease"
+      ],
+      "topDocIds": [
+        "mol-infectious-disease",
+        "micro-mycobacteria-fungi-specialized-identification",
+        "micro-direct-microscopy-gram-stain",
+        "mgmt-biosafety-risk-assessment",
+        "ua-pregnancy-poc-qc"
+      ],
+      "rank": 1,
+      "hitAt1": true,
+      "hitAt3": true,
+      "hitAt5": true,
+      "top1": {
+        "docId": "mol-infectious-disease",
+        "title": "Molecular Testing for Infectious Diseases: Selection, Verification and Interpretation",
+        "score": 0.7811
+      }
+    },
+    {
+      "id": "q-mol-016",
+      "discipline": "Molecular Diagnostics & Genetics",
+      "difficulty": "intermediate",
+      "goldDocIds": [
+        "mol-infectious-disease"
+      ],
+      "topDocIds": [
+        "micro-mycobacteria-fungi-specialized-identification",
+        "mol-infectious-disease",
+        "micro-ast-resistance-interpretation",
+        "mol-sanger-ngs-basics",
+        "mol-variant-interpretation"
+      ],
+      "rank": 2,
+      "hitAt1": false,
+      "hitAt3": true,
+      "hitAt5": true,
+      "top1": {
+        "docId": "micro-mycobacteria-fungi-specialized-identification",
+        "title": "Mycobacteria, Fungi, and Specialized Identification",
+        "score": 0.8282
+      }
+    },
+    {
+      "id": "q-mol-017",
+      "discipline": "Molecular Diagnostics & Genetics",
+      "difficulty": "foundational",
+      "goldDocIds": [
+        "mol-pharmacogenomics"
+      ],
+      "topDocIds": [
+        "mol-pharmacogenomics",
+        "mol-variant-interpretation",
+        "mol-sanger-ngs-basics",
+        "imm-innate-adaptive",
+        "imm-flow-cytometry"
+      ],
+      "rank": 1,
+      "hitAt1": true,
+      "hitAt3": true,
+      "hitAt5": true,
+      "top1": {
+        "docId": "mol-pharmacogenomics",
+        "title": "Pharmacogenomics: From Genotype to Actionable Guidance",
+        "score": 0.8829
+      }
+    },
+    {
+      "id": "q-mol-018",
+      "discipline": "Molecular Diagnostics & Genetics",
+      "difficulty": "intermediate",
+      "goldDocIds": [
+        "mol-pharmacogenomics"
+      ],
+      "topDocIds": [
+        "mol-pharmacogenomics",
+        "chem-preanalytical-analytical-qc",
+        "phleb-preanalytical-errors",
+        "chem-glucose-diabetes",
+        "hem-cbc-indices"
+      ],
+      "rank": 1,
+      "hitAt1": true,
+      "hitAt3": true,
+      "hitAt5": true,
+      "top1": {
+        "docId": "mol-pharmacogenomics",
+        "title": "Pharmacogenomics: From Genotype to Actionable Guidance",
+        "score": 0.8239
+      }
+    },
+    {
+      "id": "q-mol-019",
+      "discipline": "Molecular Diagnostics & Genetics",
+      "difficulty": "intermediate",
+      "goldDocIds": [
+        "mol-pharmacogenomics"
+      ],
+      "topDocIds": [
+        "mol-pharmacogenomics",
+        "micro-ast-resistance-interpretation",
+        "hem-coagulation-pt-aptt",
+        "bb-antibody-screen-identification",
+        "mgmt-leadership-staffing-competency"
+      ],
+      "rank": 1,
+      "hitAt1": true,
+      "hitAt3": true,
+      "hitAt5": true,
+      "top1": {
+        "docId": "mol-pharmacogenomics",
+        "title": "Pharmacogenomics: From Genotype to Actionable Guidance",
+        "score": 0.8933
+      }
+    },
+    {
+      "id": "q-mol-020",
+      "discipline": "Molecular Diagnostics & Genetics",
+      "difficulty": "advanced",
+      "goldDocIds": [
+        "mol-pharmacogenomics"
+      ],
+      "topDocIds": [
+        "mol-pharmacogenomics",
+        "mol-sanger-ngs-basics",
+        "mol-variant-interpretation",
+        "micro-ast-resistance-interpretation",
+        "ua-physical-chemical-examination"
+      ],
+      "rank": 1,
+      "hitAt1": true,
+      "hitAt3": true,
+      "hitAt5": true,
+      "top1": {
+        "docId": "mol-pharmacogenomics",
+        "title": "Pharmacogenomics: From Genotype to Actionable Guidance",
+        "score": 0.8873
+      }
+    },
+    {
+      "id": "q-phleb-001",
+      "discipline": "Phlebotomy & Specimen Handling",
+      "difficulty": "foundational",
+      "goldDocIds": [
+        "phleb-patient-identification"
+      ],
+      "topDocIds": [
+        "phleb-patient-identification",
+        "bb-components-storage-administration",
+        "phleb-blood-culture-special",
+        "bb-crossmatch-pretransfusion-testing",
+        "bb-abo-rhd-typing-discrepancies"
+      ],
+      "rank": 1,
+      "hitAt1": true,
+      "hitAt3": true,
+      "hitAt5": true,
+      "top1": {
+        "docId": "phleb-patient-identification",
+        "title": "Patient Identification and the Pre-Collection Conversation",
+        "score": 0.8533
+      }
+    },
+    {
+      "id": "q-phleb-002",
+      "discipline": "Phlebotomy & Specimen Handling",
+      "difficulty": "foundational",
+      "goldDocIds": [
+        "phleb-order-of-draw"
+      ],
+      "topDocIds": [
+        "phleb-order-of-draw",
+        "phleb-anticoagulants-capillary",
+        "hem-coagulation-pt-aptt",
+        "phleb-blood-culture-special",
+        "phleb-patient-identification"
+      ],
+      "rank": 1,
+      "hitAt1": true,
+      "hitAt3": true,
+      "hitAt5": true,
+      "top1": {
+        "docId": "phleb-order-of-draw",
+        "title": "Order of Draw: Why Tube Sequence Changes the Result",
+        "score": 0.9511
+      }
+    },
+    {
+      "id": "q-phleb-003",
+      "discipline": "Phlebotomy & Specimen Handling",
+      "difficulty": "foundational",
+      "goldDocIds": [
+        "phleb-order-of-draw",
+        "hem-coagulation-pt-aptt"
+      ],
+      "topDocIds": [
+        "phleb-order-of-draw",
+        "phleb-anticoagulants-capillary",
+        "hem-coagulation-pt-aptt",
+        "phleb-preanalytical-errors",
+        "bb-massive-transfusion-emergency"
+      ],
+      "rank": 1,
+      "hitAt1": true,
+      "hitAt3": true,
+      "hitAt5": true,
+      "top1": {
+        "docId": "phleb-order-of-draw",
+        "title": "Order of Draw: Why Tube Sequence Changes the Result",
+        "score": 0.92
+      }
+    },
+    {
+      "id": "q-phleb-004",
+      "discipline": "Phlebotomy & Specimen Handling",
+      "difficulty": "foundational",
+      "goldDocIds": [
+        "phleb-anticoagulants-capillary",
+        "phleb-order-of-draw"
+      ],
+      "topDocIds": [
+        "phleb-order-of-draw",
+        "inst-electrochemical-ise",
+        "phleb-preanalytical-errors",
+        "phleb-anticoagulants-capillary",
+        "bb-components-storage-administration"
+      ],
+      "rank": 1,
+      "hitAt1": true,
+      "hitAt3": true,
+      "hitAt5": true,
+      "top1": {
+        "docId": "phleb-order-of-draw",
+        "title": "Order of Draw: Why Tube Sequence Changes the Result",
+        "score": 0.885
+      }
+    },
+    {
+      "id": "q-phleb-005",
+      "discipline": "Phlebotomy & Specimen Handling",
+      "difficulty": "foundational",
+      "goldDocIds": [
+        "phleb-anticoagulants-capillary"
+      ],
+      "topDocIds": [
+        "phleb-anticoagulants-capillary",
+        "phleb-blood-culture-special",
+        "phleb-order-of-draw",
+        "phleb-venipuncture-technique",
+        "micro-specimen-collection-culture-basics"
+      ],
+      "rank": 1,
+      "hitAt1": true,
+      "hitAt3": true,
+      "hitAt5": true,
+      "top1": {
+        "docId": "phleb-anticoagulants-capillary",
+        "title": "Collection Tubes, Anticoagulants and Capillary Sampling",
+        "score": 0.88
+      }
+    },
+    {
+      "id": "q-phleb-006",
+      "discipline": "Phlebotomy & Specimen Handling",
+      "difficulty": "foundational",
+      "goldDocIds": [
+        "phleb-patient-identification"
+      ],
+      "topDocIds": [
+        "phleb-patient-identification",
+        "qa-document-control-audits",
+        "bb-components-storage-administration",
+        "mgmt-incident-reporting-just-culture",
+        "qa-westgard-investigation"
+      ],
+      "rank": 1,
+      "hitAt1": true,
+      "hitAt3": true,
+      "hitAt5": true,
+      "top1": {
+        "docId": "phleb-patient-identification",
+        "title": "Patient Identification and the Pre-Collection Conversation",
+        "score": 0.8291
+      }
+    },
+    {
+      "id": "q-phleb-007",
+      "discipline": "Phlebotomy & Specimen Handling",
+      "difficulty": "intermediate",
+      "goldDocIds": [
+        "phleb-patient-identification"
+      ],
+      "topDocIds": [
+        "phleb-patient-identification",
+        "qa-document-control-audits",
+        "phleb-order-of-draw",
+        "phleb-venipuncture-technique",
+        "qa-root-cause-capa"
+      ],
+      "rank": 1,
+      "hitAt1": true,
+      "hitAt3": true,
+      "hitAt5": true,
+      "top1": {
+        "docId": "phleb-patient-identification",
+        "title": "Patient Identification and the Pre-Collection Conversation",
+        "score": 0.8362
+      }
+    },
+    {
+      "id": "q-phleb-008",
+      "discipline": "Phlebotomy & Specimen Handling",
+      "difficulty": "intermediate",
+      "goldDocIds": [
+        "phleb-order-of-draw"
+      ],
+      "topDocIds": [
+        "phleb-order-of-draw",
+        "phleb-anticoagulants-capillary",
+        "hem-coagulation-pt-aptt",
+        "chem-preanalytical-analytical-qc",
+        "phleb-preanalytical-errors"
+      ],
+      "rank": 1,
+      "hitAt1": true,
+      "hitAt3": true,
+      "hitAt5": true,
+      "top1": {
+        "docId": "phleb-order-of-draw",
+        "title": "Order of Draw: Why Tube Sequence Changes the Result",
+        "score": 0.8727
+      }
+    },
+    {
+      "id": "q-phleb-009",
+      "discipline": "Phlebotomy & Specimen Handling",
+      "difficulty": "intermediate",
+      "goldDocIds": [
+        "phleb-order-of-draw",
+        "hem-coagulation-pt-aptt"
+      ],
+      "topDocIds": [
+        "phleb-order-of-draw",
+        "hem-coagulation-pt-aptt",
+        "inst-electrochemical-ise",
+        "phleb-anticoagulants-capillary",
+        "chem-electrolytes-acid-base"
+      ],
+      "rank": 1,
+      "hitAt1": true,
+      "hitAt3": true,
+      "hitAt5": true,
+      "top1": {
+        "docId": "phleb-order-of-draw",
+        "title": "Order of Draw: Why Tube Sequence Changes the Result",
+        "score": 0.8533
+      }
+    },
+    {
+      "id": "q-phleb-010",
+      "discipline": "Phlebotomy & Specimen Handling",
+      "difficulty": "intermediate",
+      "goldDocIds": [
+        "phleb-order-of-draw",
+        "chem-electrolytes-acid-base"
+      ],
+      "topDocIds": [
+        "phleb-order-of-draw",
+        "chem-electrolytes-acid-base",
+        "inst-electrochemical-ise",
+        "chem-preanalytical-analytical-qc",
+        "inst-chemistry-analyzers-hil"
+      ],
+      "rank": 1,
+      "hitAt1": true,
+      "hitAt3": true,
+      "hitAt5": true,
+      "top1": {
+        "docId": "phleb-order-of-draw",
+        "title": "Order of Draw: Why Tube Sequence Changes the Result",
+        "score": 0.7674
+      }
+    },
+    {
+      "id": "q-phleb-011",
+      "discipline": "Phlebotomy & Specimen Handling",
+      "difficulty": "intermediate",
+      "goldDocIds": [
+        "phleb-venipuncture-technique"
+      ],
+      "topDocIds": [
+        "phleb-venipuncture-technique",
+        "phleb-blood-culture-special",
+        "phleb-patient-identification",
+        "phleb-anticoagulants-capillary",
+        "qa-root-cause-capa"
+      ],
+      "rank": 1,
+      "hitAt1": true,
+      "hitAt3": true,
+      "hitAt5": true,
+      "top1": {
+        "docId": "phleb-venipuncture-technique",
+        "title": "Venipuncture Technique, Equipment Choice and Complications",
+        "score": 0.7908
+      }
+    },
+    {
+      "id": "q-phleb-012",
+      "discipline": "Phlebotomy & Specimen Handling",
+      "difficulty": "intermediate",
+      "goldDocIds": [
+        "phleb-venipuncture-technique"
+      ],
+      "topDocIds": [
+        "phleb-venipuncture-technique",
+        "phleb-blood-culture-special",
+        "phleb-patient-identification",
+        "bb-components-storage-administration",
+        "ua-pregnancy-poc-qc"
+      ],
+      "rank": 1,
+      "hitAt1": true,
+      "hitAt3": true,
+      "hitAt5": true,
+      "top1": {
+        "docId": "phleb-venipuncture-technique",
+        "title": "Venipuncture Technique, Equipment Choice and Complications",
+        "score": 0.8873
+      }
+    },
+    {
+      "id": "q-phleb-013",
+      "discipline": "Phlebotomy & Specimen Handling",
+      "difficulty": "advanced",
+      "goldDocIds": [
+        "phleb-preanalytical-errors"
+      ],
+      "topDocIds": [
+        "phleb-anticoagulants-capillary",
+        "phleb-preanalytical-errors",
+        "micro-specimen-collection-culture-basics",
+        "phleb-order-of-draw",
+        "inst-electrochemical-ise"
+      ],
+      "rank": 2,
+      "hitAt1": false,
+      "hitAt3": true,
+      "hitAt5": true,
+      "top1": {
+        "docId": "phleb-anticoagulants-capillary",
+        "title": "Collection Tubes, Anticoagulants and Capillary Sampling",
+        "score": 0.85
+      }
+    },
+    {
+      "id": "q-phleb-014",
+      "discipline": "Phlebotomy & Specimen Handling",
+      "difficulty": "intermediate",
+      "goldDocIds": [
+        "phleb-anticoagulants-capillary",
+        "phleb-preanalytical-errors"
+      ],
+      "topDocIds": [
+        "phleb-anticoagulants-capillary",
+        "phleb-order-of-draw",
+        "phleb-preanalytical-errors",
+        "inst-spectrophotometry-photometry",
+        "chem-preanalytical-analytical-qc"
+      ],
+      "rank": 1,
+      "hitAt1": true,
+      "hitAt3": true,
+      "hitAt5": true,
+      "top1": {
+        "docId": "phleb-anticoagulants-capillary",
+        "title": "Collection Tubes, Anticoagulants and Capillary Sampling",
+        "score": 0.8133
+      }
+    },
+    {
+      "id": "q-phleb-015",
+      "discipline": "Phlebotomy & Specimen Handling",
+      "difficulty": "intermediate",
+      "goldDocIds": [
+        "phleb-anticoagulants-capillary",
+        "phleb-preanalytical-errors"
+      ],
+      "topDocIds": [
+        "chem-glucose-diabetes",
+        "phleb-preanalytical-errors",
+        "phleb-order-of-draw",
+        "phleb-anticoagulants-capillary",
+        "chem-preanalytical-analytical-qc"
+      ],
+      "rank": 2,
+      "hitAt1": false,
+      "hitAt3": true,
+      "hitAt5": true,
+      "top1": {
+        "docId": "chem-glucose-diabetes",
+        "title": "Glucose, HbA1c and the Laboratory Diagnosis of Diabetes",
+        "score": 0.8518
+      }
+    },
+    {
+      "id": "q-phleb-016",
+      "discipline": "Phlebotomy & Specimen Handling",
+      "difficulty": "intermediate",
+      "goldDocIds": [
+        "phleb-blood-culture-special"
+      ],
+      "topDocIds": [
+        "phleb-blood-culture-special",
+        "micro-blood-cultures-sepsis",
+        "phleb-order-of-draw",
+        "micro-specimen-collection-culture-basics",
+        "chem-electrolytes-acid-base"
+      ],
+      "rank": 1,
+      "hitAt1": true,
+      "hitAt3": true,
+      "hitAt5": true,
+      "top1": {
+        "docId": "phleb-blood-culture-special",
+        "title": "Blood Cultures and Special Populations: Collection Priorities for Children and Older Adults",
+        "score": 0.8645
+      }
+    },
+    {
+      "id": "q-phleb-017",
+      "discipline": "Phlebotomy & Specimen Handling",
+      "difficulty": "intermediate",
+      "goldDocIds": [
+        "phleb-blood-culture-special"
+      ],
+      "topDocIds": [
+        "phleb-blood-culture-special",
+        "micro-blood-cultures-sepsis",
+        "micro-specimen-collection-culture-basics",
+        "micro-aerobic-anaerobic-culture-id",
+        "phleb-order-of-draw"
+      ],
+      "rank": 1,
+      "hitAt1": true,
+      "hitAt3": true,
+      "hitAt5": true,
+      "top1": {
+        "docId": "phleb-blood-culture-special",
+        "title": "Blood Cultures and Special Populations: Collection Priorities for Children and Older Adults",
+        "score": 0.9067
+      }
+    },
+    {
+      "id": "q-phleb-018",
+      "discipline": "Phlebotomy & Specimen Handling",
+      "difficulty": "advanced",
+      "goldDocIds": [
+        "phleb-blood-culture-special",
+        "phleb-venipuncture-technique"
+      ],
+      "topDocIds": [
+        "phleb-blood-culture-special",
+        "micro-blood-cultures-sepsis",
+        "phleb-order-of-draw",
+        "phleb-venipuncture-technique",
+        "micro-specimen-collection-culture-basics"
+      ],
+      "rank": 1,
+      "hitAt1": true,
+      "hitAt3": true,
+      "hitAt5": true,
+      "top1": {
+        "docId": "phleb-blood-culture-special",
+        "title": "Blood Cultures and Special Populations: Collection Priorities for Children and Older Adults",
+        "score": 0.8349
+      }
+    },
+    {
+      "id": "q-phleb-019",
+      "discipline": "Phlebotomy & Specimen Handling",
+      "difficulty": "advanced",
+      "goldDocIds": [
+        "phleb-preanalytical-errors",
+        "chem-preanalytical-analytical-qc"
+      ],
+      "topDocIds": [
+        "phleb-preanalytical-errors",
+        "chem-preanalytical-analytical-qc",
+        "chem-electrolytes-acid-base",
+        "phleb-order-of-draw",
+        "hem-coagulation-pt-aptt"
+      ],
+      "rank": 1,
+      "hitAt1": true,
+      "hitAt3": true,
+      "hitAt5": true,
+      "top1": {
+        "docId": "phleb-preanalytical-errors",
+        "title": "Preanalytical Errors, Hemolysis and Specimen Rejection",
+        "score": 0.8046
+      }
+    },
+    {
+      "id": "q-phleb-020",
+      "discipline": "Phlebotomy & Specimen Handling",
+      "difficulty": "advanced",
+      "goldDocIds": [
+        "phleb-blood-culture-special"
+      ],
+      "topDocIds": [
+        "phleb-blood-culture-special",
+        "micro-blood-cultures-sepsis",
+        "micro-specimen-collection-culture-basics",
+        "micro-aerobic-anaerobic-culture-id",
+        "phleb-order-of-draw"
+      ],
+      "rank": 1,
+      "hitAt1": true,
+      "hitAt3": true,
+      "hitAt5": true,
+      "top1": {
+        "docId": "phleb-blood-culture-special",
+        "title": "Blood Cultures and Special Populations: Collection Priorities for Children and Older Adults",
+        "score": 0.8963
+      }
+    },
+    {
+      "id": "q-qa-001",
+      "discipline": "Quality Control, Quality Assurance & Accreditation",
+      "difficulty": "foundational",
+      "goldDocIds": [
+        "qa-westgard-investigation"
+      ],
+      "topDocIds": [
+        "qa-westgard-investigation",
+        "qa-accreditation-readiness",
+        "qa-iqc-eqa-proficiency",
+        "qa-document-control-audits",
+        "inst-chemistry-analyzers-hil"
+      ],
+      "rank": 1,
+      "hitAt1": true,
+      "hitAt3": true,
+      "hitAt5": true,
+      "top1": {
+        "docId": "qa-westgard-investigation",
+        "title": "Westgard Multi-Rule QC: Investigating a Rejected Run",
+        "score": 0.8436
+      }
+    },
+    {
+      "id": "q-qa-002",
+      "discipline": "Quality Control, Quality Assurance & Accreditation",
+      "difficulty": "foundational",
+      "goldDocIds": [
+        "qa-westgard-investigation"
+      ],
+      "topDocIds": [
+        "qa-westgard-investigation",
+        "inst-hematology-analyzers",
+        "hem-cbc-indices",
+        "inst-chemistry-analyzers-hil",
+        "phleb-preanalytical-errors"
+      ],
+      "rank": 1,
+      "hitAt1": true,
+      "hitAt3": true,
+      "hitAt5": true,
+      "top1": {
+        "docId": "qa-westgard-investigation",
+        "title": "Westgard Multi-Rule QC: Investigating a Rejected Run",
+        "score": 0.8367
+      }
+    },
+    {
+      "id": "q-qa-003",
+      "discipline": "Quality Control, Quality Assurance & Accreditation",
+      "difficulty": "intermediate",
+      "goldDocIds": [
+        "qa-westgard-investigation"
+      ],
+      "topDocIds": [
+        "qa-westgard-investigation",
+        "qa-iqc-eqa-proficiency",
+        "chem-preanalytical-analytical-qc",
+        "qa-document-control-audits",
+        "inst-hematology-analyzers"
+      ],
+      "rank": 1,
+      "hitAt1": true,
+      "hitAt3": true,
+      "hitAt5": true,
+      "top1": {
+        "docId": "qa-westgard-investigation",
+        "title": "Westgard Multi-Rule QC: Investigating a Rejected Run",
+        "score": 0.8489
+      }
+    },
+    {
+      "id": "q-qa-004",
+      "discipline": "Quality Control, Quality Assurance & Accreditation",
+      "difficulty": "intermediate",
+      "goldDocIds": [
+        "qa-westgard-investigation"
+      ],
+      "topDocIds": [
+        "qa-westgard-investigation",
+        "qa-iqc-eqa-proficiency",
+        "qa-root-cause-capa",
+        "chem-preanalytical-analytical-qc",
+        "inst-spectrophotometry-photometry"
+      ],
+      "rank": 1,
+      "hitAt1": true,
+      "hitAt3": true,
+      "hitAt5": true,
+      "top1": {
+        "docId": "qa-westgard-investigation",
+        "title": "Westgard Multi-Rule QC: Investigating a Rejected Run",
+        "score": 0.8862
+      }
+    },
+    {
+      "id": "q-qa-005",
+      "discipline": "Quality Control, Quality Assurance & Accreditation",
+      "difficulty": "advanced",
+      "goldDocIds": [
+        "qa-westgard-investigation"
+      ],
+      "topDocIds": [
+        "qa-westgard-investigation",
+        "qa-verification-validation",
+        "qa-iqc-eqa-proficiency",
+        "micro-ast-resistance-interpretation",
+        "mol-infectious-disease"
+      ],
+      "rank": 1,
+      "hitAt1": true,
+      "hitAt3": true,
+      "hitAt5": true,
+      "top1": {
+        "docId": "qa-westgard-investigation",
+        "title": "Westgard Multi-Rule QC: Investigating a Rejected Run",
+        "score": 0.805
+      }
+    },
+    {
+      "id": "q-qa-006",
+      "discipline": "Quality Control, Quality Assurance & Accreditation",
+      "difficulty": "foundational",
+      "goldDocIds": [
+        "qa-iqc-eqa-proficiency"
+      ],
+      "topDocIds": [
+        "qa-iqc-eqa-proficiency",
+        "qa-accreditation-readiness",
+        "hem-coagulation-pt-aptt",
+        "qa-verification-validation",
+        "qa-westgard-investigation"
+      ],
+      "rank": 1,
+      "hitAt1": true,
+      "hitAt3": true,
+      "hitAt5": true,
+      "top1": {
+        "docId": "qa-iqc-eqa-proficiency",
+        "title": "Internal QC, External Quality Assessment and Proficiency Testing",
+        "score": 0.8171
+      }
+    },
+    {
+      "id": "q-qa-007",
+      "discipline": "Quality Control, Quality Assurance & Accreditation",
+      "difficulty": "intermediate",
+      "goldDocIds": [
+        "qa-iqc-eqa-proficiency"
+      ],
+      "topDocIds": [
+        "mgmt-biosafety-risk-assessment",
+        "mgmt-leadership-staffing-competency",
+        "qa-iqc-eqa-proficiency",
+        "phleb-patient-identification",
+        "qa-accreditation-readiness"
+      ],
+      "rank": 3,
+      "hitAt1": false,
+      "hitAt3": true,
+      "hitAt5": true,
+      "top1": {
+        "docId": "mgmt-biosafety-risk-assessment",
+        "title": "Biosafety Levels, Risk Assessment and Containment Principles",
+        "score": 0.8133
+      }
+    },
+    {
+      "id": "q-qa-008",
+      "discipline": "Quality Control, Quality Assurance & Accreditation",
+      "difficulty": "intermediate",
+      "goldDocIds": [
+        "qa-iqc-eqa-proficiency"
+      ],
+      "topDocIds": [
+        "qa-iqc-eqa-proficiency",
+        "hem-coagulation-pt-aptt",
+        "qa-accreditation-readiness",
+        "qa-westgard-investigation",
+        "qa-document-control-audits"
+      ],
+      "rank": 1,
+      "hitAt1": true,
+      "hitAt3": true,
+      "hitAt5": true,
+      "top1": {
+        "docId": "qa-iqc-eqa-proficiency",
+        "title": "Internal QC, External Quality Assessment and Proficiency Testing",
+        "score": 0.8613
+      }
+    },
+    {
+      "id": "q-qa-009",
+      "discipline": "Quality Control, Quality Assurance & Accreditation",
+      "difficulty": "advanced",
+      "goldDocIds": [
+        "qa-iqc-eqa-proficiency"
+      ],
+      "topDocIds": [
+        "qa-iqc-eqa-proficiency",
+        "hem-coagulation-pt-aptt",
+        "hem-mixing-d-dimer-smear",
+        "bb-abo-rhd-typing-discrepancies",
+        "qa-verification-validation"
+      ],
+      "rank": 1,
+      "hitAt1": true,
+      "hitAt3": true,
+      "hitAt5": true,
+      "top1": {
+        "docId": "qa-iqc-eqa-proficiency",
+        "title": "Internal QC, External Quality Assessment and Proficiency Testing",
+        "score": 0.8486
+      }
+    },
+    {
+      "id": "q-qa-010",
+      "discipline": "Quality Control, Quality Assurance & Accreditation",
+      "difficulty": "foundational",
+      "goldDocIds": [
+        "qa-verification-validation"
+      ],
+      "topDocIds": [
+        "qa-verification-validation",
+        "mol-pharmacogenomics",
+        "mol-infectious-disease",
+        "inst-pipettes-balances-centrifuges",
+        "mol-nucleic-acid-extraction-quality"
+      ],
+      "rank": 1,
+      "hitAt1": true,
+      "hitAt3": true,
+      "hitAt5": true,
+      "top1": {
+        "docId": "qa-verification-validation",
+        "title": "Verification, Validation and Method Comparison Before Go-Live",
+        "score": 0.8277
+      }
+    },
+    {
+      "id": "q-qa-011",
+      "discipline": "Quality Control, Quality Assurance & Accreditation",
+      "difficulty": "intermediate",
+      "goldDocIds": [
+        "qa-verification-validation"
+      ],
+      "topDocIds": [
+        "qa-verification-validation",
+        "micro-ast-resistance-interpretation",
+        "qa-iqc-eqa-proficiency",
+        "qa-root-cause-capa",
+        "mol-infectious-disease"
+      ],
+      "rank": 1,
+      "hitAt1": true,
+      "hitAt3": true,
+      "hitAt5": true,
+      "top1": {
+        "docId": "qa-verification-validation",
+        "title": "Verification, Validation and Method Comparison Before Go-Live",
+        "score": 0.84
+      }
+    },
+    {
+      "id": "q-qa-012",
+      "discipline": "Quality Control, Quality Assurance & Accreditation",
+      "difficulty": "intermediate",
+      "goldDocIds": [
+        "qa-verification-validation"
+      ],
+      "topDocIds": [
+        "qa-verification-validation",
+        "hem-cbc-indices",
+        "chem-glucose-diabetes",
+        "chem-electrolytes-acid-base",
+        "hem-wbc-differential-flags"
+      ],
+      "rank": 1,
+      "hitAt1": true,
+      "hitAt3": true,
+      "hitAt5": true,
+      "top1": {
+        "docId": "qa-verification-validation",
+        "title": "Verification, Validation and Method Comparison Before Go-Live",
+        "score": 0.8825
+      }
+    },
+    {
+      "id": "q-qa-013",
+      "discipline": "Quality Control, Quality Assurance & Accreditation",
+      "difficulty": "advanced",
+      "goldDocIds": [
+        "qa-verification-validation"
+      ],
+      "topDocIds": [
+        "qa-verification-validation",
+        "micro-ast-resistance-interpretation",
+        "qa-iqc-eqa-proficiency",
+        "qa-root-cause-capa",
+        "hem-cbc-indices"
+      ],
+      "rank": 1,
+      "hitAt1": true,
+      "hitAt3": true,
+      "hitAt5": true,
+      "top1": {
+        "docId": "qa-verification-validation",
+        "title": "Verification, Validation and Method Comparison Before Go-Live",
+        "score": 0.8756
+      }
+    },
+    {
+      "id": "q-qa-014",
+      "discipline": "Quality Control, Quality Assurance & Accreditation",
+      "difficulty": "foundational",
+      "goldDocIds": [
+        "qa-verification-validation"
+      ],
+      "topDocIds": [
+        "qa-verification-validation",
+        "chem-preanalytical-analytical-qc",
+        "qa-iqc-eqa-proficiency",
+        "hem-cbc-indices",
+        "qa-westgard-investigation"
+      ],
+      "rank": 1,
+      "hitAt1": true,
+      "hitAt3": true,
+      "hitAt5": true,
+      "top1": {
+        "docId": "qa-verification-validation",
+        "title": "Verification, Validation and Method Comparison Before Go-Live",
+        "score": 0.8677
+      }
+    },
+    {
+      "id": "q-qa-015",
+      "discipline": "Quality Control, Quality Assurance & Accreditation",
+      "difficulty": "intermediate",
+      "goldDocIds": [
+        "qa-accreditation-readiness"
+      ],
+      "topDocIds": [
+        "qa-accreditation-readiness",
+        "inst-pipettes-balances-centrifuges",
+        "qa-root-cause-capa",
+        "micro-aerobic-anaerobic-culture-id",
+        "imm-innate-adaptive"
+      ],
+      "rank": 1,
+      "hitAt1": true,
+      "hitAt3": true,
+      "hitAt5": true,
+      "top1": {
+        "docId": "qa-accreditation-readiness",
+        "title": "Becoming and Staying Accredited: ISO 15189, CAP and CLIA",
+        "score": 0.8457
+      }
+    },
+    {
+      "id": "q-qa-016",
+      "discipline": "Quality Control, Quality Assurance & Accreditation",
+      "difficulty": "intermediate",
+      "goldDocIds": [
+        "qa-accreditation-readiness"
+      ],
+      "topDocIds": [
+        "qa-accreditation-readiness",
+        "qa-iqc-eqa-proficiency",
+        "mgmt-documentation-records",
+        "qa-root-cause-capa",
+        "mgmt-leadership-staffing-competency"
+      ],
+      "rank": 1,
+      "hitAt1": true,
+      "hitAt3": true,
+      "hitAt5": true,
+      "top1": {
+        "docId": "qa-accreditation-readiness",
+        "title": "Becoming and Staying Accredited: ISO 15189, CAP and CLIA",
+        "score": 0.8375
+      }
+    },
+    {
+      "id": "q-qa-017",
+      "discipline": "Quality Control, Quality Assurance & Accreditation",
+      "difficulty": "foundational",
+      "goldDocIds": [
+        "qa-document-control-audits"
+      ],
+      "topDocIds": [
+        "qa-document-control-audits",
+        "mgmt-leadership-staffing-competency",
+        "qa-root-cause-capa",
+        "mgmt-biosafety-risk-assessment",
+        "mgmt-chemical-electrical-fire-safety"
+      ],
+      "rank": 1,
+      "hitAt1": true,
+      "hitAt3": true,
+      "hitAt5": true,
+      "top1": {
+        "docId": "qa-document-control-audits",
+        "title": "Document Control, Records and Internal Audits",
+        "score": 0.8711
+      }
+    },
+    {
+      "id": "q-qa-018",
+      "discipline": "Quality Control, Quality Assurance & Accreditation",
+      "difficulty": "intermediate",
+      "goldDocIds": [
+        "qa-document-control-audits"
+      ],
+      "topDocIds": [
+        "qa-document-control-audits",
+        "inst-lis-middleware-autoverification",
+        "qa-iqc-eqa-proficiency",
+        "qa-westgard-investigation",
+        "mgmt-leadership-staffing-competency"
+      ],
+      "rank": 1,
+      "hitAt1": true,
+      "hitAt3": true,
+      "hitAt5": true,
+      "top1": {
+        "docId": "qa-document-control-audits",
+        "title": "Document Control, Records and Internal Audits",
+        "score": 0.8
+      }
+    },
+    {
+      "id": "q-qa-019",
+      "discipline": "Quality Control, Quality Assurance & Accreditation",
+      "difficulty": "intermediate",
+      "goldDocIds": [
+        "qa-document-control-audits"
+      ],
+      "topDocIds": [
+        "qa-document-control-audits",
+        "qa-accreditation-readiness",
+        "mgmt-leadership-staffing-competency",
+        "phleb-preanalytical-errors",
+        "qa-root-cause-capa"
+      ],
+      "rank": 1,
+      "hitAt1": true,
+      "hitAt3": true,
+      "hitAt5": true,
+      "top1": {
+        "docId": "qa-document-control-audits",
+        "title": "Document Control, Records and Internal Audits",
+        "score": 0.85
+      }
+    },
+    {
+      "id": "q-qa-020",
+      "discipline": "Quality Control, Quality Assurance & Accreditation",
+      "difficulty": "advanced",
+      "goldDocIds": [
+        "qa-root-cause-capa"
+      ],
+      "topDocIds": [
+        "qa-root-cause-capa",
+        "qa-document-control-audits",
+        "mgmt-leadership-staffing-competency",
+        "qa-accreditation-readiness",
+        "mgmt-chemical-electrical-fire-safety"
+      ],
+      "rank": 1,
+      "hitAt1": true,
+      "hitAt3": true,
+      "hitAt5": true,
+      "top1": {
+        "docId": "qa-root-cause-capa",
+        "title": "Nonconformities, Root-Cause Analysis and Corrective Action",
+        "score": 0.7642
+      }
+    },
+    {
+      "id": "q-ua-001",
+      "discipline": "Urinalysis & Body Fluids",
+      "difficulty": "foundational",
+      "goldDocIds": [
+        "ua-physical-chemical-examination"
+      ],
+      "topDocIds": [
+        "ua-physical-chemical-examination",
+        "ua-dipstick-interferences-qc",
+        "micro-direct-microscopy-gram-stain",
+        "ua-microscopic-sediment",
+        "ua-renal-disease-patterns"
+      ],
+      "rank": 1,
+      "hitAt1": true,
+      "hitAt3": true,
+      "hitAt5": true,
+      "top1": {
+        "docId": "ua-physical-chemical-examination",
+        "title": "Physical and Chemical Urinalysis: A Systematic Read",
+        "score": 0.824
+      }
+    },
+    {
+      "id": "q-ua-002",
+      "discipline": "Urinalysis & Body Fluids",
+      "difficulty": "foundational",
+      "goldDocIds": [
+        "ua-physical-chemical-examination"
+      ],
+      "topDocIds": [
+        "ua-renal-disease-patterns",
+        "ua-dipstick-interferences-qc",
+        "ua-physical-chemical-examination",
+        "ua-microscopic-sediment",
+        "micro-aerobic-anaerobic-culture-id"
+      ],
+      "rank": 3,
+      "hitAt1": false,
+      "hitAt3": true,
+      "hitAt5": true,
+      "top1": {
+        "docId": "ua-renal-disease-patterns",
+        "title": "Urine Patterns in Renal and Systemic Disease",
+        "score": 0.8133
+      }
+    },
+    {
+      "id": "q-ua-003",
+      "discipline": "Urinalysis & Body Fluids",
+      "difficulty": "intermediate",
+      "goldDocIds": [
+        "ua-physical-chemical-examination"
+      ],
+      "topDocIds": [
+        "ua-renal-disease-patterns",
+        "chem-renal-function",
+        "ua-pregnancy-poc-qc",
+        "ua-physical-chemical-examination",
+        "imm-ana-autoimmune"
+      ],
+      "rank": 4,
+      "hitAt1": false,
+      "hitAt3": false,
+      "hitAt5": true,
+      "top1": {
+        "docId": "ua-renal-disease-patterns",
+        "title": "Urine Patterns in Renal and Systemic Disease",
+        "score": 0.8042
+      }
+    },
+    {
+      "id": "q-ua-004",
+      "discipline": "Urinalysis & Body Fluids",
+      "difficulty": "intermediate",
+      "goldDocIds": [
+        "ua-dipstick-interferences-qc"
+      ],
+      "topDocIds": [
+        "ua-dipstick-interferences-qc",
+        "ua-physical-chemical-examination",
+        "ua-microscopic-sediment",
+        "phleb-order-of-draw",
+        "chem-glucose-diabetes"
+      ],
+      "rank": 1,
+      "hitAt1": true,
+      "hitAt3": true,
+      "hitAt5": true,
+      "top1": {
+        "docId": "ua-dipstick-interferences-qc",
+        "title": "Reagent Strip Interferences, Confirmation, and Quality Control",
+        "score": 0.81
+      }
+    },
+    {
+      "id": "q-ua-005",
+      "discipline": "Urinalysis & Body Fluids",
+      "difficulty": "intermediate",
+      "goldDocIds": [
+        "ua-dipstick-interferences-qc"
+      ],
+      "topDocIds": [
+        "ua-dipstick-interferences-qc",
+        "ua-physical-chemical-examination",
+        "ua-pregnancy-poc-qc",
+        "ua-microscopic-sediment",
+        "ua-renal-disease-patterns"
+      ],
+      "rank": 1,
+      "hitAt1": true,
+      "hitAt3": true,
+      "hitAt5": true,
+      "top1": {
+        "docId": "ua-dipstick-interferences-qc",
+        "title": "Reagent Strip Interferences, Confirmation, and Quality Control",
+        "score": 0.84
+      }
+    },
+    {
+      "id": "q-ua-006",
+      "discipline": "Urinalysis & Body Fluids",
+      "difficulty": "foundational",
+      "goldDocIds": [
+        "ua-dipstick-interferences-qc"
+      ],
+      "topDocIds": [
+        "ua-dipstick-interferences-qc",
+        "ua-pregnancy-poc-qc",
+        "ua-physical-chemical-examination",
+        "ua-microscopic-sediment",
+        "ua-renal-disease-patterns"
+      ],
+      "rank": 1,
+      "hitAt1": true,
+      "hitAt3": true,
+      "hitAt5": true,
+      "top1": {
+        "docId": "ua-dipstick-interferences-qc",
+        "title": "Reagent Strip Interferences, Confirmation, and Quality Control",
+        "score": 0.88
+      }
+    },
+    {
+      "id": "q-ua-007",
+      "discipline": "Urinalysis & Body Fluids",
+      "difficulty": "intermediate",
+      "goldDocIds": [
+        "ua-dipstick-interferences-qc"
+      ],
+      "topDocIds": [
+        "ua-dipstick-interferences-qc",
+        "ua-physical-chemical-examination",
+        "ua-renal-disease-patterns",
+        "ua-microscopic-sediment",
+        "micro-direct-microscopy-gram-stain"
+      ],
+      "rank": 1,
+      "hitAt1": true,
+      "hitAt3": true,
+      "hitAt5": true,
+      "top1": {
+        "docId": "ua-dipstick-interferences-qc",
+        "title": "Reagent Strip Interferences, Confirmation, and Quality Control",
+        "score": 0.812
+      }
+    },
+    {
+      "id": "q-ua-008",
+      "discipline": "Urinalysis & Body Fluids",
+      "difficulty": "foundational",
+      "goldDocIds": [
+        "ua-microscopic-sediment"
+      ],
+      "topDocIds": [
+        "ua-renal-disease-patterns",
+        "ua-microscopic-sediment",
+        "chem-renal-function",
+        "ua-physical-chemical-examination",
+        "chem-liver-cardiac-biomarkers"
+      ],
+      "rank": 2,
+      "hitAt1": false,
+      "hitAt3": true,
+      "hitAt5": true,
+      "top1": {
+        "docId": "ua-renal-disease-patterns",
+        "title": "Urine Patterns in Renal and Systemic Disease",
+        "score": 0.8844
+      }
+    },
+    {
+      "id": "q-ua-009",
+      "discipline": "Urinalysis & Body Fluids",
+      "difficulty": "intermediate",
+      "goldDocIds": [
+        "ua-microscopic-sediment"
+      ],
+      "topDocIds": [
+        "ua-microscopic-sediment",
+        "ua-dipstick-interferences-qc",
+        "ua-physical-chemical-examination",
+        "micro-direct-microscopy-gram-stain",
+        "hem-platelets"
+      ],
+      "rank": 1,
+      "hitAt1": true,
+      "hitAt3": true,
+      "hitAt5": true,
+      "top1": {
+        "docId": "ua-microscopic-sediment",
+        "title": "Microscopic Urine Sediment: Cells, Casts, Crystals, and Organisms",
+        "score": 0.8246
+      }
+    },
+    {
+      "id": "q-ua-010",
+      "discipline": "Urinalysis & Body Fluids",
+      "difficulty": "intermediate",
+      "goldDocIds": [
+        "ua-microscopic-sediment"
+      ],
+      "topDocIds": [
+        "ua-renal-disease-patterns",
+        "ua-microscopic-sediment",
+        "ua-physical-chemical-examination",
+        "chem-renal-function",
+        "imm-ana-autoimmune"
+      ],
+      "rank": 2,
+      "hitAt1": false,
+      "hitAt3": true,
+      "hitAt5": true,
+      "top1": {
+        "docId": "ua-renal-disease-patterns",
+        "title": "Urine Patterns in Renal and Systemic Disease",
+        "score": 0.8985
+      }
+    },
+    {
+      "id": "q-ua-011",
+      "discipline": "Urinalysis & Body Fluids",
+      "difficulty": "advanced",
+      "goldDocIds": [
+        "ua-microscopic-sediment"
+      ],
+      "topDocIds": [
+        "ua-microscopic-sediment",
+        "ua-renal-disease-patterns",
+        "chem-renal-function",
+        "ua-physical-chemical-examination",
+        "chem-electrolytes-acid-base"
+      ],
+      "rank": 1,
+      "hitAt1": true,
+      "hitAt3": true,
+      "hitAt5": true,
+      "top1": {
+        "docId": "ua-microscopic-sediment",
+        "title": "Microscopic Urine Sediment: Cells, Casts, Crystals, and Organisms",
+        "score": 0.8189
+      }
+    },
+    {
+      "id": "q-ua-012",
+      "discipline": "Urinalysis & Body Fluids",
+      "difficulty": "advanced",
+      "goldDocIds": [
+        "ua-renal-disease-patterns"
+      ],
+      "topDocIds": [
+        "chem-renal-function",
+        "ua-renal-disease-patterns",
+        "chem-glucose-diabetes",
+        "ua-physical-chemical-examination",
+        "chem-electrolytes-acid-base"
+      ],
+      "rank": 2,
+      "hitAt1": false,
+      "hitAt3": true,
+      "hitAt5": true,
+      "top1": {
+        "docId": "chem-renal-function",
+        "title": "Creatinine, eGFR, Cystatin C and Urea: Assessing Kidney Function in the Laboratory",
+        "score": 0.8451
+      }
+    },
+    {
+      "id": "q-ua-013",
+      "discipline": "Urinalysis & Body Fluids",
+      "difficulty": "intermediate",
+      "goldDocIds": [
+        "ua-renal-disease-patterns"
+      ],
+      "topDocIds": [
+        "ua-renal-disease-patterns",
+        "chem-renal-function",
+        "ua-physical-chemical-examination",
+        "ua-dipstick-interferences-qc",
+        "chem-glucose-diabetes"
+      ],
+      "rank": 1,
+      "hitAt1": true,
+      "hitAt3": true,
+      "hitAt5": true,
+      "top1": {
+        "docId": "ua-renal-disease-patterns",
+        "title": "Urine Patterns in Renal and Systemic Disease",
+        "score": 0.788
+      }
+    },
+    {
+      "id": "q-ua-014",
+      "discipline": "Urinalysis & Body Fluids",
+      "difficulty": "intermediate",
+      "goldDocIds": [
+        "ua-renal-disease-patterns"
+      ],
+      "topDocIds": [
+        "ua-physical-chemical-examination",
+        "ua-renal-disease-patterns",
+        "ua-microscopic-sediment",
+        "ua-dipstick-interferences-qc",
+        "chem-renal-function"
+      ],
+      "rank": 2,
+      "hitAt1": false,
+      "hitAt3": true,
+      "hitAt5": true,
+      "top1": {
+        "docId": "ua-physical-chemical-examination",
+        "title": "Physical and Chemical Urinalysis: A Systematic Read",
+        "score": 0.8042
+      }
+    },
+    {
+      "id": "q-ua-015",
+      "discipline": "Urinalysis & Body Fluids",
+      "difficulty": "foundational",
+      "goldDocIds": [
+        "ua-body-fluids-cell-counts"
+      ],
+      "topDocIds": [
+        "ua-body-fluids-cell-counts",
+        "chem-glucose-diabetes",
+        "chem-electrolytes-acid-base",
+        "phleb-preanalytical-errors",
+        "hem-cbc-indices"
+      ],
+      "rank": 1,
+      "hitAt1": true,
+      "hitAt3": true,
+      "hitAt5": true,
+      "top1": {
+        "docId": "ua-body-fluids-cell-counts",
+        "title": "Body Fluid Analysis: Cell Counts, Differential, and Chemistry",
+        "score": 0.8599
+      }
+    },
+    {
+      "id": "q-ua-016",
+      "discipline": "Urinalysis & Body Fluids",
+      "difficulty": "intermediate",
+      "goldDocIds": [
+        "ua-body-fluids-cell-counts"
+      ],
+      "topDocIds": [
+        "ua-body-fluids-cell-counts",
+        "chem-glucose-diabetes",
+        "phleb-order-of-draw",
+        "chem-preanalytical-analytical-qc",
+        "chem-liver-cardiac-biomarkers"
+      ],
+      "rank": 1,
+      "hitAt1": true,
+      "hitAt3": true,
+      "hitAt5": true,
+      "top1": {
+        "docId": "ua-body-fluids-cell-counts",
+        "title": "Body Fluid Analysis: Cell Counts, Differential, and Chemistry",
+        "score": 0.848
+      }
+    },
+    {
+      "id": "q-ua-017",
+      "discipline": "Urinalysis & Body Fluids",
+      "difficulty": "advanced",
+      "goldDocIds": [
+        "ua-body-fluids-cell-counts"
+      ],
+      "topDocIds": [
+        "ua-body-fluids-cell-counts",
+        "ua-microscopic-sediment",
+        "hem-wbc-differential-flags",
+        "micro-direct-microscopy-gram-stain",
+        "mgmt-chemical-electrical-fire-safety"
+      ],
+      "rank": 1,
+      "hitAt1": true,
+      "hitAt3": true,
+      "hitAt5": true,
+      "top1": {
+        "docId": "ua-body-fluids-cell-counts",
+        "title": "Body Fluid Analysis: Cell Counts, Differential, and Chemistry",
+        "score": 0.7683
+      }
+    },
+    {
+      "id": "q-ua-018",
+      "discipline": "Urinalysis & Body Fluids",
+      "difficulty": "foundational",
+      "goldDocIds": [
+        "ua-pregnancy-poc-qc"
+      ],
+      "topDocIds": [
+        "ua-pregnancy-poc-qc",
+        "ua-physical-chemical-examination",
+        "ua-dipstick-interferences-qc",
+        "hem-mixing-d-dimer-smear",
+        "ua-renal-disease-patterns"
+      ],
+      "rank": 1,
+      "hitAt1": true,
+      "hitAt3": true,
+      "hitAt5": true,
+      "top1": {
+        "docId": "ua-pregnancy-poc-qc",
+        "title": "Pregnancy Testing, Point-of-Care Urinalysis, and Quality Control",
+        "score": 0.9543
+      }
+    },
+    {
+      "id": "q-ua-019",
+      "discipline": "Urinalysis & Body Fluids",
+      "difficulty": "advanced",
+      "goldDocIds": [
+        "ua-pregnancy-poc-qc"
+      ],
+      "topDocIds": [
+        "ua-pregnancy-poc-qc",
+        "ua-renal-disease-patterns",
+        "qa-accreditation-readiness",
+        "ua-dipstick-interferences-qc",
+        "imm-innate-adaptive"
+      ],
+      "rank": 1,
+      "hitAt1": true,
+      "hitAt3": true,
+      "hitAt5": true,
+      "top1": {
+        "docId": "ua-pregnancy-poc-qc",
+        "title": "Pregnancy Testing, Point-of-Care Urinalysis, and Quality Control",
+        "score": 0.8225
+      }
+    },
+    {
+      "id": "q-ua-020",
+      "discipline": "Urinalysis & Body Fluids",
+      "difficulty": "intermediate",
+      "goldDocIds": [
+        "ua-pregnancy-poc-qc"
+      ],
+      "topDocIds": [
+        "ua-pregnancy-poc-qc",
+        "mgmt-incident-reporting-just-culture",
+        "inst-electrochemical-ise",
+        "inst-spectrophotometry-photometry",
+        "chem-glucose-diabetes"
+      ],
+      "rank": 1,
+      "hitAt1": true,
+      "hitAt3": true,
+      "hitAt5": true,
+      "top1": {
+        "docId": "ua-pregnancy-poc-qc",
+        "title": "Pregnancy Testing, Point-of-Care Urinalysis, and Quality Control",
+        "score": 0.8978
+      }
+    }
+  ],
+  "sourceUrlResults": null
+}

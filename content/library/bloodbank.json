@@ -1,0 +1,665 @@
+{
+  "discipline": "Blood Banking & Transfusion Science",
+  "documents": [
+    {
+      "id": "bb-abo-rhd-typing-discrepancies",
+      "title": "ABO and RhD Typing: Investigating Discrepancies Before Any Unit Is Issued",
+      "subtitle": "When forward and reverse grouping disagree, safety depends on disciplined resolution",
+      "level": "intermediate",
+      "summary": "ABO is the most important pretransfusion test, and a discrepancy is a stop signal. This document explains forward and reverse grouping, RhD typing and weak D considerations, the common causes of discordant results, and a stepwise resolution pathway that refuses to guess before group-specific blood is issued.",
+      "sections": [
+        {
+          "heading": "Two directions, one answer",
+          "body": "ABO typing is performed in two directions. Forward grouping tests the patient's red cells with reagent anti-A and anti-B to detect A and B antigens; reverse grouping tests the patient's serum or plasma against known A and B cells to detect the corresponding antibodies. In a valid grouping, the two directions agree and match the expected pattern. RhD typing is performed separately with anti-D reagents. The historical blood group, if available, is a powerful check because a new group that differs from a documented one is a red flag until explained. Neonates, elderly patients, and immunocompromised patients may have weak or absent reverse antibodies, so their patterns need particular care."
+        },
+        {
+          "heading": "Why discrepancies happen",
+          "body": "Discrepancies are broadly technical, patient-related, or clerical. Technical causes include wrong sample or tube, omitted reagent, improper centrifugation, and misreading agglutination. Patient-related causes include weak A or B subgroups, reduced or absent isohemagglutinins, cold agglutinins, rouleaux from elevated globulins, and unexpected antibodies that react with reagent cells. Recent transfusion, hematopoietic stem cell transplantation, and chimerism can also produce mixed or changing patterns. Clerical causes such as a mislabeled specimen or a sample drawn from the wrong patient are the most dangerous because they can produce a clean but false result. Every discrepancy should therefore begin with a specimen and identification review, not with an assumption about the patient."
+        },
+        {
+          "heading": "A stepwise resolution pathway",
+          "body": "When forward and reverse grouping disagree, stop issuing group-specific units and verify the sample, order, and patient identifiers first. Check the historical group and repeat the grouping on the same sample using a different method or reagent lot. Wash the red cells and repeat the reverse group with enhanced techniques such as lower incubation temperature, increased serum-to-cell ratio, or enzyme-treated cells. Saline replacement helps distinguish rouleaux from true agglutination. Antigen typing and, when needed, molecular testing or reference laboratory consultation can clarify subgroups and weak phenotypes. Assign a group only when the discrepancy is resolved and documented. If blood is needed urgently, use the local emergency-release pathway rather than an unresolved group-specific unit."
+        },
+        {
+          "heading": "RhD and weak D considerations",
+          "body": "RhD is highly immunogenic, so D typing errors can cause severe delayed hemolytic reactions or alloimmunization. Weak D and partial D variants can give weak or variable reactions, and the appropriate testing and reporting policy differs between donors and patients and between laboratories. Some patients with weak D phenotypes may be managed as RhD-negative for transfusion purposes, while others may not; local policy and clinical context govern. In pregnancy, RhD typing informs immunoprophylaxis decisions, which are made by the clinical team. The laboratory should report the D phenotype clearly, follow its weak D testing policy, and avoid interpreting a single weak reaction without a documented resolution pathway."
+        },
+        {
+          "heading": "Documentation and communication",
+          "body": "An unresolved ABO discrepancy is a legitimate reason to withhold group-specific components, and that decision must be documented and communicated. The record should include the discrepant results, the checks performed, the resolution or referral, and the person who authorized the final group. When the group differs from the historical record, the laboratory should investigate before overwriting it and should inform the clinical team if prior transfusions may have been affected. Near misses and discrepancies are valuable learning events: review them for technique, labeling, and system causes, and feed the findings into training and audit. Transfusion safety depends on a culture in which stopping to resolve an anomaly is expected rather than discouraged."
+        }
+      ],
+      "key_points": [
+        "Forward and reverse ABO grouping should agree; a discrepancy is a stop signal for group-specific issue.",
+        "Specimen identity and clerical checks come first because a mislabeled sample can produce a false but tidy result.",
+        "Weak or absent reverse grouping is expected in some neonates, elderly, and immunocompromised patients.",
+        "Weak D and partial D phenotypes require a defined testing and reporting policy.",
+        "Resolve and document the discrepancy before assigning a group; use emergency release if blood is urgently needed."
+      ],
+      "red_flags": [
+        "Group-specific red cells issued while an ABO discrepancy remains unresolved",
+        "A newly determined blood group that differs from the historical group without documented investigation"
+      ],
+      "troubleshooting": [
+        {
+          "problem": "Reverse grouping is weak or absent in an elderly or immunocompromised patient",
+          "checks": [
+            "Review the historical group, diagnosis, recent transfusion, and immune status",
+            "Repeat forward and reverse grouping on a new sample, including enhanced reverse techniques",
+            "Perform antigen typing and consult the reference laboratory if the pattern remains unclear"
+          ],
+          "escalate_if": "The group cannot be resolved with confidence, the historical group conflicts, or group-specific components are urgently required."
+        },
+        {
+          "problem": "Rouleaux is suspected to explain unexpected agglutination",
+          "checks": [
+            "Perform saline replacement and inspect the reaction before and after washing",
+            "Check for hyperglobulinaemia or a plasma expander in the patient's history",
+            "Repeat the grouping with a different method or reagent lot"
+          ],
+          "escalate_if": "Agglutination persists after saline replacement or the pattern suggests an underlying alloantibody or subgroup."
+        }
+      ],
+      "common_errors": [
+        "Assuming the historical blood group is correct without testing the current sample",
+        "Issuing group-specific blood before a discrepancy is resolved",
+        "Ignoring weak or absent reverse grouping without documenting the explanation",
+        "Overwriting a historical group after a single discordant result instead of investigating"
+      ],
+      "teaching_case": {
+        "prompt": "Synthetic teaching case: A 78-year-old patient with pneumonia types as group A by forward grouping, but the reverse group is weak and difficult to interpret. The historical record shows group A. What should the laboratory do?",
+        "analysis": "The forward result and historical group support group A, but weak reverse grouping in an older patient may reflect reduced isohemagglutinins, and technical or antibody-related causes must still be excluded. The laboratory should verify the sample and identifiers, repeat the grouping on a fresh specimen, enhance the reverse reaction, and check for rouleaux or cold-reactive antibodies. If the pattern resolves consistently with the history and local policy, the group can be assigned with a documented comment. If it does not resolve, the laboratory should refer the problem and avoid group-specific issue in the meantime, using emergency release if transfusion is urgent.",
+        "lessons": [
+          "Weak reverse grouping can be physiological but still requires a documented explanation.",
+          "The historical group is a check, not a substitute for current testing.",
+          "An unresolved discrepancy is managed through referral and emergency release, not guesswork."
+        ]
+      },
+      "citations": [
+        {
+          "title": "Guidelines for the Blood Transfusion Services in the UK, Chapter 13: Patient Testing in Red Cell Immunohaematology (13.3 Pre-transfusion testing)",
+          "publisher": "Joint United Kingdom Blood Transfusion and Tissue Transplantation Services Professional Advisory Committee (JPAC)",
+          "url": "https://www.transfusionguidelines.org/red-book/chapter-13-patient-testing-red-cell-immunohaematology/13-3-pre-transfusion-testing",
+          "accessed": "2026-12-28",
+          "supports": "ABO and D grouping, resolution of anomalous groups, antibody screening, and pretransfusion compatibility testing requirements."
+        },
+        {
+          "title": "Blood Groups and Red Cell Antigens",
+          "publisher": "National Center for Biotechnology Information (NCBI Bookshelf)",
+          "url": "https://www.ncbi.nlm.nih.gov/books/NBK2261/",
+          "accessed": "2026-12-28",
+          "supports": "ABO and Rh blood group genetics, antigen structure, weak and variant phenotypes, and antibody characteristics."
+        },
+        {
+          "title": "Circular of Information for the Use of Human Blood and Blood Components",
+          "publisher": "AABB, American Red Cross, America's Blood Centers, and Armed Services Blood Program",
+          "url": "https://www.aabb.org/docs/default-source/default-document-library/resources/circular-of-information-watermark.pdf",
+          "accessed": "2026-12-28",
+          "supports": "ABO compatibility, component labeling, and administration requirements for blood components."
+        }
+      ],
+      "tags": [
+        "ABO typing",
+        "RhD",
+        "weak D",
+        "ABO discrepancy",
+        "pretransfusion testing",
+        "immunohematology"
+      ],
+      "version": "1.0.0",
+      "updated": "2026-12-28",
+      "review_status": "educator-review-required",
+      "disclaimer": "Educational training summary. Not a clinical protocol, accredited standard, or substitute for the local laboratory's validated procedures and qualified review."
+    },
+    {
+      "id": "bb-antibody-screen-identification",
+      "title": "Antibody Screening and Identification",
+      "subtitle": "From a positive screen to a clinically defensible antibody profile",
+      "level": "advanced",
+      "summary": "A positive antibody screen is a question, not an answer. This document covers the indirect antiglobulin test, panel-cell interpretation, rule-out and rule-in logic, autoantibody versus alloantibody, clinically significant antibodies, and how the laboratory selects units that will survive in the patient's circulation.",
+      "sections": [
+        {
+          "heading": "The screen and its place in the pathway",
+          "body": "Pretransfusion testing generally has three parts: ABO and RhD typing, antibody screening, and, when the screen is positive or a history dictates, antibody identification. The screen uses reagent red cells of known antigen composition and an indirect antiglobulin test to detect unexpected antibodies in the patient's serum or plasma. An autocontrol and historical record help interpret a positive result. Not every antibody detected is clinically significant; significance depends on the antigen, the antibody class and thermal range, and whether it can destroy transfused red cells. IgG antibodies against antigens such as D, C, c, E, e, K, Jk, Fy, and MNS components are important examples, while some IgM antibodies react only at room temperature and are less likely to cause hemolysis."
+        },
+        {
+          "heading": "Reading the panel",
+          "body": "Antibody identification compares the patient's reactivity pattern across a panel of phenotyped red cells with the known antigen profile of each cell. Rule-out excludes antibodies against antigens absent from cells that reacted; rule-in supports antibodies against antigens present on reactive cells. Homozygous antigen expression, dosage effects, enzyme-treated cells, and selected panels help resolve weak or multiple antibodies. The autocontrol and direct antiglobulin test help distinguish alloantibodies from autoantibodies and from drug or plasma-protein effects. A panreactive panel with a positive autocontrol raises the possibility of a warm autoantibody, which often needs adsorption studies and reference laboratory support. "
+        },
+        {
+          "heading": "Tricky antibodies and pitfalls",
+          "body": "Some antibodies are notorious for misleading patterns. Weak antibodies may react only with selected cells or enzyme-treated panels; high-titre low-avidity antibodies may show variable reactivity; and antibodies against low-frequency antigens may fail to react with a limited panel. Anti-M, anti-P1, and anti-Le antibodies are often clinically less significant, but significance cannot be assumed from the name alone. Therapeutic antibodies such as anti-CD38 can bind reagent cells and produce panreactivity that mimics an alloantibody, requiring treatment with dithiothreitol or a validated alternative approach. Drug-induced antibodies, rouleaux, and cold agglutinins can also confuse the picture. "
+        },
+        {
+          "heading": "Selecting units and documenting the profile",
+          "body": "Once a clinically significant antibody is identified, units should be selected that lack the corresponding antigen, and an antiglobulin crossmatch is usually performed to confirm compatibility. The laboratory should record the antibody, the evidence supporting it, the antigen-negative status of the units, and the date of the most recent screen. Historical antibodies matter even when the current screen is negative, because antibody levels can fall below detection while an anamnestic response remains possible. Special patient groups may require additional measures such as irradiation, cytomegalovirus-safe components, or antigen matching for sickle cell disease and multiply transfused patients. The report should clearly state the antibody profile and any requirements for future transfusions."
+        },
+        {
+          "heading": "Quality, proficiency, and consultation",
+          "body": "Antibody identification is only as reliable as the panel, the method, and the reviewer. Reagent panels should be stored and used within their validated limits, and lot-to-lot changes should be reviewed. Proficiency testing and periodic review of complex cases help maintain competence. When the pattern is ambiguous, when multiple antibodies are suspected, or when the patient has a history of a clinically significant antibody that cannot be explained, the laboratory should consult a reference laboratory rather than issue units on an uncertain profile. "
+        }
+      ],
+      "key_points": [
+        "Antibody screening is part of a three-step pretransfusion process; a positive screen usually requires identification before compatible units can be selected.",
+        "Rule-out and rule-in logic depends on the antigen profile of reactive and non-reactive panel cells.",
+        "The autocontrol and direct antiglobulin test help separate alloantibodies, autoantibodies, and drug or protein effects.",
+        "Historical antibodies must be considered even when the current screen is negative.",
+        "Complex or ambiguous profiles should be referred rather than resolved by assumption."
+      ],
+      "red_flags": [
+        "A positive antibody screen with units issued before identification or antigen-negative selection",
+        "A historical clinically significant antibody not reflected in current unit selection"
+      ],
+      "troubleshooting": [
+        {
+          "problem": "The panel is panreactive and the autocontrol is positive",
+          "checks": [
+            "Review the direct antiglobulin test, rouleaux, and cold-reactive antibodies",
+            "Consider a warm autoantibody and drug-related interference; consult the reference laboratory for adsorption or elution studies",
+            "Do not select units on an unresolved panreactive pattern without specialist review"
+          ],
+          "escalate_if": "The patient has severe anemia, a recent transfusion reaction, or requires urgent transfusion while the antibody profile is unresolved."
+        },
+        {
+          "problem": "The current screen is negative but the patient has a documented historical antibody",
+          "checks": [
+            "Review the historical antibody, its specificity, and the date of the last detection",
+            "Check whether current units are antigen-negative for the historical antibody",
+            "Consult the reference laboratory and local policy on when the screen can be considered current"
+          ],
+          "escalate_if": "Antigen-negative units are not available or the historical antibody was associated with a severe reaction."
+        }
+      ],
+      "common_errors": [
+        "Calling an alloantibody without adequate rule-out or panel assessment",
+        "Ignoring a historical antibody because the current screen is negative",
+        "Failing to phenotype units for the identified antibody",
+        "Overlooking drug-related panreactivity or a warm autoantibody"
+      ],
+      "teaching_case": {
+        "prompt": "Synthetic teaching case: A patient with a history of transfusion has a positive antibody screen. The panel reacts with all cells, the autocontrol is positive, and the direct antiglobulin test is positive. What should the laboratory do next?",
+        "analysis": "The pattern suggests a warm autoantibody, with or without an underlying alloantibody, rather than a single simple alloantibody. The laboratory should verify the results, review the patient's transfusion and drug history, and consult the reference laboratory for adsorption or elution studies to determine whether a clinically significant alloantibody is masked. Until the profile is resolved, units should not be selected on the assumption that the panreactivity is harmless. If transfusion is urgent, the clinical team and blood bank should discuss the safest available approach, including the possibility of phenotypically matched units, using the local policy.",
+        "lessons": [
+          "Panreactivity with a positive autocontrol and DAT points toward an autoantibody and requires specialist work-up.",
+          "A warm autoantibody can mask a clinically significant alloantibody.",
+          "Urgent transfusion during an unresolved work-up needs a documented, team-based plan."
+        ]
+      },
+      "citations": [
+        {
+          "title": "Guidelines for the Blood Transfusion Services in the UK, Chapter 13: Patient Testing in Red Cell Immunohaematology (13.3 Pre-transfusion testing)",
+          "publisher": "Joint United Kingdom Blood Transfusion and Tissue Transplantation Services Professional Advisory Committee (JPAC)",
+          "url": "https://www.transfusionguidelines.org/red-book/chapter-13-patient-testing-red-cell-immunohaematology/13-3-pre-transfusion-testing",
+          "accessed": "2026-12-28",
+          "supports": "Antibody screening, identification, compatibility testing, and the management of complex or anomalous serological results."
+        },
+        {
+          "title": "Systematic Literature Review and Meta-Analysis of Concordance and Accuracy of Pretransfusion Immunohematology Routine Tests",
+          "publisher": "Transfusion Medicine (Wiley)",
+          "url": "https://onlinelibrary.wiley.com/doi/full/10.1111/tme.70010",
+          "accessed": "2026-12-28",
+          "supports": "Three-step pretransfusion testing—ABO/RhD typing, antibody screening, and antibody identification—and the role of antigen-negative units."
+        },
+        {
+          "title": "Blood Groups and Red Cell Antigens",
+          "publisher": "National Center for Biotechnology Information (NCBI Bookshelf)",
+          "url": "https://www.ncbi.nlm.nih.gov/books/NBK2261/",
+          "accessed": "2026-12-28",
+          "supports": "Blood group antigen biology and the characteristics of red cell antibodies relevant to antibody identification."
+        }
+      ],
+      "tags": [
+        "antibody screen",
+        "antibody identification",
+        "indirect antiglobulin test",
+        "panel cells",
+        "autoantibody",
+        "alloantibody"
+      ],
+      "version": "1.0.0",
+      "updated": "2026-12-28",
+      "review_status": "educator-review-required",
+      "disclaimer": "Educational training summary. Not a clinical protocol, accredited standard, or substitute for the local laboratory's validated procedures and qualified review."
+    },
+    {
+      "id": "bb-crossmatch-pretransfusion-testing",
+      "title": "Crossmatching and Pretransfusion Compatibility Testing",
+      "subtitle": "What compatibility means, what it does not, and how to handle an incompatible crossmatch",
+      "level": "intermediate",
+      "summary": "Compatibility testing is the final check before red cells are issued, but it is only one part of a chain that begins with the right sample and ends with the right unit at the bedside. This document describes serological and electronic crossmatches, specimen and labeling requirements, incompatible crossmatch investigation, and emergency release principles.",
+      "sections": [
+        {
+          "heading": "What a crossmatch can and cannot show",
+          "body": "A serological crossmatch mixes the patient's serum or plasma with red cells from the selected unit. An immediate-spin crossmatch primarily checks for ABO incompatibility, while an antiglobulin crossmatch can detect antibodies that react only at the antiglobulin phase. Compatibility means no detectable antibody to the donor cells under the method used; it does not guarantee normal survival of the transfused cells and does not replace a valid antibody screen. Electronic crossmatch, where permitted, relies on a validated computer system and a current negative antibody screen rather than a physical test. "
+        },
+        {
+          "heading": "Specimen, labeling, and validity",
+          "body": "The pretransfusion sample is a safety-critical specimen. It should carry at least two independent patient identifiers, be labeled at the bedside or collection site according to policy, and be accompanied by a request that matches the patient and the order. Historical blood group and antibody records should be reviewed, and a new sample may be required after recent transfusion or pregnancy according to local rules. A wrong-blood-in-tube event can produce a completely plausible but dangerous result, so discrepancies between the sample and the historical group, or between the sample and the order, should be resolved before testing is completed. Specimen age limits and storage requirements should be defined and audited, because an outdated sample may no longer represent the patient."
+        },
+        {
+          "heading": "When the crossmatch is incompatible",
+          "body": "An incompatible crossmatch stops the release of that unit. The laboratory should first check the sample, the unit, the labels, and the patient identifiers, then repeat the ABO group and antibody screen. Review the direct antiglobulin test, autocontrol, and historical record, and repeat the crossmatch on a fresh sample if a collection or labeling problem is possible. If the incompatibility persists, identify the antibody, select antigen-negative units, and consult the reference laboratory when needed. An incompatible unit should not be issued unless a documented emergency pathway authorizes it and the clinical risk has been considered. "
+        },
+        {
+          "heading": "Electronic issue and special situations",
+          "body": "Electronic issue can speed up red cell provision when the patient has a valid current group, a negative antibody screen, no historical antibodies, and the information system meets defined criteria. It is not appropriate for every patient or every setting, and the laboratory should define exclusions. Neonates, pregnant patients, recently transfused patients, and those with special requirements may need serological testing or additional measures. Patients with sickle cell disease or a history of multiple transfusions benefit from antigen matching beyond ABO and RhD. Irradiated, cytomegalovirus-safe, or washed components may be indicated for specific patient groups. "
+        },
+        {
+          "heading": "Emergency release and traceability",
+          "body": "Emergency release trades some pretransfusion testing for speed. Uncrossmatched group O red cells, usually RhD-negative for women of childbearing potential and often for other patients depending on stock and policy, may be issued when delay would be dangerous. The laboratory should use its emergency release pack, label the units clearly, record the time and authorizer, and maintain traceability from donor unit to recipient. Once the patient's group and antibody status are known, subsequent units should switch to group-specific and antigen-appropriate components. Every emergency release should be reviewed afterwards for appropriateness, documentation, and any adverse events, and the findings should feed back into the protocol and training."
+        }
+      ],
+      "key_points": [
+        "A crossmatch detects incompatibility under the method used but does not replace a valid antibody screen or guarantee normal cell survival.",
+        "Sample identity, labeling, and validity are as important as the test result itself.",
+        "An incompatible crossmatch requires a structured review, a repeat on a fresh sample, and identification of the cause before issue.",
+        "Electronic issue depends on defined eligibility criteria and a validated information system.",
+        "Emergency release must be authorized, documented, traceable, and reviewed."
+      ],
+      "red_flags": [
+        "An incompatible crossmatch with no documented investigation or repeat sample",
+        "A unit issued despite a label, patient-identifier, or wrong-blood-in-tube discrepancy"
+      ],
+      "troubleshooting": [
+        {
+          "problem": "A previously negative antibody screen is now positive and the crossmatch is incompatible",
+          "checks": [
+            "Repeat the ABO group and antibody screen on a fresh sample and review the historical record",
+            "Check for recent transfusion, pregnancy, or a new drug, and review the direct antiglobulin test",
+            "Identify the antibody and select antigen-negative units before issue"
+          ],
+          "escalate_if": "The patient needs urgent transfusion, multiple antibodies are suspected, or the reference laboratory is required."
+        },
+        {
+          "problem": "Electronic issue is unavailable because the information system is down",
+          "checks": [
+            "Check whether a validated downtime procedure exists and who may authorize its use",
+            "Perform serological crossmatches according to the downtime protocol",
+            "Document the downtime period, affected specimens, and any manual overrides"
+          ],
+          "escalate_if": "The downtime is prolonged, the backup process cannot meet demand, or an urgent patient cannot wait for manual testing."
+        }
+      ],
+      "common_errors": [
+        "Using electronic issue for a patient who does not meet eligibility criteria",
+        "Ignoring a historical antibody when selecting units",
+        "Accepting a mislabeled or ambiguous specimen to avoid delaying surgery",
+        "Failing to document the reason for an emergency release or the switch to group-specific units"
+      ],
+      "teaching_case": {
+        "prompt": "Synthetic teaching case: A preoperative patient has a negative antibody screen and a valid type and screen, but the antiglobulin crossmatch with the selected units is incompatible. A repeat sample confirms the finding, and the panel identifies anti-Jka. What should happen next?",
+        "analysis": "The incompatible crossmatch is real and must be respected. The laboratory should identify Jka-negative units, perform compatibility testing with those units, and document the antibody so that future requests are screened against it. If the surgery is urgent, the clinical team should be informed of the testing required and the expected delay; the blood bank should not issue Jka-positive units simply because the antibody screen was previously negative. The laboratory's role is to provide compatible, antigen-negative blood and clear communication about the reason for the delay, not to make the surgical decision.",
+        "lessons": [
+          "A negative antibody screen does not guarantee compatibility with every unit.",
+          "Antigen-negative unit selection follows antibody identification.",
+          "Communication about testing delays is part of safe transfusion practice."
+        ]
+      },
+      "citations": [
+        {
+          "title": "Guidelines for the Blood Transfusion Services in the UK, Chapter 13: Patient Testing in Red Cell Immunohaematology (13.3 Pre-transfusion testing)",
+          "publisher": "Joint United Kingdom Blood Transfusion and Tissue Transplantation Services Professional Advisory Committee (JPAC)",
+          "url": "https://www.transfusionguidelines.org/red-book/chapter-13-patient-testing-red-cell-immunohaematology/13-3-pre-transfusion-testing",
+          "accessed": "2026-12-28",
+          "supports": "Compatibility testing, crossmatch methods, sample requirements, and the investigation of incompatible crossmatches."
+        },
+        {
+          "title": "Circular of Information for the Use of Human Blood and Blood Components",
+          "publisher": "AABB, American Red Cross, America's Blood Centers, and Armed Services Blood Program",
+          "url": "https://www.aabb.org/docs/default-source/default-document-library/resources/circular-of-information-watermark.pdf",
+          "accessed": "2026-12-28",
+          "supports": "Component labeling, compatibility, inspection, and administration requirements relevant to the issue and bedside check."
+        },
+        {
+          "title": "Systematic Literature Review and Meta-Analysis of Concordance and Accuracy of Pretransfusion Immunohematology Routine Tests",
+          "publisher": "Transfusion Medicine (Wiley)",
+          "url": "https://onlinelibrary.wiley.com/doi/full/10.1111/tme.70010",
+          "accessed": "2026-12-28",
+          "supports": "The structure of the pretransfusion testing process and the relationship between typing, screening, and identification."
+        }
+      ],
+      "tags": [
+        "crossmatch",
+        "compatibility testing",
+        "pretransfusion testing",
+        "electronic issue",
+        "emergency release",
+        "antigen-negative units"
+      ],
+      "version": "1.0.0",
+      "updated": "2026-12-28",
+      "review_status": "educator-review-required",
+      "disclaimer": "Educational training summary. Not a clinical protocol, accredited standard, or substitute for the local laboratory's validated procedures and qualified review."
+    },
+    {
+      "id": "bb-components-storage-administration",
+      "title": "Blood Components: Storage, Expiry, and Safe Administration",
+      "subtitle": "From the shelf to the bedside without losing the chain of safety",
+      "level": "beginner",
+      "summary": "Every unit has a label, a temperature range, an expiry time, and a bedside check. This document follows red cells, platelets, plasma, and cryoprecipitate from receipt to infusion, highlighting storage and transport, visual inspection, compatibility verification, and the preventable errors that dominate hemovigilance reports.",
+      "sections": [
+        {
+          "heading": "Components and what makes them different",
+          "body": "Red cells, platelets, plasma, and cryoprecipitate are stored and handled differently because their biology and intended use differ. Red cells are stored cold to slow metabolism; platelets require room temperature and agitation to remain functional; plasma and cryoprecipitate are frozen to preserve coagulation proteins. Components may be leukocyte-reduced, irradiated, washed, or collected by apheresis, and these modifications affect labeling and sometimes storage. Additive solutions extend red cell storage, while open systems shorten it. Because specifications differ by product, anticoagulant, and jurisdiction, the unit label, the Circular of Information, and local blood bank policy should always be checked rather than relying on memory."
+        },
+        {
+          "heading": "Storage, transport, and expiry",
+          "body": "Storage conditions are designed to preserve viability and reduce bacterial growth. As broad illustrations, red cells are commonly kept at 1 to 6 degrees Celsius and may have shelf lives of roughly 21 to 42 days depending on the anticoagulant and additive solution; platelets are typically stored at 20 to 24 degrees Celsius with agitation and have short shelf lives; plasma and cryoprecipitate are usually kept frozen and have defined expiry after thawing. These figures are product-specific and should be confirmed from the label and local policy. Transport must maintain the required temperature, temperature excursions must be assessed, and units returned after leaving controlled storage should not be reissued without an authorized review. Expired units must be removed from stock and handled according to policy."
+        },
+        {
+          "heading": "Pre-administration checks",
+          "body": "The bedside check is the last barrier against a fatal mis-transfusion. Before starting, the transfusionizt should confirm the order, match the patient's identity to the unit using at least two identifiers, and verify the unit number, blood group, component, and expiry against the compatibility label and documentation. Many organizations require a two-person verification or a validated barcode-assisted process, with the qualified transfusionizt participating. The unit should be inspected for leaks, abnormal color, clots, or excessive hemolysis, and the administration set should be appropriate for the component. Vital signs, consent, and the planned rate and duration are documented before infusion, and the patient should be observed, especially during the first minutes."
+        },
+        {
+          "heading": "Infusion timing and monitoring",
+          "body": "Transfusion should begin before the component's expiry time and, under the Circular of Information, be completed within four hours of starting. A slower start with close observation is common practice, with the rate adjusted according to the patient's condition and local protocol. Vital signs are monitored before, during, and after administration, and the patient is observed for fever, chills, rash, dyspnoea, pain, or hypotension. If a reaction is suspected, the transfusion should be stopped and managed according to the local reaction policy, with the unit and tubing retained for investigation. Medications should not be added to a blood component unless a licensed, validated process permits it, and the start and end times should be documented."
+        },
+        {
+          "heading": "Errors and hemovigilance",
+          "body": "Hemovigilance reports repeatedly show that preventable errors, especially patient misidentification and administration errors, account for a large share of transfusion incidents. Wrong blood in tube, incorrect bedside checks, units given to the wrong patient, and failure to recognize a reaction are recurring themes. System defenses include barcode scanning, two-person verification, clear labeling, staff training, and a culture in which reporting near misses is encouraged. Audits of bedside practice and review of incidents against a standard framework help identify where the process breaks down. Feedback should focus on the system, not just the individual, because most transfusion errors involve multiple small failures rather than a single careless act."
+        }
+      ],
+      "key_points": [
+        "Component storage and expiry are product-specific; always check the label, Circular, and local policy.",
+        "Transport must maintain the required temperature, and returned units need an authorized review before reissue.",
+        "The bedside check must verify patient, order, unit, group, and expiry before infusion begins.",
+        "Transfusion should start before expiry and normally be completed within four hours.",
+        "Patient misidentification and administration errors remain the leading preventable hazards in hemovigilance."
+      ],
+      "red_flags": [
+        "A unit with an abnormal appearance—leak, clot, excessive hemolysis, or unexpected color change—offered for transfusion",
+        "A patient, unit, or compatibility label discrepancy discovered at the bedside"
+      ],
+      "troubleshooting": [
+        {
+          "problem": "A unit is returned to the blood bank after leaving controlled storage",
+          "checks": [
+            "Establish how long the unit was out, at what temperature, and whether it was entered",
+            "Inspect the unit and decide under local policy whether it can be reissued or must be discarded",
+            "Document the decision and the reason"
+          ],
+          "escalate_if": "The unit was out of controlled storage for an extended period, its appearance is abnormal, or the return rules are unclear."
+        },
+        {
+          "problem": "A suspected administration error is discovered at the bedside",
+          "checks": [
+            "Stop the transfusion and keep the line and unit for investigation",
+            "Recheck patient identity, unit label, compatibility label, and the administered component",
+            "Notify the blood bank and follow the local incident and medical review process"
+          ],
+          "escalate_if": "The wrong unit has been transfused, the patient shows signs of a reaction, or the error involves a shared system failure."
+        }
+      ],
+      "common_errors": [
+        "Completing a transfusion well beyond four hours because of slow running",
+        "Storing platelets in a refrigerator or failing to agitate them",
+        "Skipping visual inspection or accepting an abnormal-looking unit",
+        "Failing to report a near miss or administration error"
+      ],
+      "teaching_case": {
+        "prompt": "Synthetic teaching case: At the bedside, a nurse notices that the name on the red cell unit's compatibility label does not match the patient's wristband. The transfusion has not started. What should happen?",
+        "analysis": "The mismatch is a stop condition. The unit should not be transfused. The nurse should keep the unit and labels intact, notify the blood bank and the responsible clinician, and follow the local incident-reporting and patient-identification investigation procedure. The blood bank should quarantine the unit, review the specimen and labeling chain, and determine whether a wrong-blood-in-tube or labeling error occurred. The patient should be re-identified, and any required transfusion should proceed only after a correct unit is issued. The event should be reported as a near miss so that the system defenses can be strengthened.",
+        "lessons": [
+          "A label mismatch at the bedside is a stop condition, even if the unit looks fine.",
+          "Near misses are valuable opportunities to find system weaknesses.",
+          "The unit and documentation must be retained for investigation."
+        ]
+      },
+      "citations": [
+        {
+          "title": "Circular of Information for the Use of Human Blood and Blood Components",
+          "publisher": "AABB, American Red Cross, America's Blood Centers, and Armed Services Blood Program",
+          "url": "https://www.aabb.org/docs/default-source/default-document-library/resources/circular-of-information-watermark.pdf",
+          "accessed": "2026-12-28",
+          "supports": "Component storage, inspection, compatibility, administration within four hours, and patient monitoring requirements."
+        },
+        {
+          "title": "Guidelines for the Blood Transfusion Services in the UK, Chapter 7: Specifications for Blood Components",
+          "publisher": "Joint United Kingdom Blood Transfusion and Tissue Transplantation Services Professional Advisory Committee (JPAC)",
+          "url": "https://www.transfusionguidelines.org/red-book/chapter-7.pdf",
+          "accessed": "2026-12-28",
+          "supports": "Component specifications, storage and transport conditions, and expiry requirements for blood components."
+        },
+        {
+          "title": "Annual SHOT Report 2025",
+          "publisher": "Serious Hazards of Transfusion (SHOT)",
+          "url": "https://www.shotuk.org/chapter-1-foreword-2025/",
+          "accessed": "2026-12-28",
+          "supports": "Findings that preventable errors, including administration and identification errors, continue to account for the majority of hemovigilance reports."
+        }
+      ],
+      "tags": [
+        "blood components",
+        "storage",
+        "expiry",
+        "transfusion administration",
+        "patient identification",
+        "hemovigilance"
+      ],
+      "version": "1.0.0",
+      "updated": "2026-12-28",
+      "review_status": "educator-review-required",
+      "disclaimer": "Educational training summary. Not a clinical protocol, accredited standard, or substitute for the local laboratory's validated procedures and qualified review."
+    },
+    {
+      "id": "bb-transfusion-reactions-hemovigilance",
+      "title": "Transfusion Reactions and Hemovigilance",
+      "subtitle": "Recognize, stop, investigate, report, and learn from every event",
+      "level": "intermediate",
+      "summary": "Transfusion reactions range from benign febrile or allergic episodes to ABO-incompatible hemolysis, TRALI, TACO, and sepsis. This document provides a practical framework for immediate containment, focused investigation, and reporting, and shows how hemovigilance systems turn individual events into system-level learning.",
+      "sections": [
+        {
+          "heading": "First response: stop and assess",
+          "body": "When a reaction is suspected during or after transfusion, the immediate priority is patient safety. Stop the transfusion, maintain intravenous access with a new line according to local policy, and let the clinical team assess the patient. Keep the unit, tubing, and administration set for investigation; do not discard them. Recheck the patient's identity and the unit labels, because a clerical error is both a common cause and a critical clue. Notify the blood bank early, even if the reaction seems mild, and follow the local reaction algorithm. Record the time of onset, the component, the volume infused, the signs and symptoms, and the vital signs. Immediate containment and accurate documentation make the subsequent investigation far more informative."
+        },
+        {
+          "heading": "Acute reactions: patterns and mechanisms",
+          "body": "Acute reactions differ in mechanism and urgency. ABO-incompatible red cells can cause acute hemolytic transfusion reaction with fever, pain, hypotension, hemoglobinuria, and disseminated intravascular coagulation, and demand urgent clinical management. Febrile non-hemolytic reactions are common and usually mild, while allergic reactions range from urticaria to anaphylaxis. Transfusion-associated circulatory overload presents with dyspnoea, hypertension, and signs of fluid overload; transfusion-related acute lung injury is a non-cardiogenic pulmonary injury temporally associated with transfusion. Bacterial contamination should be considered with rigors, high fever, or hypotension. The timing, symptom pattern, fluid balance, and patient risk factors guide the differential, but the clinical team makes the diagnosis and treatment decisions."
+        },
+        {
+          "heading": "Focused investigation",
+          "body": "The investigation should be proportionate to the reaction and guided by the clinical picture. A clerical check, visual inspection of the returned unit, repeat ABO grouping, direct antiglobulin test, and review of the antibody screen are standard starting points for suspected hemolysis. Hemolysis markers such as bilirubin, lactate dehydrogenase, and haptoglobin, together with urinalysis, can support the assessment. For suspected sepsis, cultures of the patient and the unit are advised. For pulmonary reactions, chest imaging and clinical assessment of fluid balance help distinguish TACO from TRALI. Not every test is needed for every case; the pattern of symptoms and onset time usually direct the work-up. Complex or severe cases should be discussed with the reference laboratory or transfusion medicine specialist."
+        },
+        {
+          "heading": "Delayed reactions and look-back",
+          "body": "Some reactions appear days to weeks after transfusion. Delayed hemolytic transfusion reactions can present with unexplained anemia, jaundice, and a new alloantibody as antibody levels rise; they should prompt a review of the transfused units and the antibody history. Transfusion-transmitted infections, post-transfusion purpura, and graft-versus-host disease are rarer but important. When a delayed reaction or infection is suspected, the blood bank should initiate a look-back to identify other recipients of components from the same donation where relevant, and should notify the collecting facility. Traceability from donation to recipient is therefore an essential element of hemovigilance, not an administrative detail."
+        },
+        {
+          "heading": "Hemovigilance and system learning",
+          "body": "Hemovigilance is the organized surveillance of adverse events and near misses across the transfusion chain. National systems such as SHOT and the CDC NHSN Hemovigilance Module collect standardized data, allowing institutions to compare rates and identify system weaknesses. AABB and ISBT provide definitions and resources to improve consistency in classification. Reporting should be timely, complete, and blame-free enough that staff feel able to report near misses as well as harm. Root-cause analysis, corrective actions, and trend monitoring turn reports into improvement. Transparency with patients and staff, feedback to the teams involved, and periodic review of protocols and training are signs of a mature hemovigilance culture."
+        }
+      ],
+      "key_points": [
+        "Stop the transfusion, preserve the unit and tubing, and notify the blood bank as soon as a reaction is suspected.",
+        "The pattern and timing of symptoms guide the differential, but severe reactions require urgent clinical assessment.",
+        "Clerical checks, ABO/DAT, hemolysis markers, cultures, and imaging are selected according to the suspected reaction.",
+        "Delayed reactions and transfusion-transmitted infections require look-back and recipient tracing.",
+        "Hemovigilance systems turn individual events and near misses into system-level learning."
+      ],
+      "red_flags": [
+        "Fever with rigors, hypotension, or hemoglobinuria during or shortly after transfusion",
+        "New dyspnoea with pulmonary infiltrates or fluid overload after transfusion"
+      ],
+      "troubleshooting": [
+        {
+          "problem": "A patient develops fever during a red cell transfusion",
+          "checks": [
+            "Stop the transfusion and assess the patient; retain the unit and tubing",
+            "Perform the clerical check, inspect the unit, and review the DAT and blood cultures",
+            "Check fluid balance and consider TACO or TRALI if respiratory signs are present"
+          ],
+          "escalate_if": "There are rigors, hypotension, hemoglobinuria, respiratory compromise, or any feature suggesting hemolysis or sepsis."
+        },
+        {
+          "problem": "Dyspnoea develops during or soon after transfusion and TACO versus TRALI is uncertain",
+          "checks": [
+            "Review fluid balance, blood pressure, oxygen requirement, and chest imaging",
+            "Check the transfusion rate and volume and the patient's cardiac and fluid status",
+            "Consult the clinical team and, when needed, the transfusion medicine specialist"
+          ],
+          "escalate_if": "The patient is hypoxic or hypotensive, requires ventilatory support, or the diagnosis remains unclear."
+        }
+      ],
+      "common_errors": [
+        "Discarding the unit and tubing before the reaction investigation",
+        "Performing only a clerical check and missing hemolysis or infection",
+        "Failing to consider a delayed hemolytic reaction in an anemic patient after transfusion",
+        "Not reporting the event or near miss to the hemovigilance system"
+      ],
+      "teaching_case": {
+        "prompt": "Synthetic teaching case: Two hours into a red cell transfusion, a patient becomes short of breath and hypertensive, with a raised jugular venous pressure and a positive fluid balance. What should happen?",
+        "analysis": "The picture suggests transfusion-associated circulatory overload, a serious but often preventable reaction. The transfusion should be stopped, the clinical team should assess and manage the patient according to the local emergency protocol, and the blood bank should be notified. The unit and documentation should be retained, and the event should be reported to the hemovigilance system. TRALI should remain in the differential until the clinical picture is clarified. The laboratory does not prescribe treatment; its role is to support the clinical assessment and ensure that the event is investigated and reported so that future transfusion practice can be improved.",
+        "lessons": [
+          "TACO can present with dyspnoea and hypertension during or shortly after transfusion.",
+          "Stop the transfusion and involve the clinical team promptly; retain the unit for investigation.",
+          "Every serious reaction should be reported to support hemovigilance and prevention."
+        ]
+      },
+      "citations": [
+        {
+          "title": "Guidelines for the Identification and Treatment of Acute Transfusion Reactions",
+          "publisher": "Joint United Kingdom Blood Transfusion and Tissue Transplantation Services Professional Advisory Committee (JPAC)",
+          "url": "https://transfusionguidelines.org/document-library/documents/guidelines-for-the-identification-and-treatment-of-acute-transfusion-reactions",
+          "accessed": "2026-12-28",
+          "supports": "Recognition, investigation, and management of acute transfusion reactions, including the importance of symptom pattern and timing."
+        },
+        {
+          "title": "Recipient Hemovigilance",
+          "publisher": "AABB",
+          "url": "https://www.aabb.org/blood-biotherapies/blood/transfusion-medicine/hemovigilance/recipient-hemovigilance",
+          "accessed": "2026-12-28",
+          "supports": "Definitions and reporting resources for transfusion reactions, including revised TACO criteria and hemovigilance practice."
+        },
+        {
+          "title": "Hemovigilance Module",
+          "publisher": "Centers for Disease Control and Prevention, National Healthcare Safety Network",
+          "url": "https://www.cdc.gov/nhsn/biovigilance/blood-safety/index.html",
+          "accessed": "2026-12-28",
+          "supports": "Standardized national surveillance and reporting of transfusion-related adverse reactions and incidents."
+        }
+      ],
+      "tags": [
+        "transfusion reaction",
+        "TACO",
+        "TRALI",
+        "hemolytic transfusion reaction",
+        "hemovigilance",
+        "look-back"
+      ],
+      "version": "1.0.0",
+      "updated": "2026-12-28",
+      "review_status": "educator-review-required",
+      "disclaimer": "Educational training summary. Not a clinical protocol, accredited standard, or substitute for the local laboratory's validated procedures and qualified review."
+    },
+    {
+      "id": "bb-massive-transfusion-emergency",
+      "title": "Massive Transfusion, Emergency Release, and Special Circumstances",
+      "subtitle": "Speed with governance: delivering blood safely when the clock is short",
+      "level": "advanced",
+      "summary": "Massive transfusion is a system problem, not a single product order. This document describes how a massive transfusion protocol coordinates the blood bank, clinicians, and laboratory, why balanced component delivery and communication matter, how emergency release works, and what special patient groups need.",
+      "sections": [
+        {
+          "heading": "Activation and coordination",
+          "body": "Massive transfusion is often described in terms of units given within a period, but definitions vary and the practical trigger is uncontrolled bleeding with a need for rapid, large-volume support. A massive transfusion protocol (MTP) should define who can activate it, what a standard pack contains, how additional packs are requested, who communicates between the blood bank and the clinical team, and how the protocol is de-escalated. The blood bank's role is not only to issue components but to track inventory and thawing capacity, anticipate demand, and flag shortages early. Documentation should capture activation time, components issued, and the reason for stopping. "
+        },
+        {
+          "heading": "Balanced support and laboratory monitoring",
+          "body": "MTPs commonly deliver red cells, plasma, and platelets in a balanced ratio, although the optimal ratio remains debated and should be defined by protocol rather than improvised. Component support is guided by the bleeding pattern, laboratory results, and, where available, point-of-care viscoelastic testing. The laboratory should monitor hemoglobin, platelet count, coagulation parameters, fibrinogen, ionized calcium, potassium, pH, and temperature as clinically indicated. Citrate in stored components can lower ionized calcium, while hypothermia and acidosis impair coagulation and platelet function. Communication of critical values and trends is as important as the individual results. Over-transfusion carries its own risks, including TACO, so de-escalation and reassessment should be built into the protocol."
+        },
+        {
+          "heading": "Emergency release",
+          "body": "When a patient is exsanguinating and there is no time for complete pretransfusion testing, the blood bank may issue uncrossmatched units under an emergency release policy. Group O red cells are the default because they avoid ABO incompatibility; RhD-negative units are often prioritized for women of childbearing potential, while RhD-positive units may be used for other patients according to local policy and stock. Emergency plasma and platelets may also be released. The risks include hemolytic reactions from pre-existing antibodies, alloimmunization, and transfusion-transmitted infection, but these are weighed against immediate survival. The laboratory should label emergency units clearly, document the authorization and time, maintain traceability, and switch to group-specific and antigen-appropriate components as soon as the patient's status is known. "
+        },
+        {
+          "heading": "Special populations and situations",
+          "body": "Massive transfusion in obstetric hemorrhage, pediatric and neonatal patients, cardiac surgery, trauma with brain injury, and patients with sickle cell disease or known antibodies requires tailored planning. Obstetric patients may need RhD-negative components and rapid access to plasma and platelets; pediatric dosing and warming require specific protocols; patients with sickle cell disease may need antigen-matched units to reduce alloimmunization. Irradiation, cytomegalovirus-safe components, and washed products may be indicated for particular groups. In all these settings, early involvement of the blood bank and transfusion medicine specialist helps anticipate product needs and avoid delays. "
+        },
+        {
+          "heading": "Governance, audit, and human factors",
+          "body": "A massive transfusion protocol is only as good as its weakest handover. Regular audit of activation criteria, pack contents, turnaround times, product wastage, and adherence to documentation reveals where the system fails. Review of TACO, TRALI, hemolytic reactions, and other adverse events should be integrated with hemovigilance. After-action reviews that include blood bank staff, clinicians, and nursing are more useful than blame-oriented investigations. Training, simulation, and clear communication channels build the shared mental model that urgent transfusion requires. "
+        }
+      ],
+      "key_points": [
+        "An MTP is a coordinated system with defined activation, packs, communication, and de-escalation.",
+        "Balanced component support should follow protocol and clinical/laboratory reassessment rather than a fixed formula.",
+        "Emergency release prioritizes immediate survival but requires documentation, traceability, and prompt transition to group-specific blood.",
+        "Special populations need pre-agreed measures such as RhD-negative, antigen-matched, irradiated, or pediatric-compatible components.",
+        "Audit, drills, and after-action review are essential to keep urgent transfusion safe."
+      ],
+      "red_flags": [
+        "MTP activation without a designated communication channel or documentation of components issued",
+        "Emergency group O units issued without a plan to transition to group-specific components and review the event"
+      ],
+      "troubleshooting": [
+        {
+          "problem": "The blood bank cannot keep pace with the number of components requested during an MTP",
+          "checks": [
+            "Confirm the activation status and current inventory of red cells, plasma, and platelets",
+            "Prioritize issue, thawing, and transport; escalate to the blood bank supervisor and transfusion medicine specialist",
+            "Communicate expected delays to the clinical team and consider alternate supply or transfer pathways"
+          ],
+          "escalate_if": "Inventory is critically low, thawing capacity is exhausted, or the patient's clinical course cannot be supported with available components."
+        },
+        {
+          "problem": "Coagulopathy worsens despite ongoing component support",
+          "checks": [
+            "Review fibrinogen, platelet count, ionized calcium, pH, and temperature",
+            "Check for ongoing surgical or obstetric bleeding and the adequacy of source control",
+            "Discuss point-of-care viscoelastic results and further component or pharmacological options with the clinical team"
+          ],
+          "escalate_if": "Bleeding is not controlled, laboratory values continue to deteriorate, or the patient develops signs of TACO or other complications."
+        }
+      ],
+      "common_errors": [
+        "Delaying emergency release to complete crossmatching in an exsanguinating patient",
+        "Failing to switch from group O to group-specific components once the patient's group is known",
+        "Over-activating the MTP for bleeding that could be managed without it",
+        "Incomplete documentation of emergency release, component traceability, or de-escalation decisions"
+      ],
+      "teaching_case": {
+        "prompt": "Synthetic teaching case: A trauma patient with uncontrolled hemorrhage is receiving emergency group O RhD-negative red cells under an MTP. Six units have been issued, and the patient's blood group is now confirmed as group A RhD-positive. What should the blood bank do?",
+        "analysis": "The blood bank should transition the patient to group A RhD-positive red cells and group-compatible plasma as soon as the group is confirmed and the clinical team agrees, while maintaining the MTP's communication and documentation. The emergency units already given should be recorded with their traceability, and any antibodies or special requirements should be reviewed before further issue. The laboratory should continue to monitor inventory, thawing, and laboratory parameters and flag any shortage. The blood bank does not direct resuscitation; it ensures that the right components are available promptly and safely.",
+        "lessons": [
+          "Emergency group O is a bridge, not a permanent strategy; transition to group-specific components when safe.",
+          "Traceability and documentation remain essential even under extreme urgency.",
+          "Post-event review of MTP activations improves future response."
+        ]
+      },
+      "citations": [
+        {
+          "title": "Massive Bleeding Protocols – The Transfusion Service Perspective",
+          "publisher": "International Society of Blood Transfusion (ISBT), Clinical Transfusion Working Party",
+          "url": "https://www.isbtweb.org/isbt-working-parties/clinical-transfusion/resources/patient-blood-management-resources/6-massive-bleeding-protocols.html",
+          "accessed": "2026-12-28",
+          "supports": "Definitions, protocol design, component provision, and communication considerations for massive bleeding from the transfusion service perspective."
+        },
+        {
+          "title": "Educational Modules on Clinical Use of Blood",
+          "publisher": "World Health Organization",
+          "url": "https://www.who.int/southeastasia/publications/i/item/9789240033733",
+          "accessed": "2026-12-28",
+          "supports": "Principles of appropriate clinical use of blood, including emergency situations and stewardship of scarce components."
+        },
+        {
+          "title": "The European Guideline on Management of Major Bleeding and Coagulopathy Following Trauma: Sixth Edition",
+          "publisher": "Critical Care (PubMed record)",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/36859355/",
+          "accessed": "2026-12-28",
+          "supports": "Recommendations for the management of major bleeding and coagulopathy, including monitoring and balanced component support."
+        }
+      ],
+      "tags": [
+        "massive transfusion",
+        "massive transfusion protocol",
+        "emergency release",
+        "uncrossmatched blood",
+        "hemorrhage",
+        "transfusion governance"
+      ],
+      "version": "1.0.0",
+      "updated": "2026-12-28",
+      "review_status": "educator-review-required",
+      "disclaimer": "Educational training summary. Not a clinical protocol, accredited standard, or substitute for the local laboratory's validated procedures and qualified review."
+    }
+  ]
+}

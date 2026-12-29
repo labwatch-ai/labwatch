@@ -1,0 +1,614 @@
+{
+  "version": "1.0",
+  "questions": [
+    {
+      "id": "q-hem-001",
+      "discipline": "Hematology & Coagulation",
+      "type": "mcq",
+      "difficulty": "foundational",
+      "question": "A complete blood count reports hemoglobin 90 g/L, hematocrit 0.27 L/L and red cell count 3.1 x 10^12/L. Using the standard index relationships, which set of red cell indices is most consistent with these values?",
+      "options": [
+        "MCV 87 fL, MCH 29 pg, MCHC 333 g/L",
+        "MCV 87 fL, MCH 24 pg, MCHC 270 g/L",
+        "MCV 74 fL, MCH 22 pg, MCHC 300 g/L",
+        "MCV 100 fL, MCH 35 pg, MCHC 360 g/L"
+      ],
+      "answerIndex": 0,
+      "explanation": "Convert hemoglobin to 9.0 g/dL and hematocrit to 27%. MCV = 27/3.1 x 10 = 87 fL; MCH = 9.0/3.1 x 10 = 29 pg; MCHC = 9.0/27 x 100 = 33.3 g/dL (333 g/L). The rule of three also holds: 9.0 x 3 is approximately 27. The set with MCH 24 pg and MCHC 270 g/L keeps a plausible MCV but is internally inconsistent; the 74 fL set describes a microcytic hypochromic picture and the 100 fL set a macrocytic one, neither of which matches the raw values.",
+      "sourceUrls": [
+        "https://medlineplus.gov/lab-tests/complete-blood-count-cbc/",
+        "https://clsi.org/shop/standards/ep28/"
+      ],
+      "docIds": [
+        "hem-cbc-indices"
+      ],
+      "tags": [
+        "cbc",
+        "red-cell-indices",
+        "calculation",
+        "interpretation"
+      ],
+      "verified": true,
+      "verificationNote": "Index calculations independently verified (MCV, MCH, MCHC formulas) and cross-checked against MedlinePlus CBC and CLSI EP28; values are synthetic."
+    },
+    {
+      "id": "q-hem-002",
+      "discipline": "Hematology & Coagulation",
+      "type": "mcq",
+      "difficulty": "foundational",
+      "question": "A complete blood count reports MCV 92 fL, MCH 30 pg, MCHC 330 g/L and RDW 13%, with hemoglobin and red cell count within the local reference intervals. Which description best fits this red cell pattern?",
+      "options": [
+        "Microcytic, hypochromic red cells with marked anisocytosis",
+        "Macrocytic red cells with marked anisocytosis",
+        "Normocytic, normochromic red cells with little size variation",
+        "Dimorphic red cell population with two distinct sizes"
+      ],
+      "answerIndex": 2,
+      "explanation": "An MCV of 92 fL is normocytic, and MCH 30 pg with MCHC 330 g/L is normochromic; RDW 13% indicates little variation in cell size. A microcytic hypochromic picture would show a low MCV and low MCH/MCHC with a raised RDW; a macrocytic picture would show a high MCV; a dimorphic population typically produces a raised RDW and sometimes a bimodal histogram. The figures are illustrative and should be read against the laboratory's verified interval.",
+      "sourceUrls": [
+        "https://medlineplus.gov/lab-tests/complete-blood-count-cbc/",
+        "https://www.nhs.uk/tests-and-treatments/full-blood-count-fbc/"
+      ],
+      "docIds": [
+        "hem-cbc-indices"
+      ],
+      "tags": [
+        "cbc",
+        "red-cell-indices",
+        "interpretation",
+        "reference-intervals"
+      ],
+      "verified": true,
+      "verificationNote": "Pattern interpretation checked against MedlinePlus CBC and NHS FBC, with the local-interval caveat documented in hem-cbc-indices."
+    },
+    {
+      "id": "q-hem-003",
+      "discipline": "Hematology & Coagulation",
+      "type": "mcq",
+      "difficulty": "intermediate",
+      "question": "A visibly lipemic EDTA whole-blood sample gives hemoglobin 160 g/L, hematocrit 0.42 L/L and MCHC 381 g/L; the lipemia index is 4+ and the red cell count is 4.6 x 10^12/L. Which is the most likely explanation for the high MCHC?",
+      "options": [
+        "A cold agglutinin is causing red cell clumping and a falsely high red cell count",
+        "Lipemia has falsely raised the measured hemoglobin, inflating the calculated MCHC",
+        "Iron deficiency is producing a genuinely high MCHC",
+        "The hematocrit is falsely low because lipemia displaces plasma water"
+      ],
+      "answerIndex": 1,
+      "explanation": "MCHC is calculated from hemoglobin and hematocrit. With a red cell count of 4.6 x 10^12/L and hematocrit 0.42 L/L, the MCV is roughly 91 fL, so the hematocrit is plausible; lipemia scatters light and can falsely raise the measured hemoglobin, producing a high MCHC. Cold agglutinins typically reduce the red cell count and raise the MCV rather than raising the count. Iron deficiency lowers, not raises, the MCHC. Resolve the question by reviewing the film and repeating on an appropriate non-lipemic sample.",
+      "sourceUrls": [
+        "https://medlineplus.gov/lab-tests/complete-blood-count-cbc/",
+        "https://www.ouh.nhs.uk/immunology"
+      ],
+      "docIds": [
+        "hem-cbc-indices",
+        "chem-preanalytical-analytical-qc"
+      ],
+      "tags": [
+        "cbc",
+        "lipemia",
+        "interference",
+        "error-sources",
+        "interpretation"
+      ],
+      "verified": true,
+      "verificationNote": "Lipemic interference with hemoglobin and MCHC and the cold-agglutinin pattern checked against MedlinePlus CBC and OUH sample-acceptance criteria; synthetic values."
+    },
+    {
+      "id": "q-hem-004",
+      "discipline": "Hematology & Coagulation",
+      "type": "mcq",
+      "difficulty": "intermediate",
+      "question": "A laboratory installs a new hematology analyzer and plans to adopt the reference intervals printed in a textbook from a different manufacturer. What is the most appropriate action before reporting patient results?",
+      "options": [
+        "Adopt the textbook intervals unchanged because reference intervals are universal",
+        "Apply the textbook intervals only to adults and use the same values for children",
+        "Report results without intervals and let clinicians decide whether they are normal",
+        "Establish or verify reference intervals for the local analyzer and population"
+      ],
+      "answerIndex": 3,
+      "explanation": "Reference intervals depend on the analyzer, reagent, method and population, and they vary with age, sex, pregnancy and sometimes ethnicity. CLSI EP28 describes how intervals are defined, established and verified, and the NHS explains that reference ranges vary between people. Adopting another manufacturer's table unchanged, extrapolating adult values to children or withholding intervals all shift interpretive risk onto the clinician. The laboratory should establish or verify intervals for its own method before reporting.",
+      "sourceUrls": [
+        "https://clsi.org/shop/standards/ep28/",
+        "https://www.nhs.uk/tests-and-treatments/full-blood-count-fbc/"
+      ],
+      "docIds": [
+        "hem-cbc-indices"
+      ],
+      "tags": [
+        "reference-intervals",
+        "qa",
+        "method-validation",
+        "interpretation"
+      ],
+      "verified": true,
+      "verificationNote": "Checked against CLSI EP28 and NHS FBC; aligns with the reference-interval verification guidance in hem-cbc-indices."
+    },
+    {
+      "id": "q-hem-005",
+      "discipline": "Hematology & Coagulation",
+      "type": "mcq",
+      "difficulty": "foundational",
+      "question": "Which laboratory finding best indicates that the bone marrow is mounting a hyperproliferative response to anemia?",
+      "options": [
+        "A low reticulocyte count with macrocytosis",
+        "A high RDW with a low MCV",
+        "A high corrected reticulocyte count or reticulocyte production index",
+        "A low haptoglobin with a normal reticulocyte count"
+      ],
+      "answerIndex": 2,
+      "explanation": "Reticulocytes are immature red cells released from the marrow, and the corrected reticulocyte count and production index estimate marrow output while adjusting for the degree of anemia and maturation. A low reticulocyte count with macrocytosis suggests inadequate production or a macrocytic process, not a hyperproliferative response. A high RDW with low MCV is a morphological pattern. Low haptoglobin suggests hemolysis, but a normal reticulocyte count does not indicate hyperproliferation and may warrant explanation.",
+      "sourceUrls": [
+        "https://medlineplus.gov/lab-tests/reticulocyte-count/"
+      ],
+      "docIds": [
+        "hem-anemia-reticulocytes"
+      ],
+      "tags": [
+        "reticulocytes",
+        "recall",
+        "interpretation",
+        "anemia"
+      ],
+      "verified": true,
+      "verificationNote": "Checked against MedlinePlus reticulocyte count; corrected count and production index concepts align with hem-anemia-reticulocytes."
+    },
+    {
+      "id": "q-hem-006",
+      "discipline": "Hematology & Coagulation",
+      "type": "mcq",
+      "difficulty": "intermediate",
+      "question": "A 34-year-old adult (synthetic case) has hemoglobin 92 g/L, MCV 72 fL, ferritin 6 micrograms/L, transferrin saturation 9% and a low corrected reticulocyte count. Which pattern is most consistent with these results?",
+      "options": [
+        "Iron deficiency anemia",
+        "Anemia of inflammation",
+        "Thalassemia trait",
+        "Vitamin B12 deficiency"
+      ],
+      "answerIndex": 0,
+      "explanation": "A very low ferritin with low transferrin saturation and a microcytic hypochromic picture is characteristic of iron deficiency; the low reticulocyte response indicates inadequate production. Anemia of inflammation usually has a normal or raised ferritin with low transferrin saturation. Thalassemia trait is typically microcytic with normal iron stores and often a raised red cell count. Vitamin B12 deficiency produces macrocytosis rather than microcytosis.",
+      "sourceUrls": [
+        "https://www.testing.com/tests/ferritin/",
+        "https://medlineplus.gov/lab-tests/reticulocyte-count/"
+      ],
+      "docIds": [
+        "hem-anemia-reticulocytes"
+      ],
+      "tags": [
+        "iron-deficiency",
+        "ferritin",
+        "interpretation",
+        "anemia",
+        "synthetic-case"
+      ],
+      "verified": true,
+      "verificationNote": "Pattern checked against Testing.com ferritin and MedlinePlus reticulocyte count; synthetic vignette with no real patient data."
+    },
+    {
+      "id": "q-hem-007",
+      "discipline": "Hematology & Coagulation",
+      "type": "mcq",
+      "difficulty": "intermediate",
+      "question": "A 58-year-old adult with a chronic inflammatory condition (synthetic case) has hemoglobin 98 g/L, MCV 80 fL, ferritin 280 micrograms/L, C-reactive protein 48 mg/L and transferrin saturation 12%. Which is the most likely explanation?",
+      "options": [
+        "Thalassemia trait",
+        "Hemolytic anemia",
+        "Iron deficiency anemia from chronic blood loss",
+        "Anemia of inflammation with iron sequestration"
+      ],
+      "answerIndex": 3,
+      "explanation": "C-reactive protein is raised, and ferritin is an acute-phase reactant, so a ferritin of 280 micrograms/L does not exclude iron deficiency but is not the classic low value of uncomplicated iron deficiency. Low transferrin saturation with normocytic or mildly microcytic anemia in an inflammatory state is typical of anemia of inflammation, where iron is sequestered. Thalassemia trait usually has normal ferritin and inflammatory markers; hemolysis would require hemolysis markers and a high reticulocyte count; pure iron deficiency from blood loss would be less likely with this ferritin, although mixed deficiency is possible.",
+      "sourceUrls": [
+        "https://www.testing.com/tests/ferritin/",
+        "https://medlineplus.gov/lab-tests/reticulocyte-count/"
+      ],
+      "docIds": [
+        "hem-anemia-reticulocytes"
+      ],
+      "tags": [
+        "anemia-of-inflammation",
+        "ferritin",
+        "interpretation",
+        "anemia",
+        "synthetic-case"
+      ],
+      "verified": true,
+      "verificationNote": "Checked against Testing.com ferritin guidance on acute-phase effects and MedlinePlus reticulocyte count; synthetic vignette."
+    },
+    {
+      "id": "q-hem-008",
+      "discipline": "Hematology & Coagulation",
+      "type": "mcq",
+      "difficulty": "advanced",
+      "question": "A reticulocyte count is 6.0% in a patient with a hematocrit of 0.24 L/L. Using the laboratory's reference midpoint of 0.45 L/L, what is the corrected reticulocyte count?",
+      "options": [
+        "2.4%",
+        "3.2%",
+        "6.0%",
+        "11.3%"
+      ],
+      "answerIndex": 1,
+      "explanation": "The corrected reticulocyte count adjusts the observed percentage for the degree of anemia: corrected = 6.0% x (0.24/0.45) = 3.2%. The value 2.4% would come from multiplying by 0.4, 6.0% is the uncorrected count, and 11.3% comes from inverting the hematocrit ratio. The reticulocyte production index would make a further adjustment for marrow maturation time; both values must still be interpreted against the film, hemolysis markers and clinical timeline.",
+      "sourceUrls": [
+        "https://medlineplus.gov/lab-tests/reticulocyte-count/"
+      ],
+      "docIds": [
+        "hem-anemia-reticulocytes"
+      ],
+      "tags": [
+        "reticulocytes",
+        "calculation",
+        "corrected-reticulocyte",
+        "interpretation"
+      ],
+      "verified": true,
+      "verificationNote": "Calculation independently verified: 6.0 x (0.24/0.45) = 3.2; formula checked against MedlinePlus reticulocyte count."
+    },
+    {
+      "id": "q-hem-009",
+      "discipline": "Hematology & Coagulation",
+      "type": "mcq",
+      "difficulty": "intermediate",
+      "question": "A synthetic patient with acute bacterial pneumonia has a white cell count of 18.5 x 10^9/L, absolute neutrophil count 15.2 x 10^9/L, 12% band forms and toxic granulation; no blasts are reported. Which is the best interpretation?",
+      "options": [
+        "Acute myeloid leukemia",
+        "Reactive neutrophilia with a left shift",
+        "A lymphoproliferative disorder",
+        "Eosinophilic inflammation"
+      ],
+      "answerIndex": 1,
+      "explanation": "Acute infection and inflammation commonly produce neutrophilia with band forms and toxic changes, constituting a reactive left shift. Acute myeloid leukemia typically shows blasts, often with cytopenias and an analyzer flag, rather than isolated mature neutrophilia. A lymphoproliferative disorder would usually present with lymphocytosis or atypical lymphoid cells, and eosinophilic inflammation with eosinophilia. A marked leukemoid reaction can mimic leukemia, so the film and clinical context remain important.",
+      "sourceUrls": [
+        "https://medlineplus.gov/lab-tests/white-blood-count-wbc/",
+        "https://www.testing.com/tests/white-blood-cell-count-wbc/"
+      ],
+      "docIds": [
+        "hem-wbc-differential-flags"
+      ],
+      "tags": [
+        "wbc",
+        "neutrophilia",
+        "interpretation",
+        "synthetic-case"
+      ],
+      "verified": true,
+      "verificationNote": "Checked against MedlinePlus WBC and Testing.com WBC; reactive morphology and leukemoid caveat align with hem-wbc-differential-flags; synthetic vignette."
+    },
+    {
+      "id": "q-hem-010",
+      "discipline": "Hematology & Coagulation",
+      "type": "mcq",
+      "difficulty": "foundational",
+      "question": "Which absolute neutrophil count is conventionally classified as severe neutropenia?",
+      "options": [
+        "1.0 to 1.5 x 10^9/L",
+        "0.5 to 1.0 x 10^9/L",
+        "1.5 to 2.0 x 10^9/L",
+        "Below 0.5 x 10^9/L"
+      ],
+      "answerIndex": 3,
+      "explanation": "Commonly used bands classify neutropenia as mild when the absolute neutrophil count is below about 1.5 x 10^9/L, moderate when below 1.0 x 10^9/L and severe when below 0.5 x 10^9/L, although local limits vary. Severe neutropenia carries the greatest infection risk and, with fever, is an urgent communication. The other ranges therefore represent mild, moderate or non-neutropenic counts rather than severe neutropenia.",
+      "sourceUrls": [
+        "https://medlineplus.gov/lab-tests/white-blood-count-wbc/",
+        "https://www.testing.com/tests/white-blood-cell-count-wbc/"
+      ],
+      "docIds": [
+        "hem-wbc-differential-flags"
+      ],
+      "tags": [
+        "neutropenia",
+        "recall",
+        "escalation",
+        "safety"
+      ],
+      "verified": true,
+      "verificationNote": "Severity bands and the local-limit caveat checked against MedlinePlus WBC and Testing.com WBC and aligned with hem-wbc-differential-flags."
+    },
+    {
+      "id": "q-hem-011",
+      "discipline": "Hematology & Coagulation",
+      "type": "mcq",
+      "difficulty": "intermediate",
+      "question": "A 64-year-old adult (synthetic case) has hemoglobin 98 g/L, platelets 74 x 10^9/L and white cells 2.4 x 10^9/L. The analyzer flags a possible blast population. What is the most appropriate next laboratory step?",
+      "options": [
+        "Review the film with a manual differential and escalate promptly if blasts are confirmed",
+        "Repeat the count and release the result if the white cell count remains below 3.0 x 10^9/L",
+        "Report the automated differential as reactive lymphocytosis",
+        "Ignore the flag because the total white cell count is low"
+      ],
+      "answerIndex": 0,
+      "explanation": "A blast flag combined with new cytopenias is a high-priority finding. The laboratory should review the film and perform a manual differential, then escalate to a pathologist or hematology service if blasts or suspicious immature cells are present. Releasing the result because the total white cell count is low, labeling it reactive lymphocytosis or ignoring the flag are unsafe: acute leukemia can present with leukopenia rather than leukocytosis.",
+      "sourceUrls": [
+        "https://medlineplus.gov/lab-tests/white-blood-count-wbc/",
+        "https://medlineplus.gov/lab-tests/blood-smear/"
+      ],
+      "docIds": [
+        "hem-wbc-differential-flags"
+      ],
+      "tags": [
+        "blasts",
+        "troubleshooting",
+        "escalation",
+        "safety",
+        "synthetic-case"
+      ],
+      "verified": true,
+      "verificationNote": "Checked against MedlinePlus WBC and blood smear; blast-flag plus cytopenia escalation aligns with hem-wbc-differential-flags; synthetic vignette."
+    },
+    {
+      "id": "q-hem-012",
+      "discipline": "Hematology & Coagulation",
+      "type": "mcq",
+      "difficulty": "advanced",
+      "question": "A 70-year-old adult (synthetic case) has white cells 2.8 x 10^9/L, hemoglobin 96 g/L and platelets 68 x 10^9/L, with 18% blasts on the manual differential. Which action best reflects safe laboratory practice?",
+      "options": [
+        "Defer communication until the next routine outpatient visit because the white cell count is low",
+        "Report 'reactive lymphocytosis' to avoid alarming the clinician",
+        "Communicate the finding urgently to the responsible clinical team and arrange hematology/pathology review",
+        "Repeat the complete blood count in 4 weeks and compare"
+      ],
+      "answerIndex": 2,
+      "explanation": "Blasts with pancytopenia represent a potentially life-threatening hematological emergency even when the total white cell count is low. The laboratory should describe the finding accurately, arrange pathologist or hematology review and communicate urgently under local critical-result policy. Delaying communication, mislabeling the cells as reactive or waiting four weeks are unsafe. The laboratory does not issue a definitive diagnosis or treatment plan.",
+      "sourceUrls": [
+        "https://medlineplus.gov/lab-tests/white-blood-count-wbc/",
+        "https://medlineplus.gov/lab-tests/blood-smear/"
+      ],
+      "docIds": [
+        "hem-wbc-differential-flags"
+      ],
+      "tags": [
+        "blasts",
+        "escalation",
+        "safety",
+        "synthetic-case"
+      ],
+      "verified": true,
+      "verificationNote": "Checked against MedlinePlus WBC and blood smear; urgent escalation principle aligns with hem-wbc-differential-flags; synthetic vignette."
+    },
+    {
+      "id": "q-hem-013",
+      "discipline": "Hematology & Coagulation",
+      "type": "mcq",
+      "difficulty": "foundational",
+      "question": "Which is the most common cause of pseudothrombocytopenia in an EDTA-anticoagulated sample?",
+      "options": [
+        "True immune thrombocytopenia",
+        "Heparin-induced thrombocytopenia",
+        "Dilutional thrombocytopenia from fluid overload",
+        "EDTA-dependent platelet agglutination in vitro"
+      ],
+      "answerIndex": 3,
+      "explanation": "EDTA-dependent antibodies can cause platelets to clump in vitro, so the analyzer counts fewer platelets than are present. The film typically shows platelet aggregates and the analyzer may flag clumping. True immune thrombocytopenia is a genuine low count, heparin-induced thrombocytopenia occurs after heparin exposure and is associated with thrombosis, and dilutional thrombocytopenia follows fluid administration rather than in vitro clumping.",
+      "sourceUrls": [
+        "https://pubmed.ncbi.nlm.nih.gov/33557431/",
+        "https://www.testing.com/tests/platelet-count/"
+      ],
+      "docIds": [
+        "hem-platelets"
+      ],
+      "tags": [
+        "platelets",
+        "pseudothrombocytopenia",
+        "recall",
+        "edta"
+      ],
+      "verified": true,
+      "verificationNote": "Checked against the pseudothrombocytopenia review (PubMed record) and Testing.com platelet count; aligns with hem-platelets."
+    },
+    {
+      "id": "q-hem-014",
+      "discipline": "Hematology & Coagulation",
+      "type": "mcq",
+      "difficulty": "intermediate",
+      "question": "A 49-year-old adult (synthetic case) has a routine platelet count of 38 x 10^9/L, no bleeding or bruising and previously normal counts. The film shows platelet aggregates and the analyzer flags clumping. What should the laboratory do next?",
+      "options": [
+        "Report the count as confirmed thrombocytopenia and recommend urgent hematology referral",
+        "Repeat the EDTA count twice and report the lowest value",
+        "Repeat the count in a citrate tube with film review and add a comment about possible in vitro clumping",
+        "Ignore the film and release the automated count"
+      ],
+      "answerIndex": 2,
+      "explanation": "The combination of a new low count, no bleeding, platelet aggregates and a clumping flag strongly suggests EDTA-dependent pseudothrombocytopenia. The laboratory should repeat the count in a citrate or other alternative tube, review the film and comment on the likely in vitro artifact, interpreting the citrate dilution as required by local procedure. Reporting the EDTA count as confirmed thrombocytopenia, repeating the same EDTA artifact or ignoring the film are all unsafe or misleading. If the alternative count remains low, schistocytes are seen or bleeding is present, escalation is needed.",
+      "sourceUrls": [
+        "https://pubmed.ncbi.nlm.nih.gov/33557431/",
+        "https://www.testing.com/tests/platelet-count/"
+      ],
+      "docIds": [
+        "hem-platelets"
+      ],
+      "tags": [
+        "platelets",
+        "pseudothrombocytopenia",
+        "troubleshooting",
+        "error-sources",
+        "synthetic-case"
+      ],
+      "verified": true,
+      "verificationNote": "Checked against the pseudothrombocytopenia review (PubMed record) and Testing.com platelet count; citrate confirmation and comment align with hem-platelets; synthetic vignette."
+    },
+    {
+      "id": "q-hem-015",
+      "discipline": "Hematology & Coagulation",
+      "type": "mcq",
+      "difficulty": "intermediate",
+      "question": "A synthetic patient has platelets 42 x 10^9/L, hemoglobin 86 g/L, numerous schistocytes, LDH 900 U/L and a low haptoglobin; PT and aPTT are normal. Which is the most concerning interpretation?",
+      "options": [
+        "Immune thrombocytopenia is the likely explanation",
+        "A microangiopathic hemolytic process such as thrombotic thrombocytopenic purpura must be urgently assessed",
+        "The findings are typical of iron deficiency anemia",
+        "Warfarin effect is the most likely cause"
+      ],
+      "answerIndex": 1,
+      "explanation": "Thrombocytopenia with schistocytes and evidence of hemolysis (high LDH, low haptoglobin) in the setting of normal PT and aPTT points to a microangiopathic hemolytic process such as thrombotic thrombocytopenic purpura or hemolytic uremic syndrome, which requires urgent assessment and communication. Immune thrombocytopenia does not produce schistocytes or a hemolytic picture. Iron deficiency is microcytic without fragments, and warfarin prolongs the PT.",
+      "sourceUrls": [
+        "https://www.nhlbi.nih.gov/health/thrombocytopenia",
+        "https://www.testing.com/tests/blood-smear/"
+      ],
+      "docIds": [
+        "hem-platelets",
+        "hem-mixing-d-dimer-smear"
+      ],
+      "tags": [
+        "schistocytes",
+        "tma",
+        "interpretation",
+        "escalation",
+        "synthetic-case"
+      ],
+      "verified": true,
+      "verificationNote": "Checked against NHLBI thrombocytopenia and Testing.com blood smear; MAHA/TMA pattern and urgency align with hem-platelets and hem-mixing-d-dimer-smear; synthetic vignette."
+    },
+    {
+      "id": "q-hem-016",
+      "discipline": "Hematology & Coagulation",
+      "type": "mcq",
+      "difficulty": "foundational",
+      "question": "Which laboratory test is used to monitor warfarin therapy?",
+      "options": [
+        "INR",
+        "aPTT",
+        "Bleeding time",
+        "D-dimer"
+      ],
+      "answerIndex": 0,
+      "explanation": "Warfarin is monitored with the INR, which standardizes the prothrombin time for the thromboplastin reagent's sensitivity using the international sensitivity index. The aPTT is used to monitor unfractionated heparin in many laboratories rather than warfarin. Bleeding time is not used to monitor warfarin, and D-dimer reflects fibrin formation and breakdown rather than vitamin K antagonist effect.",
+      "sourceUrls": [
+        "https://www.testing.com/tests/partial-thromboplastin-time-ptt-aptt/"
+      ],
+      "docIds": [
+        "hem-coagulation-pt-aptt"
+      ],
+      "tags": [
+        "coagulation",
+        "warfarin",
+        "inr",
+        "recall"
+      ],
+      "verified": true,
+      "verificationNote": "Checked against Testing.com PT/PTT/INR; warfarin and heparin monitoring principles align with hem-coagulation-pt-aptt."
+    },
+    {
+      "id": "q-hem-017",
+      "discipline": "Hematology & Coagulation",
+      "type": "mcq",
+      "difficulty": "intermediate",
+      "question": "A 71-year-old adult taking warfarin (synthetic case) has an INR of 6.8 with no bleeding. The citrate tube is visibly short-filled. What is the most appropriate action?",
+      "options": [
+        "Release the INR as a confirmed critical value and recommend an immediate warfarin dose change",
+        "Repeat the same tube after adding normal plasma to reach the fill line",
+        "Reject or qualify the specimen and obtain a properly filled fresh citrate sample before reporting a confirmed INR",
+        "Report the result with a comment that the sample was hemolyzed"
+      ],
+      "answerIndex": 2,
+      "explanation": "Underfilling a sodium citrate tube leaves excess citrate, which binds calcium and falsely prolongs clotting times. The laboratory should reject or qualify the specimen and obtain a properly filled fresh sample before reporting a confirmed INR; if the repeat is critical, the critical-result process applies. Acting on the underfilled result, adding plasma to correct the volume or attaching an irrelevant hemolysis comment are not acceptable.",
+      "sourceUrls": [
+        "https://www.testing.com/tests/partial-thromboplastin-time-ptt-aptt/",
+        "https://www.who.int/publications/i/item/9789241599221"
+      ],
+      "docIds": [
+        "hem-coagulation-pt-aptt"
+      ],
+      "tags": [
+        "coagulation",
+        "preanalytical",
+        "error-sources",
+        "troubleshooting",
+        "synthetic-case"
+      ],
+      "verified": true,
+      "verificationNote": "Citrate fill-volume effect and INR interpretation checked against Testing.com PT/PTT/INR and WHO phlebotomy guidance; synthetic vignette."
+    },
+    {
+      "id": "q-hem-018",
+      "discipline": "Hematology & Coagulation",
+      "type": "mcq",
+      "difficulty": "advanced",
+      "question": "A synthetic patient with a history of deep vein thrombosis has an aPTT of 58 s and a normal PT. A 1:1 mixing study partially corrects immediately and fails to correct after incubation; the thrombin time is normal. Which is the best interpretation?",
+      "options": [
+        "A factor deficiency is confirmed, and factor replacement should be arranged",
+        "An inhibitor is present, and a lupus anticoagulant or a specific factor inhibitor should be investigated",
+        "Heparin contamination is confirmed by the normal thrombin time",
+        "The aPTT is laboratory error and can be ignored"
+      ],
+      "answerIndex": 1,
+      "explanation": "Failure to correct after incubation, with only partial immediate correction, suggests a time-dependent inhibitor rather than a simple factor deficiency, which usually corrects. A normal thrombin time argues against significant heparin contamination, so heparin is not confirmed. The differential includes a lupus anticoagulant and a specific factor inhibitor, and further testing such as a lupus anticoagulant panel and factor assays is needed. The result should not be ignored, especially with a history of thrombosis.",
+      "sourceUrls": [
+        "https://www.testing.com/tests/lupus-anticoagulant/",
+        "https://www.testing.com/tests/partial-thromboplastin-time-ptt-aptt/"
+      ],
+      "docIds": [
+        "hem-coagulation-pt-aptt",
+        "hem-mixing-d-dimer-smear"
+      ],
+      "tags": [
+        "mixing-study",
+        "inhibitor",
+        "lupus-anticoagulant",
+        "interpretation",
+        "synthetic-case"
+      ],
+      "verified": true,
+      "verificationNote": "Immediate versus incubated mixing study logic and lupus anticoagulant testing checked against Testing.com lupus anticoagulant and PT/PTT pages; synthetic vignette."
+    },
+    {
+      "id": "q-hem-019",
+      "discipline": "Hematology & Coagulation",
+      "type": "mcq",
+      "difficulty": "intermediate",
+      "question": "A 42-year-old adult (synthetic case) with pleuritic chest pain and leg swelling has a clinical assessment indicating low pretest probability for pulmonary embolism. D-dimer is 0.7 mg/L FEU, above the local cutoff. Which is the best interpretation?",
+      "options": [
+        "The result confirms pulmonary embolism and treatment should begin immediately",
+        "D-dimer is specific for pulmonary embolism in older adults, so imaging is unnecessary",
+        "D-dimer should never be ordered when pulmonary embolism is suspected",
+        "The elevated result is non-specific; a negative result is most useful for exclusion in low or intermediate probability, while this result requires clinical correlation and imaging as indicated"
+      ],
+      "answerIndex": 3,
+      "explanation": "D-dimer is highly sensitive but not specific. It rises with age, pregnancy, infection, inflammation, malignancy, surgery, trauma and renal disease, so a raised value does not confirm pulmonary embolism. A negative result is most useful for excluding venous thromboembolism in patients with low or intermediate pretest probability; some pathways use age-adjusted or trimester-specific thresholds. This positive result requires clinical correlation and imaging as indicated, not immediate treatment based on the D-dimer alone.",
+      "sourceUrls": [
+        "https://www.testing.com/tests/d-dimer/"
+      ],
+      "docIds": [
+        "hem-mixing-d-dimer-smear"
+      ],
+      "tags": [
+        "d-dimer",
+        "interpretation",
+        "pretest-probability",
+        "synthetic-case"
+      ],
+      "verified": true,
+      "verificationNote": "D-dimer sensitivity/specificity and pretest-probability use checked against Testing.com D-dimer; aligns with hem-mixing-d-dimer-smear; synthetic vignette."
+    },
+    {
+      "id": "q-hem-020",
+      "discipline": "Hematology & Coagulation",
+      "type": "mcq",
+      "difficulty": "advanced",
+      "question": "A synthetic patient has platelets 38 x 10^9/L, hemoglobin 84 g/L, 6% schistocytes, LDH 1,100 U/L, haptoglobin below the detection limit, PT 12 s, aPTT 30 s and fibrinogen 2.8 g/L. Which is the most appropriate laboratory action?",
+      "options": [
+        "Interpret as a possible thrombotic microangiopathy and communicate the critical findings urgently while additional testing is arranged",
+        "Report as immune thrombocytopenia and arrange routine review",
+        "Interpret as disseminated intravascular coagulation and wait for a repeat D-dimer",
+        "Attribute the findings to warfarin and hold reporting until the INR is available"
+      ],
+      "answerIndex": 0,
+      "explanation": "Thrombocytopenia with schistocytes, a high LDH and a very low haptoglobin indicates microangiopathic hemolysis; normal PT, aPTT and fibrinogen argue against disseminated intravascular coagulation, which typically prolongs clotting times and lowers fibrinogen. A thrombotic microangiopathy such as thrombotic thrombocytopenic purpura or hemolytic uremic syndrome must be assessed urgently, so the laboratory should communicate the findings without waiting for every additional test. Immune thrombocytopenia and warfarin do not fit the film and coagulation pattern.",
+      "sourceUrls": [
+        "https://www.nhlbi.nih.gov/health/thrombocytopenia",
+        "https://www.testing.com/tests/blood-smear/"
+      ],
+      "docIds": [
+        "hem-mixing-d-dimer-smear",
+        "hem-platelets"
+      ],
+      "tags": [
+        "schistocytes",
+        "tma",
+        "escalation",
+        "safety",
+        "synthetic-case"
+      ],
+      "verified": true,
+      "verificationNote": "MAHA/TMA pattern and urgent communication checked against NHLBI thrombocytopenia and Testing.com blood smear and aligned with both coagulation and platelet docs; synthetic vignette."
+    }
+  ]
+}

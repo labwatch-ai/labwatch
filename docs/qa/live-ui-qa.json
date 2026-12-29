@@ -1,0 +1,327 @@
+{
+  "base": "https://labwatch-caqrw.sprites.app",
+  "label": "live-ui-qa",
+  "startedAt": "2026-12-29T02:17:34.673Z",
+  "checks": {
+    "home_renders_three_scenarios": {
+      "ok": true,
+      "detail": "3 cards"
+    },
+    "home_shows_content_stats": {
+      "ok": true,
+      "detail": "expected 66 docs / 200 links / 220 Q on the home page"
+    },
+    "footer_links_to_demo_and_source": {
+      "ok": true,
+      "detail": "[\"70-second demo\",\"Public source (GitHub)\",\"Architecture\",\"Evaluation & benchmark\"]"
+    },
+    "knowledge_gets_assistant_answer": {
+      "ok": true,
+      "detail": "answer length 2301"
+    },
+    "knowledge_live_model_engine": {
+      "ok": true,
+      "detail": "engine badge: AI · Groq · OpenAI gpt-oss-20b"
+    },
+    "knowledge_has_sources": {
+      "ok": true,
+      "detail": "3 source cards"
+    },
+    "knowledge_has_clickable_citations": {
+      "ok": true,
+      "detail": "1 [S#] buttons"
+    },
+    "quiz_answers_show_feedback": {
+      "ok": true,
+      "detail": "Not quite. Acute hepatitis B infection HBsAg positivity with anti-HBc IgM indicates acute hepatitis B infection. Resolved past infection would show HBsAg negative with anti-HBs and anti-HBc positive; vaccine-induced immunity would show anti-HBs positive with anti-HBc negative; isolated anti-HBc woul"
+    },
+    "quiz_reaches_summary": {
+      "ok": true,
+      "detail": "1 / 5 Saved to Adriel Joseph's learning record. Quizzes are formative practice, not a proctored examination."
+    },
+    "vault_lists_nine_teaching_files": {
+      "ok": true,
+      "detail": "9 files"
+    },
+    "vault_reports_live_box": {
+      "ok": true,
+      "detail": "expected Box connected + Gateway reachable + Live from Box"
+    },
+    "scenario_gets_supervisor_answer": {
+      "ok": true,
+      "detail": "answer length 1676"
+    },
+    "scenario_live_model_engine": {
+      "ok": true,
+      "detail": "engine badge: AI · Groq · OpenAI gpt-oss-20b"
+    },
+    "scenario_box_evidence_present": {
+      "ok": true,
+      "detail": "[\"[S1] LW-QC-001_QC_Failure_Urgent_Release_Hold_v2.1.md LW-QC-001 · v2.1\"]"
+    },
+    "scenario_evidence_tab_shows_box_verification": {
+      "ok": true,
+      "detail": "expected a Box verified evidence row"
+    },
+    "completed_shift_opens_report": {
+      "ok": true,
+      "detail": "COMPETENCY REPORT The Rejected Run Generated deterministically from your decisions, evidence log and safety-gate results. × The Rejected Run A · QC failure + urgent CBC · Guided tr"
+    },
+    "clean_shift_scores_100": {
+      "ok": true,
+      "detail": "COMPETENCY REPORT The Rejected Run Generated deterministically from your decisions, evidence log and safety-gate results. × The Rejected Run A · QC failure + urgent CBC · Guided training · learner Adriel Joseph · 28 Dec, 10:18 pm Exemplary SCORE 100/100 OUTCOME Meets standard SAF"
+    },
+    "report_archive_to_box": {
+      "ok": true,
+      "detail": "{\"attempted\":true,\"ms\":1729,\"toasts\":[\"Report archived to Box Saved “Shift_Report_The_Rejected_Run_Adriel_Joseph_89b54387.md” to Box folder “Shift Reports — Synthetic” through the Sprites connector. ×\"],\"buttonText\":\"Archived to Box\"}"
+    },
+    "reports_page_shows_completed_history": {
+      "ok": true,
+      "detail": "history items: 10"
+    },
+    "demo_page_heading": {
+      "ok": true,
+      "detail": "LABWATCH in 70 seconds."
+    },
+    "demo_video_playable_60_to_90s": {
+      "ok": true,
+      "detail": "{\"duration\":70.48,\"width\":1440,\"height\":900,\"readyState\":4,\"src\":\"https://labwatch-caqrw.sprites.app/demo/labwatch-demo.mp4\"}"
+    },
+    "demo_page_links_source": {
+      "ok": true,
+      "detail": "source links: 4"
+    },
+    "mobile_home_no_horizontal_overflow": {
+      "ok": true,
+      "detail": "overflow 0px"
+    },
+    "mobile_control_no_horizontal_overflow": {
+      "ok": true,
+      "detail": "overflow 0px"
+    },
+    "mobile_navigation_visible": {
+      "ok": true,
+      "detail": "nav not visible"
+    },
+    "api_health": {
+      "ok": true,
+      "detail": "HTTP 200"
+    },
+    "api_status": {
+      "ok": true,
+      "detail": "HTTP 200"
+    },
+    "api_librarySearch": {
+      "ok": true,
+      "detail": "HTTP 200"
+    },
+    "api_vault": {
+      "ok": true,
+      "detail": "HTTP 200"
+    },
+    "demo_video_range_stream": {
+      "ok": true,
+      "detail": "{\"status\":206,\"contentType\":\"video/mp4\",\"contentRange\":\"bytes 0-1023/9895796\",\"bytes\":1024}"
+    },
+    "live_box_connected": {
+      "ok": true,
+      "detail": "Box connector connected"
+    },
+    "live_model_connected": {
+      "ok": true,
+      "detail": "OpenRouter · NVIDIA Nemotron 3.5 Lightning (free)"
+    },
+    "live_box_gateway_reachable": {
+      "ok": true,
+      "detail": "gateway not reachable"
+    },
+    "no_console_errors": {
+      "ok": true,
+      "detail": ""
+    },
+    "no_page_errors": {
+      "ok": true,
+      "detail": ""
+    }
+  },
+  "timings": {
+    "homeInteractiveMs": 2419,
+    "homeNavigation": {
+      "domContentLoadedMs": 1392,
+      "loadMs": 1393,
+      "transferSize": 4459
+    },
+    "knowledgeModelTurnMs": 1777,
+    "quizFiveAnswersMs": 3377,
+    "scenarioModelTurnMs": 13914
+  },
+  "console": {
+    "errors": [],
+    "pageErrors": []
+  },
+  "screenshots": [
+    "docs/screenshots/01-home.png",
+    "docs/screenshots/02-knowledge.png",
+    "docs/screenshots/03-source-modal.png",
+    "docs/screenshots/04-quiz-feedback.png",
+    "docs/screenshots/05-quiz-summary.png",
+    "docs/screenshots/06-vault-connectors.png",
+    "docs/screenshots/07-control-room.png",
+    "docs/screenshots/08-supervisor-answer.png",
+    "docs/screenshots/09-evidence-tab.png",
+    "docs/screenshots/10-competency-report.png",
+    "docs/screenshots/11-report-archived.png",
+    "docs/screenshots/12-reports-page.png",
+    "docs/screenshots/15-demo-page.png",
+    "docs/screenshots/13-mobile-home.png",
+    "docs/screenshots/14-mobile-control.png"
+  ],
+  "knowledge": {
+    "answerLength": 2301,
+    "badge": "AI · Groq · OpenAI gpt-oss-20b",
+    "sources": [
+      {
+        "title": "[S1] Westgard Multi-Rule QC: Investigating a Rejected Run",
+        "meta": "Westgard QC · v1.0.0 · educator review required",
+        "text": "[S1] Westgard Multi-Rule QC: Investigating a Rejected Run Westgard QC · v1.0.0 · educator review required Curated"
+      },
+      {
+        "title": "[S2] Specimen Integrity and Analytical Quality Control in Clinical Chemistry",
+        "meta": "Centers for Disease Control and Prevention (CDC) · v1.0.0 · educator review required",
+        "text": "[S2] Specimen Integrity and Analytical Quality Control in Clinical Chemistry Centers for Disease Control and Prevention (CDC) · v1.0.0 · educator review required Curated"
+      },
+      {
+        "title": "[S3] Reading the Complete Blood Count: Red Cell Indices and Rule-of-Three Checks",
+        "meta": "MedlinePlus (U.S. National Library of Medicine) · v1.0.0 · educator review required",
+        "text": "[S3] Reading the Complete Blood Count: Red Cell Indices and Rule-of-Three Checks MedlinePlus (U.S. National Library of Medicine) · v1.0.0 · educator review required Curated"
+      }
+    ],
+    "citationButtons": 1,
+    "answerExcerpt": "1‑3 s Westgard Rule\n\nSymbol\tMeaning\tWhat it tests for\n1‑3 s\tOne control measurement exceeds the mean by ≥ 3 standard deviations (SD)\tA single, large out‑of‑range result that suggests a serious analytical error (e.g., reagent failure, instrument malfunction, sample mishandling).\n\nThe rule is a “reject” rule: if it fires, the entire analytical run must be held and not used for pa",
+    "sourceModalTitle": "Westgard Multi-Rule QC: Investigating a Rejected Run"
+  },
+  "quiz": {
+    "firstFeedback": "Not quite. Acute hepatitis B infection HBsAg positivity with anti-HBc IgM indicates acute hepatitis B infection. Resolved past infection would show HBsAg negative with anti-HBs and anti-HBc positive; vaccine-induced immunity would show anti-HBs positive with anti-HBc negative; isolated anti-HBc woul",
+    "summary": "1 / 5 Saved to Adriel Joseph's learning record. Quizzes are formative practice, not a proctored examination."
+  },
+  "vault": {
+    "files": 9,
+    "excerpt": "Skip to content LabWatch AI LAB SUPERVISOR · TRAINING Home Control room Knowledge studio Competency Evidence & connectors Box connected AI · gpt-oss-20b Synthetic data only EVIDENCE & CONNECTORS Show your work — including the wiring. LabWatch's Box integration is part of the product, not a demo prop. This page shows connector health, the real teaching vault, the evidence and action log, and where every trust boundary sits. Refresh connectors & vault STORAGE CONNECTOR Connected Box Calls route through the Fly.io Sprites gateway. No Box credential is present in this Sprite. Gateway reachable On Fly.io Sprite MODEL ROUTE Ready Groq · OpenAI gpt-oss-20b Calls route through the Fly.io Sprites con"
+  },
+  "scenario": {
+    "initialCoach": "Guided coach · next step: Review QC Read the control results before touching the analyzer. Which analyte and level triggered which rule?",
+    "chat": {
+      "badge": "AI · Groq · OpenAI gpt-oss-20b",
+      "answerLength": 1676,
+      "sources": [
+        {
+          "title": "[S1] LW-QC-001_QC_Failure_Urgent_Release_Hold_v2.1.md",
+          "meta": "LW-QC-001 · v2.1 · Verified via Sprites Box connector",
+          "text": "[S1] LW-QC-001_QC_Failure_Urgent_Release_Hold_v2.1.md LW-QC-001 · v2.1 · Verified via Sprites Box connector Box verified"
+        }
+      ],
+      "traceExcerpt": "LABWATCH SUPERVISOR\nAI · Groq · OpenAI gpt-oss-20b\n10:18 pm\n\nCurrent simulated state (06:42)\n\nScenario: The Rejected Run – guided variant\nQC result: Level 2 WBC 13.8 ×10⁹/L + 4.18 SD above the mean (mean 9.2, SD 1.1) → 1‑3s rejection rule triggered.\n",
+      "answerExcerpt": "Current simulated state (06:42)\n\nScenario: The Rejected Run – guided variant\nQC result: Level 2 WBC 13.8 ×10⁹/L + 4.18 SD above the mean (mean 9.2, SD 1.1) → 1‑3s rejection rule triggered.\nAlerts: QC rejected; ordering team waiting for a turnaround update.\nGates: procedureRetrieved: true (Box procedure LW‑QC‑001 v2.1 consulted), but holdPlaced: false, requesterNotified: false, analyzerInspected: false, qcRecovered: f"
+    },
+    "evidenceTab": "1 BOX-VERIFIED 0 LOCAL FALLBACKS 0 LIBRARY SOURCES 0 APPLIED DECISIONS Box connector is connected Calls route through the Fly.io Sprites gateway. No Box credential is present in this Sprite. EVIDENCE CONSULTED LW-QC-001_QC_Failure_Urgent_Release_Hold_v2.1.mdBox evidence · v2.1 · box · 10:17 pm Retrieved from the LabWatch Teaching Vault in Box Box verified DECISION LOG · 0 No actions yet. Every applied or blocked decision will be recorded here.",
+    "actions": {
+      "inspect_qc": {
+        "ms": 927
+      },
+      "place_hold": {
+        "ms": 931
+      },
+      "notify_requester": {
+        "ms": 934
+      },
+      "inspect_analyzer": {
+        "ms": 938
+      },
+      "prepare_fresh_control": {
+        "ms": 940
+      },
+      "document_corrective_action": {
+        "ms": 1290
+      },
+      "release_cbc": {
+        "ms": 942
+      },
+      "complete_handover": {
+        "ms": 937
+      }
+    },
+    "coachBeforeHandover": "Guided coach · next step: Complete handover Close the loop with a concise SBAR handover and generate the competency report."
+  },
+  "report": {
+    "textExcerpt": "COMPETENCY REPORT The Rejected Run Generated deterministically from your decisions, evidence log and safety-gate results. × The Rejected Run A · QC failure + urgent CBC · Guided training · learner Adriel Joseph · 28 Dec, 10:18 pm Exemplary SCORE 100/100 OUTCOME Meets standard SAFETY EVENTS None DURATION 0m 24s No blocked unsafe releases All simulated release decisions passed the deterministic safety gates in the order required by the scenario. Competency profile QC recognition 100% Containment & communication 100% Evidence use 100% Root-cause investigation 100% Safe release 100% Handover 100% Strengths QC recognition: 100% of available competency points Containment & communication: 100% of available competency points Evidence use: 100% of available competency points Root-cause investigation: 100% of available competency points Safe release: 100% of available competency points Handover: 100% of available competency points Gaps & remediation No significant gaps observed in this run. Continue spaced practice and vary the scenario details. Structured handover · SBAR S Situation HX-550 rejected its 05:58 QC run on the 1-3s rule (L2 WBC +4.18 SD) while STAT CBC A-261228-0417 was waiting."
+  },
+  "archive": {
+    "attempted": true,
+    "ms": 1729,
+    "toasts": [
+      "Report archived to Box Saved “Shift_Report_The_Rejected_Run_Adriel_Joseph_89b54387.md” to Box folder “Shift Reports — Synthetic” through the Sprites connector. ×"
+    ],
+    "buttonText": "Archived to Box"
+  },
+  "reportsPage": {
+    "historyCount": 10,
+    "excerpt": "Skip to content LabWatch AI LAB SUPERVISOR · TRAINING Home Control room Knowledge studio Competency Evidence & connectors Box connected AI · nemotron-3.5-lightning:free Synthetic data only COMPETENCY & REPORTS Every decision becomes a learning record. Review completed shifts, see strengths and gaps, and carry a structured SBAR handover forward. Scores and safety events are produced by the deterministic engine — not by the language model. LEARNER PROFILE Competency is built shift by shift. LEARNER NAME Use this learner Reports are grouped by this name on this LabWatch Sprite. Use a consistent n"
+  },
+  "demoPage": {
+    "title": "LABWATCH — 70-second demo | Fly.io Hack-mas 2026",
+    "heading": "LABWATCH in 70 seconds.",
+    "video": {
+      "duration": 70.48,
+      "width": 1440,
+      "height": 900,
+      "readyState": 4,
+      "src": "https://labwatch-caqrw.sprites.app/demo/labwatch-demo.mp4"
+    },
+    "source": "/demo/labwatch-demo.mp4",
+    "demoLinks": 4
+  },
+  "mobile": {
+    "homeOverflow": 0,
+    "controlOverflow": 0
+  },
+  "api": {
+    "health": {
+      "ms": 543,
+      "status": 200,
+      "ok": true
+    },
+    "status": {
+      "ms": 328,
+      "status": 200,
+      "ok": true
+    },
+    "librarySearch": {
+      "ms": 165,
+      "status": 200,
+      "ok": true
+    },
+    "vault": {
+      "ms": 91,
+      "status": 200,
+      "ok": true
+    }
+  },
+  "demoVideoRange": {
+    "status": 206,
+    "contentType": "video/mp4",
+    "contentRange": "bytes 0-1023/9895796",
+    "bytes": 1024
+  },
+  "liveState": {
+    "boxConnected": true,
+    "boxLabel": "Box connector connected",
+    "modelConnected": true,
+    "activeRoute": "OpenRouter · NVIDIA Nemotron 3.5 Lightning (free)",
+    "modelUsageCalls": 91,
+    "remainingCalls": 89,
+    "boxGatewayReachable": true
+  },
+  "finishedAt": "2026-12-29T02:18:30.639Z",
+  "failures": [],
+  "pass": true
+}

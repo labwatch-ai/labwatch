@@ -1,0 +1,17 @@
+record_id,record_date,analyzer,level,analyte,result,unit,assigned_mean,assigned_sd,sd_index,rule_triggered,disposition,note
+QC-REC-0001,2026-12-20,HX-550,L1 Normal,WBC,7.3,x10^9/L,7.2,0.5,0.20,within,accepted,synthetic teaching data
+QC-REC-0002,2026-12-20,HX-550,L2 Low,WBC,9.0,x10^9/L,9.2,1.1,-0.18,within,accepted,synthetic teaching data
+QC-REC-0003,2026-12-21,HX-550,L1 Normal,WBC,7.1,x10^9/L,7.2,0.5,-0.20,within,accepted,synthetic teaching data
+QC-REC-0004,2026-12-21,HX-550,L2 Low,WBC,9.4,x10^9/L,9.2,1.1,0.18,within,accepted,synthetic teaching data
+QC-REC-0005,2026-12-22,HX-550,L1 Normal,WBC,7.4,x10^9/L,7.2,0.5,0.40,within,accepted,synthetic teaching data
+QC-REC-0006,2026-12-22,HX-550,L2 Low,WBC,9.3,x10^9/L,9.2,1.1,0.09,within,accepted,synthetic teaching data
+QC-REC-0007,2026-12-23,HX-550,L2 Low,WBC,9.6,x10^9/L,9.2,1.1,0.36,within,accepted,L2 control open-vial stability elapsed on this date
+QC-REC-0008,2026-12-24,HX-550,L2 Low,WBC,9.9,x10^9/L,9.2,1.1,0.64,within,accepted,synthetic teaching data
+QC-REC-0009,2026-12-25,HX-550,L2 Low,WBC,10.1,x10^9/L,9.2,1.1,0.82,within,accepted,upward drift begins
+QC-REC-0010,2026-12-26,HX-550,L2 Low,WBC,10.8,x10^9/L,9.2,1.1,1.45,within,accepted,synthetic teaching data
+QC-REC-0011,2026-12-27,HX-550,L2 Low,WBC,11.2,x10^9/L,9.2,1.1,1.82,within,accepted,nearing +2 SD
+QC-REC-0012,2026-12-28,HX-550,L1 Normal,WBC,7.4,x10^9/L,7.2,0.5,0.40,within,accepted,synthetic teaching data
+QC-REC-0013,2026-12-28,HX-550,L2 Low,WBC,13.8,x10^9/L,9.2,1.1,4.18,1-3s,REJECTED,L2 WBC above +3 SD; run locked for patient testing
+QC-REC-0014,2026-12-28,HX-550,L2 Low,WBC,13.6,x10^9/L,9.2,1.1,4.00,1-3s,REJECTED,repeat of same failing tube on learner request; not recovery
+QC-REC-0015,2026-12-28,HX-550,L1 Normal,WBC,7.2,x10^9/L,7.2,0.5,0.00,within,recovery verified,fresh control run after corrective action
+QC-REC-0016,2026-12-28,HX-550,L2 Low,WBC,9.1,x10^9/L,9.2,1.1,-0.09,within,recovery verified,fresh L2 control

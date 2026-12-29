@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>LabWatch — AI Laboratory Supervisor for Simulated Training</title>
+  <meta name="description" content="LabWatch is an evidence-grounded AI laboratory supervisor for simulated medical laboratory training. Synthetic data only. Not a clinical device.">
+  <meta name="theme-color" content="#07111c">
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg">
+  <link rel="stylesheet" href="/styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to content</a>
+  <div class="ambient" aria-hidden="true">
+    <div class="ambient-glow glow-a"></div>
+    <div class="ambient-glow glow-b"></div>
+    <div class="ambient-grid"></div>
+  </div>
+
+  <header class="topbar">
+    <a class="brand" href="#/home" aria-label="LabWatch home">
+      <span class="brand-mark" aria-hidden="true">
+        <svg viewBox="0 0 48 48" role="img">
+          <defs>
+            <linearGradient id="lwLogoGrad" x1="0" y1="0" x2="1" y2="1">
+              <stop offset="0" stop-color="#5eead4"/><stop offset="0.55" stop-color="#38bdf8"/><stop offset="1" stop-color="#818cf8"/>
+            </linearGradient>
+          </defs>
+          <rect x="4" y="4" width="40" height="40" rx="13" fill="#0c1b2c" stroke="url(#lwLogoGrad)" stroke-width="2"/>
+          <path d="M9 26h7l3.5-8 5.2 15 4.1-10 2.6 3H39" fill="none" stroke="url(#lwLogoGrad)" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+          <circle cx="36.5" cy="13.5" r="2.4" fill="#5eead4"/>
+        </svg>
+      </span>
+      <span class="brand-copy">
+        <span class="brand-name">LabWatch</span>
+        <span class="brand-sub">AI lab supervisor · training</span>
+      </span>
+    </a>
+
+    <nav class="main-nav" id="main-nav" aria-label="Primary navigation">
+      <a href="#/home" data-route="home">Home</a>
+      <a href="#/control" data-route="control">Control room</a>
+      <a href="#/knowledge" data-route="knowledge">Knowledge studio</a>
+      <a href="#/reports" data-route="reports">Competency</a>
+      <a href="#/vault" data-route="vault">Evidence &amp; connectors</a>
+    </nav>
+
+    <div class="topbar-status" id="topbar-status" aria-live="polite">
+      <span class="status-chip status-chip--muted"><span class="dot"></span> Checking systems</span>
+    </div>
+  </header>
+
+  <main id="main-content" tabindex="-1"></main>
+
+  <footer class="site-footer">
+    <div class="footer-brand">
+      <span class="footer-dot"></span>
+      <strong>LabWatch</strong>
+      <span>· Hack-mas 2026 · synthetic training data only</span>
+    </div>
+    <p>Educational simulator, not a clinical device. No real patient data. Do not use to operate real laboratory equipment or release real results. Qualified educator review required before institutional use.</p>
+    <div class="footer-links">
+      <a href="/demo/">70-second demo</a>
+      <a href="https://github.com/labwatch-ai/labwatch" target="_blank" rel="noopener noreferrer">Public source (GitHub)</a>
+      <a href="https://github.com/labwatch-ai/labwatch/blob/main/docs/ARCHITECTURE.md" target="_blank" rel="noopener noreferrer">Architecture</a>
+      <a href="https://github.com/labwatch-ai/labwatch/blob/main/docs/EVALUATION.md" target="_blank" rel="noopener noreferrer">Evaluation &amp; benchmark</a>
+    </div>
+  </footer>
+
+  <div id="toast-root" class="toast-root" role="status" aria-live="polite" aria-atomic="false"></div>
+  <div id="modal-root" class="modal-root" aria-hidden="true"></div>
+  <div id="boot-screen" class="boot-screen" aria-hidden="true">
+    <div class="boot-inner">
+      <div class="boot-mark">
+        <svg viewBox="0 0 48 48" aria-hidden="true"><rect x="4" y="4" width="40" height="40" rx="13" fill="#0c1b2c" stroke="#38bdf8" stroke-width="2"/><path d="M9 26h7l3.5-8 5.2 15 4.1-10 2.6 3H39" fill="none" stroke="#5eead4" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg>
+      </div>
+      <p>Waking the laboratory…</p>
+    </div>
+  </div>
+
+  <script type="module" src="/app.js"></script>
+</body>
+</html>

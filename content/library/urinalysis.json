@@ -1,0 +1,666 @@
+{
+  "discipline": "Urinalysis & Body Fluids",
+  "documents": [
+    {
+      "id": "ua-physical-chemical-examination",
+      "title": "Physical and Chemical Urinalysis: A Systematic Read",
+      "subtitle": "Color, concentration, and dipstick chemistry as a single story",
+      "level": "beginner",
+      "summary": "Urinalysis is inexpensive, fast, and easy to do badly. This document models a systematic read of color, clarity, specific gravity, pH, and the standard chemical analytes, linking each result to its principle and to the clinical question it can, and cannot, answer. Reference values and reporting formats are method- and laboratory-specific.",
+      "sections": [
+        {
+          "heading": "Pre-analytical choices",
+          "body": "A urine result begins with how the specimen was collected. A clean-catch midstream sample reduces contamination, and a first-morning specimen is often preferred when protein or albumin is being assessed because it is more concentrated and less affected by posture and activity. Random specimens are acceptable for many screening questions but are harder to interpret when the result is borderline. Container type, fill volume, labeling, and time to analysis should follow the local collection manual. Delay, refrigeration, contamination, menstruation, vigorous exercise, and recent fluid intake can all change the chemistry and sediment, so these factors belong in the interpretation."
+        },
+        {
+          "heading": "Physical examination",
+          "body": "Color ranges from pale straw to deep amber, largely reflecting urochrome concentration. Red or brown urine may reflect blood, hemoglobin, myoglobin, bilirubin, porphyrins, dietary pigments, or drugs, and the dipstick and sediment help separate these. Turbidity may reflect cells, crystals, bacteria, mucus, or contamination. Specific gravity estimates urine concentration and is influenced by hydration, glucose, contrast media, and the method used; it is not a direct measure of hydration alone. pH reflects diet, acid-base status, infection, and specimen age. The laboratory should report physical findings using its validated methods and avoid treating any single value as diagnostic on its own."
+        },
+        {
+          "heading": "Chemical analytes and their principles",
+          "body": "Reagent strips use dry-chemistry reactions that change color in proportion to the analyte or to a semiquantitative threshold. Protein pads react mainly with albumin and are relatively insensitive to immunoglobulin light chains and some other proteins. Glucose and ketones reflect metabolic states; bilirubin and urobilinogen add hepatobiliary information; blood detects hemoglobin and myoglobin; nitrite depends on nitrate-reducing bacteria, usually gram-negative organisms, and can be negative with short bladder dwell time or organisms that do not reduce nitrate; leukocyte esterase reflects neutrophilic activity and may be positive without infection. pH is measured with a separate indicator pad. Automated readers can reduce variability but require validation and control."
+        },
+        {
+          "heading": "Putting the panel together",
+          "body": "The value of urinalysis comes from the pattern rather than from isolated pads. Nitrite, leukocyte esterase, and blood together suggest urinary tract inflammation or infection, though none is specific. Protein and blood with red cell casts or dysmorphic red cells point toward glomerular disease. Glycosuria with ketones suggests a metabolic disturbance, while bilirubinuria raises a hepatobiliary question. Concentrated urine with a bland sediment may simply reflect dehydration. A positive result should be interpreted with the clinical setting and, where appropriate, confirmed by microscopy, culture, or quantitative testing. Reflex rules should be defined locally so that a screening result leads to the right next step rather than a dead end."
+        },
+        {
+          "heading": "Reporting, limitations, and follow-up",
+          "body": "Urinalysis reports should use the laboratory's validated reference intervals and reporting units, and should make clear when a result is semiquantitative or affected by interference. Terms such as normal should not be applied without considering the specimen, the method, and the patient's context. Results that could change care, such as visible hematuria, marked proteinuria, or a positive pregnancy test in an unexpected context, need timely communication and follow-up. Quality depends on collection instructions, specimen transport, reagent storage, reader maintenance, and competent review. Good reporting also tells the clinician what the test cannot establish, so that further testing is targeted rather than reflexive."
+        }
+      ],
+      "key_points": [
+        "Specimen collection and timing shape every subsequent urinalysis result.",
+        "Physical findings are nonspecific and should be read alongside chemistry and microscopy.",
+        "Reagent strips are semiquantitative and have analyte-specific limitations, notably albumin-only protein detection.",
+        "Patterns such as nitrite with leukocyte esterase and blood are more useful than isolated pads.",
+        "Report against validated local reference intervals and state interference or specimen limitations."
+      ],
+      "red_flags": [
+        "Visible hematuria or marked proteinuria with no documented follow-up",
+        "A positive nitrite or leukocyte esterase result in a pregnant or immunocompromised patient without review"
+      ],
+      "troubleshooting": [
+        {
+          "problem": "The dipstick protein is positive but a urine albumin-to-creatinine ratio is normal",
+          "checks": [
+            "Check specimen concentration and whether the specimen was a first-morning collection",
+            "Review medications and other proteins that can affect the dipstick",
+            "Repeat on a fresh specimen and use an immunochemical albumin assay where indicated"
+          ],
+          "escalate_if": "There is persistent proteinuria, a suspected paraproteinaemia, or the patient has reduced kidney function."
+        },
+        {
+          "problem": "Red or brown urine is reported with a negative dipstick blood result",
+          "checks": [
+            "Review dietary and drug causes, including beets, rifampicin, and phenazopyridine",
+            "Repeat the dipstick on a fresh specimen and examine the sediment",
+            "Consider non-hem pigment causes and discuss further testing with the clinical team"
+          ],
+          "escalate_if": "The patient has symptoms of urinary tract disease, reduced kidney function, or the cause remains unexplained."
+        }
+      ],
+      "common_errors": [
+        "Accepting a contaminated or delayed specimen for interpretation",
+        "Reading reagent pads outside the specified time window",
+        "Treating a positive dipstick as a diagnosis without considering interference or confirmation",
+        "Using a single protein result to exclude light-chain or other non-albumin proteinuria"
+      ],
+      "teaching_case": {
+        "prompt": "Synthetic teaching case: A young adult presents with dysuria and frequency. Urinalysis shows positive nitrite, positive leukocyte esterase, and trace blood; microscopy shows many white cells and bacteria. What should the laboratory do?",
+        "analysis": "The pattern supports urinary tract inflammation or infection but does not by itself identify the organism or guide therapy. The laboratory should report the findings with local reference comments, ensure a clean-catch culture is sent if not already collected, and avoid over-interpreting trace blood on a dipstick with a contaminated or dilute specimen. If the patient is pregnant or immunocompromised, the result deserves prompt clinical communication. The laboratory does not decide on antimicrobial treatment; it provides accurate urinalysis and culture data and notes the limits of the screening test.",
+        "lessons": [
+          "Nitrite, leukocyte esterase, and blood together support urinary tract infection but are not organism-specific.",
+          "Culture is needed when the result will guide therapy or the patient is at higher risk.",
+          "Pregnancy and immunosuppression raise the urgency of communicating positive findings."
+        ]
+      },
+      "citations": [
+        {
+          "title": "Office-Based Urinalysis: A Comprehensive Review",
+          "publisher": "American Family Physician",
+          "url": "https://www.aafp.org/afp/2022/0700/office-based-urinalysis",
+          "accessed": "2026-12-28",
+          "supports": "Systematic approach to physical, chemical, and microscopic urinalysis, including common findings and limitations."
+        },
+        {
+          "title": "Urinalysis",
+          "publisher": "StatPearls (NCBI Bookshelf)",
+          "url": "https://www.ncbi.nlm.nih.gov/books/NBK557685/",
+          "accessed": "2026-12-28",
+          "supports": "Principles and interpretation of urine physical, chemical, and microscopic examination, including reagent strip analytes."
+        },
+        {
+          "title": "GP16-A3 Urinalysis; Approved Guideline—Third Edition",
+          "publisher": "Clinical and Laboratory Standards Institute (ANSI webstore summary)",
+          "url": "https://webstore.ansi.org/standards/clsi/gp16a3",
+          "accessed": "2026-12-28",
+          "supports": "Scope of urinalysis standards covering specimen collection, transport, macroscopic evaluation, chemical analysis, and microscopy."
+        }
+      ],
+      "tags": [
+        "urinalysis",
+        "physical examination",
+        "urine dipstick",
+        "proteinuria",
+        "nitrite",
+        "leukocyte esterase"
+      ],
+      "version": "1.0.0",
+      "updated": "2026-12-28",
+      "review_status": "educator-review-required",
+      "disclaimer": "Educational training summary. Not a clinical protocol, accredited standard, or substitute for the local laboratory's validated procedures and qualified review."
+    },
+    {
+      "id": "ua-dipstick-interferences-qc",
+      "title": "Reagent Strip Interferences, Confirmation, and Quality Control",
+      "subtitle": "Why a color can be true, false, or simply late",
+      "level": "intermediate",
+      "summary": "Reagent strips are miniature chemistry labs with real limits. This document explains timing, technique, and the interference patterns that produce false-positive or false-negative results, then describes confirmation strategies and a practical quality-control routine for manual and automated urinalysis.",
+      "sections": [
+        {
+          "heading": "How reagent strips work",
+          "body": "A reagent strip carries separate dry-chemistry pads on a plastic backing. Each pad contains reagents that produce a color change when the specimen is applied, and the intensity is read visually against a chart or by an automated reflectance reader. Timing matters: each analyte has a specified reading window, and reading too early or too late changes the apparent result. The strip should be dipped briefly, blotted to remove excess urine, and kept horizontal so that reagents do not run between pads. Storage in a dry, tightly closed container with desiccant protects the pads, and expired or discolored strips should not be used. "
+        },
+        {
+          "heading": "Interferences worth knowing",
+          "body": "Interference can be chemical, physical, or pre-analytical. Ascorbic acid is a classic reducing agent that can produce false-negative glucose, blood, nitrite, and bilirubin results. Highly concentrated urine or an unusually dilute specimen changes the apparent significance of several pads. Pigments such as phenazopyridine, rifampicin, and dietary betanin can color the urine and confuse visual reading. Myoglobin reacts like hemoglobin on the blood pad, so a positive blood result with red-brown urine and no red cells requires thought. Protein pads detect albumin poorly compared with globulins and light chains. Nitrite may be negative when the bladder has not held urine long enough or when the organism does not reduce nitrate, while leukocyte esterase can be positive from contaminating white cells or non-infectious inflammation. Bilirubin is light-sensitive, and delay can lower results."
+        },
+        {
+          "heading": "Confirmation and reflex testing",
+          "body": "When a strip result is unexpected or consequential, confirmation should be matched to the question. Repeat on a fresh, properly collected specimen first, because many apparent interferences are specimen or timing problems. Microscopy can confirm hematuria, pyuria, bacteriuria, and casts. A quantitative albumin-to-creatinine ratio clarifies proteinuria, while a urine protein-to-creatinine ratio or total protein measurement may be needed when non-albumin protein is suspected. Sulfosalicylic acid precipitation can detect proteins missed by the dipstick, and immunofixation or free light-chain testing is used when a paraproteinaemia is a concern. Culture confirms infection. "
+        },
+        {
+          "heading": "Quality control and competency",
+          "body": "Quality control for urinalysis should cover the whole process, not only the strip. Commercial positive and negative controls, where available, help verify that pads react as expected, and automated readers require calibration and maintenance according to the manufacturer. Control frequency should be risk-based and defined in the local procedure, with additional checks after a new lot, a reader repair, or a concerning result. Technicians should be assessed for technique, timing, visual interpretation, and documentation. Lot-to-lot comparisons, proficiency testing, and review of discordant results between dipstick and microscopy are useful monitors. When a control fails, results from the affected run should be held, the cause investigated, and recovery documented before testing resumes."
+        },
+        {
+          "heading": "Reporting and interpretation",
+          "body": "Urinalysis reports should use the laboratory's defined semiquantitative scale, with a comment when a result may be affected by interference. Converting a color level into a precise concentration is inappropriate because the pads are semiquantitative and the thresholds are method-specific. Critical or unexpected findings, such as a positive pregnancy test before imaging or surgery, marked hematuria, or new proteinuria, should be communicated according to policy. Clinicians should be able to see whether a result was a screening dipstick, a confirmatory measurement, or a microscopic finding. Auditing the reasons for discordant results and the follow-up of abnormal screens helps the laboratory improve both its testing and its reporting."
+        }
+      ],
+      "key_points": [
+        "Timing, blotting, and strip storage are integral to reagent strip accuracy.",
+        "Ascorbic acid and specimen concentration are common causes of false-negative or misleading dipstick results.",
+        "The blood pad cannot distinguish hemoglobin from myoglobin, and the protein pad is primarily an albumin screen.",
+        "Confirmation should be matched to the clinical question and documented.",
+        "Quality control, competency assessment, and lot review are required for trustworthy screening."
+      ],
+      "red_flags": [
+        "A negative dipstick result in a patient with visible hematuria or suspected light-chain disease",
+        "Repeated false-negative nitrite or leukocyte esterase results without review of collection or reflex culture"
+      ],
+      "troubleshooting": [
+        {
+          "problem": "Ascorbic acid interference is suspected because glucose or blood is unexpectedly negative",
+          "checks": [
+            "Review vitamin C intake and the specimen handling and timing",
+            "Repeat the test on a fresh specimen and confirm with microscopy or a quantitative method",
+            "Record the suspected interference in the report and notify the requesting clinician"
+          ],
+          "escalate_if": "The patient is unwell, pregnant, or the discordance could change immediate management."
+        },
+        {
+          "problem": "The automated reader fails quality control or disagrees with visual reading",
+          "checks": [
+            "Repeat the control and check strip lot, storage, and expiry",
+            "Clean and calibrate the reader according to the manufacturer and repeat the specimen",
+            "Compare with a manual read and review recently reported results for possible impact"
+          ],
+          "escalate_if": "The failure cannot be corrected, or results from the affected period may already have been released."
+        }
+      ],
+      "common_errors": [
+        "Reading pads after the specified time or allowing reagents to run between pads",
+        "Using expired or improperly stored strips",
+        "Ignoring a known reducing-agent interference",
+        "Failing to confirm an unexpected result before it is acted on"
+      ],
+      "teaching_case": {
+        "prompt": "Synthetic teaching case: A patient taking high-dose vitamin C has a dipstick blood result of negative and glucose negative, but microscopy shows red cells in the urine. What is the most likely explanation, and what should the laboratory do?",
+        "analysis": "The discrepancy points toward chemical interference by ascorbic acid, which can reduce the color development on blood and glucose pads. The laboratory should repeat the dipstick on a fresh specimen, review the specimen timing and collection, and confirm the hematuria by microscopy. The report should note the suspected interference and the confirmatory finding so that the clinician is not misled by the negative dipstick. If hematuria is confirmed, the result should be communicated appropriately. The laboratory does not determine the cause of the bleeding; it ensures the reported result reflects the specimen rather than an analytical artefact.",
+        "lessons": [
+          "A negative blood pad does not exclude hematuria when a reducing agent is present.",
+          "Microscopy is a useful confirmation when dipstick chemistry and the clinical picture disagree.",
+          "Suspected interference should be documented, not silently corrected."
+        ]
+      },
+      "citations": [
+        {
+          "title": "Office-Based Urinalysis: A Comprehensive Review",
+          "publisher": "American Family Physician",
+          "url": "https://www.aafp.org/afp/2022/0700/office-based-urinalysis",
+          "accessed": "2026-12-28",
+          "supports": "Causes of false-positive and false-negative dipstick results and the role of confirmatory testing."
+        },
+        {
+          "title": "Urinalysis",
+          "publisher": "StatPearls (NCBI Bookshelf)",
+          "url": "https://www.ncbi.nlm.nih.gov/books/NBK557685/",
+          "accessed": "2026-12-28",
+          "supports": "Reagent strip chemistry, interference mechanisms, and interpretation of urine analytes."
+        },
+        {
+          "title": "GP16-A3 Urinalysis; Approved Guideline—Third Edition",
+          "publisher": "Clinical and Laboratory Standards Institute (ANSI webstore summary)",
+          "url": "https://webstore.ansi.org/standards/clsi/gp16a3",
+          "accessed": "2026-12-28",
+          "supports": "Standard scope for chemical analysis of urine, including quality-control and procedural considerations."
+        }
+      ],
+      "tags": [
+        "dipstick",
+        "interference",
+        "ascorbic acid",
+        "urinalysis QC",
+        "confirmatory testing",
+        "urine"
+      ],
+      "version": "1.0.0",
+      "updated": "2026-12-28",
+      "review_status": "educator-review-required",
+      "disclaimer": "Educational training summary. Not a clinical protocol, accredited standard, or substitute for the local laboratory's validated procedures and qualified review."
+    },
+    {
+      "id": "ua-microscopic-sediment",
+      "title": "Microscopic Urine Sediment: Cells, Casts, Crystals, and Organisms",
+      "subtitle": "The formed elements that chemistry cannot see",
+      "level": "intermediate",
+      "summary": "Microscopy adds cells, casts, crystals, and organisms that dipstick chemistry can only hint at. This document covers specimen preparation, bright-field and polarized examination, a structured cell, cast, and crystal framework, and the reporting language that helps clinicians act on the findings.",
+      "sections": [
+        {
+          "heading": "Specimen preparation and technique",
+          "body": "Sediment examination begins with a fresh, well-mixed specimen. A defined volume is centrifuged under local conditions, the supernatant is removed, and the pellet is resuspended and examined on a slide under a coverslip. Low-power scanning detects casts and larger elements; high-power examination characterizes cells, crystals, and organisms. Phase-contrast microscopy improves the visibility of hyaline casts and dysmorphic red cells, and polarized light helps identify birefringent crystals. Stains can highlight cells and casts but are not universally required. Reporting should specify the field or volume basis used, because counts are method-dependent and should be compared with the laboratory's own reference criteria. Urine sediment examination is also a recognized provider-performed microscopy procedure in some settings, with specific competency expectations."
+        },
+        {
+          "heading": "Cells and organisms",
+          "body": "Red cells may originate from the glomerulus or the lower urinary tract; dysmorphic forms and acanthocytes suggest glomerular bleeding, but morphology alone is not definitive and can be altered by urine osmolality and delay. White cells, usually neutrophils, indicate inflammation or infection; eosinophils can appear in interstitial nephritis, and lymphocytes may be seen in renal transplant or other conditions. Epithelial cells include squamous cells from the lower tract, transitional cells, and renal tubular cells, which are more significant when numerous or in casts. Bacteria, yeast, Trichomonas, and sperm may be noted. Pyuria with bacteriuria supports infection, but contamination and asymptomatic colonization are common, so the result should be interpreted with the collection and the clinical picture."
+        },
+        {
+          "heading": "Casts and their meaning",
+          "body": "Casts form when Tamm-Horsfall mucoprotein precipitates in the tubular lumen and traps cells or debris. Hyaline casts can appear in concentrated urine, after exercise, or with dehydration and are not specific. Granular casts may follow tubular injury; muddy brown granular casts are associated with acute tubular necrosis, while red cell casts and white cell casts point to glomerular bleeding and tubulointerstitial inflammation, respectively. Epithelial cell casts, fatty casts, and broad waxy casts suggest more chronic or severe tubular disease. Casts are fragile and dissolve in dilute or alkaline urine, so delay and specimen handling reduce detection. Pseudocasts, mucus strands, and artifactual clumps should not be over-reported, and the finding should be interpreted within the clinical context."
+        },
+        {
+          "heading": "Crystals and artefacts",
+          "body": "Crystal appearance depends on urinary pH, concentration, and the presence of inhibitors or drugs. Calcium oxalate crystals are common and can be seen in healthy urine as well as in stone disease and ethylene glycol toxicity; uric acid crystals favour acidic urine, and triple phosphate crystals favour alkaline urine. Cystine crystals are rare and suggest cystinuria. Drug-related crystals, such as those associated with some sulfonamides or antiviral agents, can cause acute kidney injury. Polarized light helps distinguish birefringent crystals, and morphology helps separate crystals from artefacts such as starch granules, fibers, pollen, bubbles, and degenerating cells. Reporting crystals without considering pH, clinical setting, and the risk of stone disease can be misleading."
+        },
+        {
+          "heading": "Reporting and clinical integration",
+          "body": "The sediment report should be descriptive, quantified where possible, and linked to the clinical question. Terms such as many or few should be defined by local criteria, and significant findings should be reported promptly. Red cell casts, white cell casts, broad waxy casts, dysmorphic red cells, and crystals in the setting of acute kidney injury or suspected poisoning deserve urgent review. The laboratory should correlate sediment findings with dipstick and quantitative chemistry, repeat a questionable specimen, and seek pathologist review for unusual or high-stakes findings. Competency assessment for microscopy, including the ability to distinguish elements and artefacts, is essential. The best report is one that tells the clinician what was seen, how it was seen, and what it may mean."
+        }
+      ],
+      "key_points": [
+        "Sediment findings are method-dependent and should be reported with a defined counting basis.",
+        "Dysmorphic red cells and red cell casts point toward glomerular bleeding, while white cell casts suggest tubulointerstitial inflammation.",
+        "Casts are fragile; delay and dilute or alkaline urine reduce detection.",
+        "Crystal significance depends on pH, clinical context, and potential drug or toxic causes.",
+        "Urgent review is warranted for casts or crystals with acute kidney injury or suspected poisoning."
+      ],
+      "red_flags": [
+        "Red cell casts or numerous dysmorphic red cells in a patient with acute kidney injury",
+        "White cell casts or broad waxy casts with fever, oliguria, or rapidly worsening kidney function"
+      ],
+      "troubleshooting": [
+        {
+          "problem": "Red cells are difficult to distinguish from yeast, oil droplets, or artefact",
+          "checks": [
+            "Examine under high power and phase contrast, and check for budding or cell walls",
+            "Add a stain or a dilute acetic acid preparation according to local procedure",
+            "Repeat on a fresh specimen and correlate with the dipstick blood result"
+          ],
+          "escalate_if": "The finding could represent glomerular bleeding, the patient has acute kidney injury, or the morphology remains uncertain."
+        },
+        {
+          "problem": "Casts are suspected but not seen, and the dipstick suggests renal disease",
+          "checks": [
+            "Review specimen freshness, concentration, pH, and centrifugation conditions",
+            "Repeat the examination on a fresh specimen and examine more fields",
+            "Correlate with protein, red cells, and kidney function"
+          ],
+          "escalate_if": "There is proteinuria with hematuria or reduced kidney function, and the diagnosis remains uncertain."
+        }
+      ],
+      "common_errors": [
+        "Examining a delayed or poorly preserved specimen and missing fragile casts",
+        "Calling squamous epithelial cells as white cells or over-calling cellular casts",
+        "Reporting crystals without considering pH and clinical context",
+        "Using inconsistent terminology or an undefined counting basis"
+      ],
+      "teaching_case": {
+        "prompt": "Synthetic teaching case: A patient with acute kidney injury has dipstick protein 3+, blood 3+, and microscopy shows numerous dysmorphic red cells and a red cell cast. What should the laboratory do?",
+        "analysis": "The combination of proteinuria, hematuria, dysmorphic red cells, and a red cell cast suggests a glomerular process and should be treated as an urgent finding. The laboratory should verify the sediment, repeat the examination if needed, and communicate the result promptly with the relevant clinical team. It should correlate the findings with kidney function and serological testing ordered by the clinician, and retain the specimen for further review if requested. The laboratory does not make a specific renal diagnosis; it ensures that the sediment evidence is accurate, clearly reported, and escalated so that specialist assessment is not delayed.",
+        "lessons": [
+          "A red cell cast is a high-value finding that points to glomerular bleeding.",
+          "Urgent findings should be verified and communicated, not left in a routine queue.",
+          "Sediment microscopy is most powerful when integrated with chemistry and clinical data."
+        ]
+      },
+      "citations": [
+        {
+          "title": "Office-Based Urinalysis: A Comprehensive Review",
+          "publisher": "American Family Physician",
+          "url": "https://www.aafp.org/afp/2022/0700/office-based-urinalysis",
+          "accessed": "2026-12-28",
+          "supports": "Microscopic urine examination, including cells, casts, crystals, and the integration of findings with dipstick results."
+        },
+        {
+          "title": "Urinalysis",
+          "publisher": "StatPearls (NCBI Bookshelf)",
+          "url": "https://www.ncbi.nlm.nih.gov/books/NBK557685/",
+          "accessed": "2026-12-28",
+          "supports": "Urine sediment composition, cast types, crystals, and their clinical associations."
+        },
+        {
+          "title": "Diagnostic Utility of Urine Microscopy in Kidney Diseases",
+          "publisher": "Indian Journal of Nephrology",
+          "url": "https://indianjnephrol.org/diagnostic-utility-of-urine-microscopy-in-kidney-diseases/",
+          "accessed": "2026-12-28",
+          "supports": "Diagnostic value of urine sediment examination in glomerular, tubular, and acute kidney injury patterns."
+        }
+      ],
+      "tags": [
+        "urine sediment",
+        "microscopy",
+        "casts",
+        "dysmorphic red cells",
+        "crystals",
+        "urinalysis"
+      ],
+      "version": "1.0.0",
+      "updated": "2026-12-28",
+      "review_status": "educator-review-required",
+      "disclaimer": "Educational training summary. Not a clinical protocol, accredited standard, or substitute for the local laboratory's validated procedures and qualified review."
+    },
+    {
+      "id": "ua-renal-disease-patterns",
+      "title": "Urine Patterns in Renal and Systemic Disease",
+      "subtitle": "Reading sediment and chemistry together to separate glomerular, tubular, and prerenal injury",
+      "level": "advanced",
+      "summary": "A urinalysis becomes clinically powerful when its elements are read as patterns. This document connects proteinuria, hematuria, casts, specific gravity, and pH to glomerular, tubular, interstitial, and prerenal processes, and explains how quantitative albuminuria testing complements the dipstick.",
+      "sections": [
+        {
+          "heading": "Glomerular patterns",
+          "body": "Glomerular injury typically produces proteinuria, hematuria, and formed elements derived from the nephron. Albumin is the dominant protein in most glomerular proteinuria, so the dipstick and albumin-to-creatinine ratio are useful screens, but the dipstick is insensitive to light chains and some other proteins. Dysmorphic red cells and red cell casts strengthen the case for glomerular bleeding. Nephritic presentations often combine hematuria, hypertension, and reduced kidney function, while nephrotic presentations are dominated by heavy proteinuria and edema. A single abnormal result should be repeated because transient proteinuria after exercise, fever, or posture change is common. The decision to pursue quantification, serology, or biopsy belongs to the clinical team."
+        },
+        {
+          "heading": "Tubular and interstitial patterns",
+          "body": "Tubular injury produces a different sediment. Acute tubular necrosis may show muddy brown granular casts and renal tubular epithelial cells, often with a lower specific gravity because the tubules cannot concentrate urine. Interstitial nephritis may produce white cells, white cell casts, and eosinophiluria, though these findings are not specific and can occur in other conditions. Tubular proteinuria involves low-molecular-weight proteins that are poorly detected by the albumin-oriented dipstick; a total protein measurement or protein electrophoresis may be needed. Fanconi syndrome can add glycosuria, phosphaturia, and aminoaciduria. Urine sodium, osmolality, and fractional excretion indices may help distinguish prerenal from intrinsic causes, but they are influenced by diuretics and must be interpreted with the clinical context."
+        },
+        {
+          "heading": "Prerenal and postrenal patterns",
+          "body": "Prerenal injury, such as volume depletion or reduced renal perfusion, often produces concentrated urine with a bland sediment and occasional hyaline casts. A high specific gravity supports conservation of water but is not by itself diagnostic, and diuretics or contrast media can alter the picture. Postrenal obstruction may cause hematuria, pyuria, crystals, or a relatively bland sediment depending on the cause. Stones, malignancy, and prostatic disease can all present this way. Urine output, imaging, and the clinical history are essential because the urinalysis alone cannot localise the level of obstruction or distinguish it from other causes of acute kidney injury."
+        },
+        {
+          "heading": "Systemic and metabolic clues",
+          "body": "Urinalysis can reveal systemic disease. Diabetes may produce glycosuria, ketones, and albuminuria; hypertension and diabetes are leading causes of chronic kidney disease and albuminuria. Myeloma can present with proteinuria that is disproportionately light-chain rather than albumin, which the dipstick may miss; sulfosalicylic acid precipitation, urine immunofixation, and serum free light-chain testing are more informative. Rhabdomyolysis produces myoglobinuria, which reacts on the blood pad but has few red cells in the sediment, and hemolysis produces hemoglobinuria. Hepatobiliary disease can produce bilirubinuria and altered urobilinogen. Pregnancy adds proteinuria and pre-eclampsia to the differential. Drug-related crystals and interstitial nephritis are additional clues that require a medication review."
+        },
+        {
+          "heading": "Integrating with eGFR and monitoring",
+          "body": "Quantitative albuminuria and estimated glomerular filtration rate are the main laboratory markers used to stage and monitor chronic kidney disease. A spot urine albumin-to-creatinine ratio is convenient, but transient elevations are common, so abnormal results should be confirmed on repeat testing and interpreted with the clinical context and kidney function. Albuminuria categories are risk markers rather than diagnoses, and thresholds are reported in method-specific units. The laboratory should standardize collection and reporting, use validated assays, and flag results that need urgent clinical attention. Trends over time are more useful than isolated values, and the report should make clear which specimen, method, and units were used."
+        }
+      ],
+      "key_points": [
+        "Glomerular patterns combine proteinuria, hematuria, dysmorphic red cells, and red cell casts.",
+        "Tubular injury may show muddy brown granular casts and renal tubular cells, often with reduced concentrating ability.",
+        "Prerenal and postrenal patterns are nonspecific and require clinical and imaging correlation.",
+        "Dipstick protein is an albumin screen; light-chain and tubular proteinuria need different tests.",
+        "Albuminuria categories and eGFR should be interpreted together and confirmed on repeat testing."
+      ],
+      "red_flags": [
+        "Heavy proteinuria with red cell casts or rapidly worsening kidney function",
+        "New albuminuria in pregnancy with hypertension or other pre-eclampsia features"
+      ],
+      "troubleshooting": [
+        {
+          "problem": "The dipstick protein is negative but myeloma or another paraproteinaemia is suspected",
+          "checks": [
+            "Perform a sulfosalicylic acid precipitation test or total urine protein measurement",
+            "Request urine immunofixation and serum free light-chain testing in consultation with the clinical team",
+            "Repeat on a fresh specimen and correlate with the serum protein electrophoresis"
+          ],
+          "escalate_if": "There is unexplained proteinuria, kidney impairment, or the clinical team is concerned."
+        },
+        {
+          "problem": "A high specific gravity is found with low urine output and rising creatinine",
+          "checks": [
+            "Review volume status, recent contrast, diuretics, and fluid intake",
+            "Compare urine and serum osmolality and sodium where indicated",
+            "Repeat urinalysis and review the sediment for casts or crystals"
+          ],
+          "escalate_if": "The patient is oliguric, the kidney function is deteriorating, or obstruction or a toxic cause is suspected."
+        }
+      ],
+      "common_errors": [
+        "Using a negative dipstick protein to exclude all forms of proteinuria",
+        "Accepting a single elevated albumin-to-creatinine ratio without confirmation",
+        "Interpreting specific gravity as a direct measure of hydration without context",
+        "Ignoring renal tubular cells or granular casts in a patient with declining kidney function"
+      ],
+      "teaching_case": {
+        "prompt": "Synthetic teaching case: A 55-year-old patient with diabetes has a dipstick protein of trace, an albumin-to-creatinine ratio of 450 mg/g, and an eGFR of 42 mL/min/1.73 m2 on repeat testing. What should the laboratory report, and what is the interpretation?",
+        "analysis": "The dipstick result understates the albuminuria; the quantitative ratio is the more useful measurement. The laboratory should report the albumin-to-creatinine ratio with the specimen type and units, note the reduced eGFR, and confirm the value has been sustained on repeat testing. Together these findings indicate persistent albuminuria and reduced kidney function, which the clinical team will interpret in the context of the patient's diabetes and other risk factors. The laboratory should not assign a specific cause or stage the patient on its own; it should provide accurate, comparable results and highlight the need for clinical follow-up.",
+        "lessons": [
+          "A trace dipstick does not exclude clinically important albuminuria.",
+          "Quantitative albuminuria and eGFR provide complementary information.",
+          "Confirming abnormal results on repeat testing avoids over-interpreting transient changes."
+        ]
+      },
+      "citations": [
+        {
+          "title": "KDIGO 2024 Clinical Practice Guideline for the Evaluation and Management of Chronic Kidney Disease",
+          "publisher": "Kidney Disease: Improving Global Outcomes (KDIGO)",
+          "url": "https://kdigo.org/wp-content/uploads/2024/03/KDIGO-2024-CKD-Guideline.pdf",
+          "accessed": "2026-12-28",
+          "supports": "Use of eGFR and albuminuria for CKD evaluation, risk stratification, and monitoring."
+        },
+        {
+          "title": "Chronic Kidney Disease Tests & Diagnosis",
+          "publisher": "National Institute of Diabetes and Digestive and Kidney Diseases (NIDDK)",
+          "url": "https://www.niddk.nih.gov/health-information/kidney-disease/chronic-kidney-disease-ckd/tests-diagnosis",
+          "accessed": "2026-12-28",
+          "supports": "GFR and urine albumin testing for identifying and monitoring kidney disease, including the albumin-to-creatinine ratio."
+        },
+        {
+          "title": "Diagnostic Utility of Urine Microscopy in Kidney Diseases",
+          "publisher": "Indian Journal of Nephrology",
+          "url": "https://indianjnephrol.org/diagnostic-utility-of-urine-microscopy-in-kidney-diseases/",
+          "accessed": "2026-12-28",
+          "supports": "Urine sediment patterns in glomerular and tubular kidney disease, including the diagnostic value of casts and dysmorphic red cells."
+        }
+      ],
+      "tags": [
+        "glomerular disease",
+        "tubular injury",
+        "proteinuria",
+        "albuminuria",
+        "eGFR",
+        "urine sediment"
+      ],
+      "version": "1.0.0",
+      "updated": "2026-12-28",
+      "review_status": "educator-review-required",
+      "disclaimer": "Educational training summary. Not a clinical protocol, accredited standard, or substitute for the local laboratory's validated procedures and qualified review."
+    },
+    {
+      "id": "ua-body-fluids-cell-counts",
+      "title": "Body Fluid Analysis: Cell Counts, Differential, and Chemistry",
+      "subtitle": "Pleural, peritoneal, synovial, and cerebrospinal fluids on the bench",
+      "level": "intermediate",
+      "summary": "Body fluid analysis is a small-volume, high-consequence discipline. This document reviews specimen handling, hemocytometer and automated cell counting, differentials, crystal examination, and the chemistry and pattern recognition that distinguish transudates, exudates, inflammation, hemorrhage, and infection.",
+      "sections": [
+        {
+          "heading": "Specimen collection and handling",
+          "body": "Body fluid results depend on how the fluid is collected and transported. Aseptic technique, an appropriate container, and the right anticoagulant for cell counts are essential because clots make an accurate count impossible. EDTA is commonly used for cell counts, while heparin or citrate may be used for other analyses depending on the fluid and local protocol; the tube type should be recorded. Specimens should be transported promptly and examined before cells lyse. Chemistry, microbiology, and cytology may require separate aliquots and different preservatives or containers. The request should state the fluid type, collection site, and clinical question, because a pleural, peritoneal, synovial, or cerebrospinal fluid requires a different interpretive framework even when the counting method is the same."
+        },
+        {
+          "heading": "Cell counts and differentials",
+          "body": "Cell counts may be performed manually in a hemocytometer or on an automated hematology analyzer, with the method and its validation stated in the report. Red cells and nucleated cells are counted, and a differential is performed on a stained cytocentrifuge or smear preparation. In hemorrhagic fluids, the white cell count should be corrected for the number of red cells to avoid over-interpreting a traumatic tap. Automated methods may require a body-fluid-specific mode and may be unreliable at very low counts or with atypical cells. Morphology matters: neutrophil predominance suggests acute inflammation or infection, lymphocytosis may suggest tuberculosis, malignancy, or viral infection, and eosinophils point to specific causes. Cerebrospinal fluid deserves urgent handling because a small delay can change the interpretation."
+        },
+        {
+          "heading": "Chemistry and pattern recognition",
+          "body": "Pleural fluid is commonly classified using Light's criteria, which compare pleural and serum protein and lactate dehydrogenase values; meeting any one threshold supports an exudate, though the classification is imperfect and heart failure or other transudates can sometimes meet criteria. Ascitic fluid is often assessed with the serum-ascites albumin gradient, where a gradient at or above 1.1 g/dL suggests portal hypertension, with lower values pointing to other causes. Synovial fluid is evaluated for white cell count and differential, crystals, and microbiology; a markedly raised neutrophil count raises concern for septic arthritis. Glucose, lactate, pH, bilirubin, triglycerides, and amylase can be useful in selected fluids. Reference intervals and decision thresholds vary by institution and should be interpreted alongside the clinical picture."
+        },
+        {
+          "heading": "Crystals and microbiology",
+          "body": "Synovial fluid crystal examination helps distinguish gout and calcium pyrophosphate deposition disease from other causes of acute arthritis. Monosodium urate crystals are needle-shaped and negatively birefringent under polarized light, while calcium pyrophosphate crystals are typically rhomboid and positively birefringent. However, crystals can coexist with infection, so the presence of crystals does not exclude septic arthritis; Gram stain and culture remain essential. Pleural, peritoneal, synovial, and cerebrospinal fluids should be sent for appropriate microbiology when infection is suspected. Cerebrospinal fluid requires urgent cell count, differential, protein, glucose, Gram stain, and culture, with molecular testing when indicated. Aseptic handling and prompt processing are part of the diagnostic accuracy."
+        },
+        {
+          "heading": "Reporting, quality, and critical results",
+          "body": "Body fluid reports should state the fluid type, collection site, appearance, cell counts with units, differential, crystal findings, and relevant chemistry. Critical findings, such as organisms on a Gram stain, a markedly elevated synovial white cell count, or cerebrospinal fluid pleocytosis, should be communicated promptly with documentation. Specimen stability differs by fluid; cell counts should be performed as soon as possible, and a delayed specimen may undercount cells. Quality assurance includes hemocytometer or analyzer calibration, control checks, competency assessment, and correlation with cytology and microbiology. When a traumatic tap or a prior antimicrobial exposure complicates interpretation, the report should say so rather than presenting a misleadingly precise result."
+        }
+      ],
+      "key_points": [
+        "Cell counts in body fluids require the correct anticoagulant, prompt processing, and an appropriate counting method.",
+        "Different fluids need different interpretive frameworks even when the measurement is the same.",
+        "Light's criteria and the serum-ascites albumin gradient are useful but imperfect classification tools.",
+        "Crystals do not exclude septic arthritis; Gram stain and culture are still required.",
+        "Critical body fluid findings need prompt, documented communication."
+      ],
+      "red_flags": [
+        "Organisms seen on a Gram stain of a sterile body fluid",
+        "A synovial or cerebrospinal fluid with marked pleocytosis or a rapidly deteriorating patient"
+      ],
+      "troubleshooting": [
+        {
+          "problem": "A body fluid specimen has clotted and a cell count cannot be performed",
+          "checks": [
+            "Review the collection container and anticoagulant against the local protocol",
+            "Request a fresh specimen if the clinical situation allows",
+            "Document the limitation and the correspondence with the clinical team"
+          ],
+          "escalate_if": "The patient is critically ill, the fluid is cerebrospinal, or a delay would compromise management."
+        },
+        {
+          "problem": "A traumatic tap is suspected in a cerebrospinal fluid specimen",
+          "checks": [
+            "Review the specimen appearance and serial tube results if available",
+            "Check the red cell count in successive tubes and examine the supernatant for xanthochromia",
+            "Correlate with imaging and clinical assessment; repeat the lumbar puncture only if indicated"
+          ],
+          "escalate_if": "Xanthochromia is present, the clinical suspicion for subarachnoid hemorrhage is high, or the patient's condition is changing."
+        }
+      ],
+      "common_errors": [
+        "Using a plain tube without anticoagulant for a cell count",
+        "Delaying analysis so that cells lyse or the differential shifts",
+        "Interpreting a synovial white cell count without considering crystals and culture",
+        "Failing to call a critical body fluid finding"
+      ],
+      "teaching_case": {
+        "prompt": "Synthetic teaching case: A 60-year-old patient has a hot, swollen knee. Synovial fluid is cloudy, the white cell count is 60,000 per microliter with 88% neutrophils, and no urate crystals are seen. What should the laboratory do?",
+        "analysis": "A markedly elevated synovial white cell count with neutrophil predominance requires urgent clinical attention because septic arthritis must be excluded. The laboratory should ensure Gram stain and culture are performed and communicated, and it should report that no urate crystals were seen without declaring the fluid non-inflammatory or non-infectious. Crystal disease and infection can coexist, and a negative Gram stain does not exclude infection. The laboratory should call the critical result according to policy and repeat or add tests as requested by the clinical team. It does not prescribe antibiotics or decide on joint drainage; it provides accurate, timely information to support those decisions.",
+        "lessons": [
+          "A high synovial white cell count with neutrophil predominance is a critical finding.",
+          "Absence of crystals does not exclude septic arthritis.",
+          "Gram stain and culture are essential even when crystals are present."
+        ]
+      },
+      "citations": [
+        {
+          "title": "British Thoracic Society Guideline for Pleural Disease",
+          "publisher": "Thorax (British Thoracic Society)",
+          "url": "https://thorax.bmj.com/content/78/11/1143",
+          "accessed": "2026-12-28",
+          "supports": "Light's criteria for classifying pleural fluid and the diagnostic approach to pleural effusion."
+        },
+        {
+          "title": "Paracentesis",
+          "publisher": "StatPearls (NCBI Bookshelf)",
+          "url": "https://www.ncbi.nlm.nih.gov/books/NBK435998/",
+          "accessed": "2026-12-28",
+          "supports": "Ascitic fluid analysis, including the serum-ascites albumin gradient and its interpretation."
+        },
+        {
+          "title": "Synovial Fluid Analysis",
+          "publisher": "StatPearls (NCBI Bookshelf)",
+          "url": "https://www.ncbi.nlm.nih.gov/books/NBK537114/",
+          "accessed": "2026-12-28",
+          "supports": "Synovial fluid cell count, differential, crystal examination, and the evaluation of suspected septic arthritis."
+        }
+      ],
+      "tags": [
+        "body fluids",
+        "pleural fluid",
+        "ascites",
+        "synovial fluid",
+        "cerebrospinal fluid",
+        "cell count",
+        "crystals"
+      ],
+      "version": "1.0.0",
+      "updated": "2026-12-28",
+      "review_status": "educator-review-required",
+      "disclaimer": "Educational training summary. Not a clinical protocol, accredited standard, or substitute for the local laboratory's validated procedures and qualified review."
+    },
+    {
+      "id": "ua-pregnancy-poc-qc",
+      "title": "Pregnancy Testing, Point-of-Care Urinalysis, and Quality Control",
+      "subtitle": "When the answer changes a decision in minutes",
+      "level": "intermediate",
+      "summary": "Point-of-care urine testing is fast because it sits close to the patient, and risky for the same reason. This document covers qualitative and quantitative hCG testing, hook-effect and ectopic-pregnancy considerations, point-of-care urinalysis, and the quality-control habits that keep waived and provider-performed testing trustworthy.",
+      "sections": [
+        {
+          "heading": "hCG: what is being detected",
+          "body": "Human chorionic gonadotropin is a glycoprotein hormone with alpha and beta subunits. Intact hCG, free beta subunits, and beta-core fragments can be present in urine and serum in different proportions, and assays differ in what they recognize. hCG is produced by trophoblastic tissue in pregnancy and gestational trophoblastic disease, and can also be elevated in some germ cell tumours or produced at low levels by the pituitary. Urine tests are usually qualitative, while serum tests can be quantitative; the detection limit and specificity depend on the assay. A positive result indicates the presence of hCG, not the location or viability of a pregnancy, and a negative result does not exclude ectopic pregnancy when the clinical picture is concerning."
+        },
+        {
+          "heading": "Interpreting urine pregnancy tests",
+          "body": "False-negative urine tests are most often due to testing too early, a dilute specimen, or an assay that does not detect the hCG variant present. The hook effect, in which very high hCG concentrations saturate both antibodies and produce a falsely low or negative result, is a recognized phenomenon with some assays; serial dilution or a quantitative serum test can clarify. False-positive results can arise from hCG from non-pregnancy sources, heterophile or other interfering antibodies, or contamination, and should be interpreted in context. When the clinical suspicion is high despite a negative urine test, the laboratory should discuss serum quantitative testing and, where appropriate, serial measurements with the clinical team. "
+        },
+        {
+          "heading": "Point-of-care urinalysis",
+          "body": "Point-of-care urine tests bring screening close to the patient, which can shorten time to action, but they also shift responsibility to operators who may not be laboratory staff. Devices used at the bedside may be waived tests or provider-performed microscopy procedures, each with its own training, competency, and quality-control requirements under the local regulatory framework. Results should be documented in the patient record with the method and time, and critical findings should be communicated. The laboratory should ensure that point-of-care devices are enrolled in the appropriate quality-assurance program and that results are visible to the laboratory when needed."
+        },
+        {
+          "heading": "Quality control and competency",
+          "body": "Quality control for point-of-care testing should be proportionate to the risk and complexity of the device. Positive and negative controls, where available, check that reagents and readers perform as expected; some devices have internal controls that reduce, but do not eliminate, the need for external checks. Reagent storage, expiry, lot changes, temperature, and reader maintenance should be recorded. Each operator should demonstrate competence before testing independently and at defined intervals thereafter. Quality-control failures should prompt a hold on the affected results, a documented investigation, and recovery before testing resumes. "
+        },
+        {
+          "heading": "Safety, communication, and limits",
+          "body": "A pregnancy test result can change clinical decisions within minutes, so communication and confidentiality matter. The result should be linked to the correct patient, recorded with the method and time, and reported in a way that makes clear whether it is a screening test or a quantitative measurement. A positive result in a patient with pain or bleeding needs urgent clinical assessment, and a negative result in a patient with high clinical suspicion should prompt a conversation about further testing rather than false reassurance. The laboratory should have a process for investigating discordant results, reporting incidents, and auditing practice. "
+        }
+      ],
+      "key_points": [
+        "A positive hCG test indicates the presence of hCG, not the location or viability of a pregnancy.",
+        "Early testing, dilute urine, and the hook effect are important causes of false-negative urine hCG results.",
+        "Point-of-care testing requires defined operator training, competency, and documented quality control.",
+        "Control failures should hold affected results until the cause is identified and recovery is verified.",
+        "A negative pregnancy test in a concerning clinical setting should prompt further assessment, not reassurance."
+      ],
+      "red_flags": [
+        "A positive hCG result with abdominal pain, bleeding, or hemodynamic instability requiring urgent clinical assessment",
+        "A negative urine hCG result that conflicts with a positive serum hCG or high clinical suspicion"
+      ],
+      "troubleshooting": [
+        {
+          "problem": "A urine hCG is negative but a serum quantitative hCG is elevated",
+          "checks": [
+            "Review the collection time, urine concentration, and assay detection limit",
+            "Consider the hook effect and repeat the urine test at a dilution or use a quantitative serum method",
+            "Discuss serial quantitative testing and clinical evaluation with the requesting clinician"
+          ],
+          "escalate_if": "The patient has pain or bleeding, the serum hCG is rising inappropriately, or the discrepancy could delay urgent assessment."
+        },
+        {
+          "problem": "A point-of-care hCG or urinalysis device fails its control",
+          "checks": [
+            "Repeat the control with a new lot or vial and check storage and expiry",
+            "Review operator technique and the device's maintenance log",
+            "Hold results from the affected period and investigate before resuming testing"
+          ],
+          "escalate_if": "The failure recurs, results may already have been released, or the device cannot be restored to a verified state."
+        }
+      ],
+      "common_errors": [
+        "Testing too early after a missed period and treating a negative result as definitive",
+        "Not repeating or confirming a negative result when clinical suspicion is high",
+        "Using a point-of-care device without documented operator competency or quality control",
+        "Recording a result without the method, time, or limitation"
+      ],
+      "teaching_case": {
+        "prompt": "Synthetic teaching case: A patient with a missed period and mild abdominal discomfort has a negative urine hCG at a point-of-care clinic. The serum quantitative hCG is later reported as elevated. What should the laboratory do?",
+        "analysis": "The discordance suggests a false-negative urine result, which can occur with early pregnancy, dilute urine, or the hook effect. The laboratory should review the urine collection time and concentration, consider repeating the urine test at a dilution, and confirm the serum result. It should communicate the discrepancy and the limitations of the urine method to the clinical team, who will decide on further evaluation and serial testing. The laboratory should report the event and review whether the device's instructions and operator training need reinforcement.",
+        "lessons": [
+          "A negative urine hCG can be falsely negative in early pregnancy or with the hook effect.",
+          "Discordant urine and serum results should be investigated and communicated.",
+          "Clinical symptoms outweigh a single negative screening test."
+        ]
+      },
+      "citations": [
+        {
+          "title": "Human Chorionic Gonadotropin",
+          "publisher": "StatPearls (PubMed record)",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/30422545/",
+          "accessed": "2026-12-28",
+          "supports": "hCG biology, assay considerations, and clinical interpretation of qualitative and quantitative testing."
+        },
+        {
+          "title": "GP16-A3 Urinalysis; Approved Guideline—Third Edition",
+          "publisher": "Clinical and Laboratory Standards Institute (ANSI webstore summary)",
+          "url": "https://webstore.ansi.org/standards/clsi/gp16a3",
+          "accessed": "2026-12-28",
+          "supports": "Urinalysis guideline scope, including specimen handling, chemical analysis, and quality considerations."
+        },
+        {
+          "title": "Individualized Quality Control Plan (IQCP)",
+          "publisher": "Centers for Disease Control and Prevention",
+          "url": "https://www.cdc.gov/lab-quality/php/iqcp/index.html",
+          "accessed": "2026-12-28",
+          "supports": "Risk-based quality-control planning for laboratory testing, relevant to point-of-care and manual urinalysis."
+        }
+      ],
+      "tags": [
+        "pregnancy test",
+        "hCG",
+        "point-of-care testing",
+        "hook effect",
+        "quality control",
+        "urinalysis"
+      ],
+      "version": "1.0.0",
+      "updated": "2026-12-28",
+      "review_status": "educator-review-required",
+      "disclaimer": "Educational training summary. Not a clinical protocol, accredited standard, or substitute for the local laboratory's validated procedures and qualified review."
+    }
+  ]
+}

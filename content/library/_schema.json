@@ -1,0 +1,85 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "LabWatch Knowledge Document",
+  "type": "object",
+  "required": ["discipline", "documents"],
+  "properties": {
+    "discipline": { "type": "string" },
+    "documents": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "object",
+        "required": [
+          "id", "title", "subtitle", "level", "summary", "sections", "key_points",
+          "red_flags", "troubleshooting", "common_errors", "teaching_case",
+          "citations", "tags", "version", "updated", "review_status", "disclaimer"
+        ],
+        "properties": {
+          "id": { "type": "string", "pattern": "^[a-z0-9]+(-[a-z0-9]+)*$" },
+          "title": { "type": "string" },
+          "subtitle": { "type": "string" },
+          "level": { "enum": ["beginner", "intermediate", "advanced", "all"] },
+          "summary": { "type": "string", "minLength": 40 },
+          "sections": {
+            "type": "array",
+            "minItems": 3,
+            "items": {
+              "type": "object",
+              "required": ["heading", "body"],
+              "properties": {
+                "heading": { "type": "string" },
+                "body": { "type": "string", "minLength": 50 }
+              }
+            }
+          },
+          "key_points": { "type": "array", "minItems": 3, "items": { "type": "string" } },
+          "red_flags": { "type": "array", "minItems": 2, "items": { "type": "string" } },
+          "troubleshooting": {
+            "type": "array",
+            "minItems": 2,
+            "items": {
+              "type": "object",
+              "required": ["problem", "checks", "escalate_if"],
+              "properties": {
+                "problem": { "type": "string" },
+                "checks": { "type": "array", "minItems": 2, "items": { "type": "string" } },
+                "escalate_if": { "type": "string" }
+              }
+            }
+          },
+          "common_errors": { "type": "array", "minItems": 3, "items": { "type": "string" } },
+          "teaching_case": {
+            "type": "object",
+            "required": ["prompt", "analysis", "lessons"],
+            "properties": {
+              "prompt": { "type": "string" },
+              "analysis": { "type": "string" },
+              "lessons": { "type": "array", "minItems": 2, "items": { "type": "string" } }
+            }
+          },
+          "citations": {
+            "type": "array",
+            "minItems": 2,
+            "items": {
+              "type": "object",
+              "required": ["title", "publisher", "url", "accessed", "supports"],
+              "properties": {
+                "title": { "type": "string" },
+                "publisher": { "type": "string" },
+                "url": { "type": "string", "pattern": "^https?://" },
+                "accessed": { "type": "string", "pattern": "^2026-12-2[89]$" },
+                "supports": { "type": "string", "minLength": 20 }
+              }
+            }
+          },
+          "tags": { "type": "array", "minItems": 3, "items": { "type": "string" } },
+          "version": { "type": "string", "pattern": "^1\\.0\\.0$" },
+          "updated": { "type": "string", "pattern": "^2026-12-2[89]$" },
+          "review_status": { "const": "educator-review-required" },
+          "disclaimer": { "type": "string", "minLength": 20 }
+        }
+      }
+    }
+  }
+}

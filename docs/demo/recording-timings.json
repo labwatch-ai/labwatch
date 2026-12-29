@@ -1,0 +1,28 @@
+{
+  "base": "https://labwatch-caqrw.sprites.app",
+  "startedAt": "2026-12-29T01:51:53.995Z",
+  "wallDurationMs": 75231,
+  "recordingDurationSec": 74.40,
+  "trimStartSec": 3.9,
+  "finalDurationSec": 70.48,
+  "finalVideo": "public/demo/labwatch-demo.mp4",
+  "poster": "public/demo/poster.png",
+  "finalFormat": "H.264 MP4, 1440x900, 25 fps, yuv420p, faststart, silent with burned-in captions",
+  "finalSizeBytes": 9895796,
+  "learner": "Adriel Joseph",
+  "note": "Recorded against the live public Sprite. The first 3.9 s (branded loading screen) were trimmed; the title card, full guided Scenario A with a live supervisor turn and live Box evidence, deterministic report, Box archive, vault and end card are retained. No provider secrets appear in the recording.",
+  "events": [
+    { "name": "home_ready", "atMs": 4484 },
+    { "name": "title_done", "atMs": 8654 },
+    { "name": "home_caption_done", "atMs": 11961 },
+    { "name": "control_ready", "atMs": 13492 },
+    { "name": "control_caption_done", "atMs": 16303 },
+    { "name": "supervisor_answer", "atMs": 25356 },
+    { "name": "evidence_tab", "atMs": 33717 },
+    { "name": "release_done", "atMs": 50909 },
+    { "name": "report_open", "atMs": 53274 },
+    { "name": "archive_done", "atMs": 61769 },
+    { "name": "vault", "atMs": 64214 },
+    { "name": "end_card_done", "atMs": 73441 }
+  ]
+}

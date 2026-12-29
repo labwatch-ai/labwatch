@@ -1,0 +1,107 @@
+{
+  "discipline": "Quality Control, Quality Assurance & Accreditation",
+  "documents": [
+    {
+      "id": "qa-qc-westgard-failure-investigation",
+      "title": "Investigating a Rejected Internal Quality Control Run",
+      "subtitle": "A practical, training-level sequence for containment, root-cause review, and documented recovery",
+      "level": "all",
+      "summary": "A rejected internal quality control (IQC) event is a stop-and-verify signal, not a nuisance to be repeated away. This document outlines a defensible sequence: contain potentially affected results, review the QC pattern and analyzer evidence, form and test a plausible cause, correct it, verify recovery with fresh controls, and document the decision. It deliberately stays at the level of general laboratory principles; the local policy, manufacturer instructions, and accredited procedure always take precedence.",
+      "sections": [
+        {
+          "heading": "What a rejection rule means",
+          "body": "Westgard-style multi-rule QC uses control results to decide whether an analytical run is acceptable. A 1-3s rule is triggered when a single control measurement exceeds a mean by at least three standard deviations and is commonly a rejection rule. A 2-2s rule is triggered when two consecutive control measurements exceed the same +2s or -2s limit; when it occurs across two control levels in the same run it is also commonly a rejection rule. A 1-2s warning rule is sensitive but not specific and by itself generally does not reject a run. Random error tends to produce isolated, larger scatter; systematic error tends to produce shifts or trends across consecutive runs. The pattern is a clue, not a diagnosis."
+        },
+        {
+          "heading": "Contain first, explain second",
+          "body": "When a rejection rule is triggered, stop reporting patient results from the affected analytical run unless a documented, authorized process permits otherwise. Place new and pending specimens on hold, identify every result already produced in the run, and determine whether a corrected report or notification is needed. Do not silently repeat the control until it passes. A repeat that passes without an identified and corrected cause does not establish that the original run was acceptable, and selective repetition of only failing controls can disguise a real shift."
+        },
+        {
+          "heading": "A structured investigation",
+          "body": "Review the control measurement, level, analyte, rule triggered, recent QC history, calibration and maintenance events, reagent and control lot changes, and instrument flags. Inspect the analyzer and specimen-handling steps that could plausibly affect the result: reagent volume and expiry, probe or tubing integrity, bubbles or clots, temperature, mixing, control reconstitution and storage, and analyzer alarms. Choose a cause that fits the pattern, test the explanation with a specific check, correct it, and then verify recovery by repeating both levels of fresh control from the same lot in the same way the run would be performed. If the cause remains unknown after reasonable checks, escalate rather than releasing results."
+        },
+        {
+          "heading": "Verification, release, and documentation",
+          "body": "Recovery verification means the originally failed control level and the other levels are back within acceptable limits under the documented rule set, with no unexplained flags, and the instrument is stable across the required repeat. Release held specimens only after the local procedure's release criteria are met, including a documented review of whether any results were already released. The record should show the failed QC result, the rule triggered, the containment actions, the investigation steps, the identified or suspected cause, the corrective action, the recovery controls, the person who authorized release, and the time. Document facts and decisions, not just a final 'passed' status."
+        },
+        {
+          "heading": "Human factors and escalation",
+          "body": "QC failures often involve system conditions rather than a single careless act: unfinished maintenance, a reagent change close to a run, a rushed control thaw, or a shift handover that omits a known analyzer problem. Escalate to the supervisor or laboratory director when the cause is unknown, patient results may already have been released, a critical result is involved, multiple analytes fail across levels, or the instrument cannot be restored to a verified state. An urgent clinical request is a reason to communicate the delay transparently, not a reason to lower the release standard."
+        }
+      ],
+      "key_points": [
+        "A QC rejection rule places the analytical run under hold until an authorized investigation and recovery are documented.",
+        "Repeating a failed control until it passes, without identifying and correcting a cause, is not a valid recovery strategy.",
+        "Recovery is verified with fresh controls at all required levels under the same conditions as patient testing.",
+        "Urgent clinical need is managed through transparent communication and escalation, not by bypassing QC."
+      ],
+      "red_flags": [
+        "Patient results released from a run with an unresolved QC rejection",
+        "Selective repeat of only the failing control level with no investigation",
+        "Unknown cause, multiple failed analytes, or evidence that results were already reported"
+      ],
+      "troubleshooting": [
+        {
+          "problem": "One control level is outside the rejection limit in an otherwise stable run",
+          "checks": [
+            "Confirm the control level, lot, expiry, reconstitution/storage and placement on the analyzer",
+            "Review recent QC history for a shift, trend, or recent calibration/maintenance event",
+            "Inspect reagent volume, bubbles, clots and analyzer alarms"
+          ],
+          "escalate_if": "The cause cannot be identified and corrected, or any patient result from the run may already have been released."
+        },
+        {
+          "problem": "A control passes on repeat but the original failure has no explanation",
+          "checks": [
+            "Do not treat the repeat alone as evidence that the first run was valid",
+            "Re-check control handling, analyzer status and all levels in the run",
+            "Review whether a lot change, maintenance or environmental change coincided with the failure"
+          ],
+          "escalate_if": "There is no defensible explanation for the failure or the repeat result is inconsistent with the prior pattern."
+        }
+      ],
+      "common_errors": [
+        "Repeating only the failed control and proceeding once it passes",
+        "Releasing urgent specimens because the clinical need feels more important than the QC hold",
+        "Recording 'QC repeated, acceptable' without documenting containment, root cause or authorization"
+      ],
+      "teaching_case": {
+        "prompt": "Synthetic teaching case: An urgent CBC is waiting. The low-level CBC control shows a white-cell result more than 3 standard deviations above its mean; the normal-level control is within limits. The analyzer shows no alarm. What should happen next?",
+        "analysis": "The low-level result triggers a rejection rule and the run must be held. Check the control handling and analyzer conditions, review recent maintenance and QC history, and inspect both levels. If a cause is found and corrected, repeat both levels and verify recovery. If no cause is found, escalate. The urgent specimen is not released from the rejected run. The requester is informed of the delay without reporting an unverified result.",
+        "lessons": [
+          "A single rejection-rule failure is enough to stop release from that run.",
+          "A normal second level does not cancel a rejection triggered by the first level.",
+          "Urgent requests change the communication priority, not the QC release criteria."
+        ]
+      },
+      "citations": [
+        {
+          "title": "Westgard Rules and Multirule Quality Control",
+          "publisher": "Westgard QC",
+          "url": "https://www.westgard.com/westgard-rules.htm",
+          "accessed": "2026-12-28",
+          "supports": "Definitions and interpretation of common Westgard-style control rules, including 1-3s, 2-2s and 1-2s."
+        },
+        {
+          "title": "Laboratory Quality Management System: Handbook",
+          "publisher": "World Health Organization",
+          "url": "https://www.who.int/publications/i/item/9789241548274",
+          "accessed": "2026-12-28",
+          "supports": "General quality-management principles for identifying nonconformities, corrective action, and documented improvement in laboratories."
+        },
+        {
+          "title": "Good Laboratory Practice: Quality Control",
+          "publisher": "World Health Organization",
+          "url": "https://www.who.int/publications/i/item/9789241547550",
+          "accessed": "2026-12-28",
+          "supports": "Training-level principles for internal quality control, control materials, and action when quality-control results are unacceptable."
+        }
+      ],
+      "tags": ["quality control", "Westgard", "1-3s", "corrective action", "root cause", "hold", "documentation", "escalation"],
+      "version": "1.0.0",
+      "updated": "2026-12-28",
+      "review_status": "educator-review-required",
+      "disclaimer": "Educational training summary. Not a clinical protocol, accredited standard, or substitute for the local laboratory's validated procedures and qualified review."
+    }
+  ]
+}

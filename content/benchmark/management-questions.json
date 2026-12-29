@@ -1,0 +1,462 @@
+{
+  "version": "1.0",
+  "questions": [
+    {
+      "id": "q-mgmt-001",
+      "discipline": "Laboratory Management, Documentation, Ethics & Biosafety",
+      "type": "mcq",
+      "difficulty": "foundational",
+      "question": "Which statement best describes the laboratory director's accountability for quality?",
+      "options": [
+        "Accountability can be fully delegated to the quality manager once a quality manual is written.",
+        "The director is accountable for the quality and safety of the service, even when responsibilities are delegated.",
+        "The director is accountable only for financial performance.",
+        "The director's responsibility ends once staff have completed competency assessment."
+      ],
+      "answerIndex": 1,
+      "explanation": "The laboratory director remains accountable for the quality and safety of the service, even though many duties are delegated. Leadership sets the quality policy, provides resources and uses management review to act on quality data. Accountability for the quality system cannot be delegated away.",
+      "sourceUrls": [
+        "https://www.who.int/publications/i/item/9789241548274",
+        "https://www.cdc.gov/clia/index.html"
+      ],
+      "docIds": ["mgmt-leadership-staffing-competency"],
+      "tags": ["recall", "leadership", "accountability", "quality management"],
+      "verified": true,
+      "verificationNote": "Checked against WHO LQMS guidance on organisation and leadership and the CDC CLIA overview of federal laboratory standards; aligned with mgmt-leadership-staffing-competency section 1."
+    },
+    {
+      "id": "q-mgmt-002",
+      "discipline": "Laboratory Management, Documentation, Ethics & Biosafety",
+      "type": "mcq",
+      "difficulty": "foundational",
+      "question": "Which evidence best supports a conclusion that a testing scientist is competent to perform a new assay independently?",
+      "options": [
+        "A signed annual competency form with no observation record.",
+        "Direct observation of testing, review of QC/PT and records, problem-solving discussion, and documented sign-off by a qualified assessor.",
+        "A certificate from a vendor webinar.",
+        "Verbal confirmation from a colleague who has watched once."
+      ],
+      "answerIndex": 1,
+      "explanation": "Competency is demonstrated by evidence, not a signature alone. It should include direct observation, review of records and QC/PT performance, problem-solving and communication, and safety practices, documented by a qualified assessor. A webinar certificate or informal verbal confirmation from a colleague does not establish competence.",
+      "sourceUrls": [
+        "https://www.who.int/publications/i/item/9789241548274",
+        "https://qsep.cms.gov/data/128/CLIABasicAccessible.pdf"
+      ],
+      "docIds": ["mgmt-leadership-staffing-competency"],
+      "tags": ["QA", "competency", "assessment", "personnel"],
+      "verified": true,
+      "verificationNote": "Checked against WHO LQMS personnel and competency guidance and CMS CLIA Appendix C personnel requirements; aligned with mgmt-leadership-staffing-competency section 3."
+    },
+    {
+      "id": "q-mgmt-003",
+      "discipline": "Laboratory Management, Documentation, Ethics & Biosafety",
+      "type": "mcq",
+      "difficulty": "intermediate",
+      "question": "A newly appointed scientist has completed training but has not yet demonstrated competence in two tasks. What is the most appropriate action?",
+      "options": [
+        "Restrict independent work for those tasks and provide structured supervised practice with reassessment.",
+        "Allow independent work because the training checklist is complete.",
+        "Assign only night shifts so that less supervision is needed.",
+        "Sign off competency now and review it in one year."
+      ],
+      "answerIndex": 0,
+      "explanation": "Training completion is not the same as demonstrated competence. Until competence is verified, the scientist should not perform those tasks independently; a structured remediation plan with supervised practice and reassessment is appropriate. Signing off competence without evidence, or using night shifts as a workaround for supervision, creates patient-safety risk.",
+      "sourceUrls": [
+        "https://www.who.int/publications/i/item/9789241548274",
+        "https://qsep.cms.gov/data/128/CLIABasicAccessible.pdf"
+      ],
+      "docIds": ["mgmt-leadership-staffing-competency"],
+      "tags": ["troubleshooting", "competency", "training", "supervision", "safety"],
+      "verified": true,
+      "verificationNote": "Checked against WHO LQMS guidance on training and competency and CMS CLIA personnel requirements; aligned with mgmt-leadership-staffing-competency section 3 and troubleshooting."
+    },
+    {
+      "id": "q-mgmt-004",
+      "discipline": "Laboratory Management, Documentation, Ethics & Biosafety",
+      "type": "mcq",
+      "difficulty": "intermediate",
+      "question": "A laboratory is chronically understaffed, with overtime and quality tasks being skipped. Which response is most appropriate?",
+      "options": [
+        "Continue as is; quality indicators can be reviewed later.",
+        "Reduce QC frequency to save time.",
+        "Ask staff to work faster and skip non-essential documentation.",
+        "Escalate with workload and quality data, implement interim controls, and consider limiting services if safe staffing cannot be maintained."
+      ],
+      "answerIndex": 3,
+      "explanation": "Chronic understaffing is a patient-safety risk, not just a staffing inconvenience. The manager should quantify the impact using workload, overtime, error, QC and turnaround data, escalate to leadership, put interim controls in place and consider limiting services if safe staffing cannot be maintained. Reducing QC or documentation lowers the safety standard.",
+      "sourceUrls": [
+        "https://www.who.int/publications/i/item/9789241548274",
+        "https://qsep.cms.gov/data/128/CLIABasicAccessible.pdf"
+      ],
+      "docIds": ["mgmt-leadership-staffing-competency"],
+      "tags": ["QA", "safety", "staffing", "workload", "escalation"],
+      "verified": true,
+      "verificationNote": "Checked against WHO LQMS guidance on personnel and resources and CMS CLIA personnel/survey guidance; aligned with mgmt-leadership-staffing-competency section 2 and troubleshooting."
+    },
+    {
+      "id": "q-mgmt-005",
+      "discipline": "Laboratory Management, Documentation, Ethics & Biosafety",
+      "type": "mcq",
+      "difficulty": "foundational",
+      "question": "Which statement best reflects good practice for reference intervals on a laboratory report?",
+      "options": [
+        "Reference intervals and interpretive thresholds should be method-, population- and laboratory-specific and verified or established locally.",
+        "Reference intervals are universal for a given analyte and can be copied from any laboratory.",
+        "Reference intervals apply only to research testing.",
+        "A single adult interval is sufficient for all ages and clinical contexts."
+      ],
+      "answerIndex": 0,
+      "explanation": "Reference intervals and interpretive thresholds depend on the method, reference population and preanalytical/analytical conditions, so they should be verified or established for the local laboratory rather than copied from another method or laboratory. Age, sex and clinical context may require different intervals.",
+      "sourceUrls": [
+        "https://qsep.cms.gov/data/128/CLIABasicAccessible.pdf",
+        "https://www.who.int/publications/i/item/9789241548274"
+      ],
+      "docIds": ["mgmt-documentation-records"],
+      "tags": ["recall", "reference intervals", "report content", "documentation"],
+      "verified": true,
+      "verificationNote": "Checked against CMS CLIA Appendix C report requirements and WHO LQMS records/reporting guidance, plus the method-specific reference interval principle in the mapped doc; aligned with mgmt-documentation-records section 2."
+    },
+    {
+      "id": "q-mgmt-006",
+      "discipline": "Laboratory Management, Documentation, Ethics & Biosafety",
+      "type": "mcq",
+      "difficulty": "intermediate",
+      "question": "A critical potassium result is phoned to the ward. Which documentation best meets good practice?",
+      "options": [
+        "A note in the shift diary saying 'called ward'.",
+        "No documentation is needed if read-back occurred.",
+        "Record the result, recipient, time of call, read-back and caller, and keep the report traceable; if the report is later corrected, issue an amended report and notify when care may be affected.",
+        "Write the time only on the analyser printout and discard it after use."
+      ],
+      "answerIndex": 2,
+      "explanation": "Critical-result communication should be documented with the result, the recipient, the time, read-back and the person who made the call. The final report must remain traceable; if a result is corrected after release, an amended report should preserve the original and the clinician should be notified when care may be affected.",
+      "sourceUrls": [
+        "https://www.who.int/publications/i/item/9789241548274",
+        "https://qsep.cms.gov/data/128/CLIABasicAccessible.pdf"
+      ],
+      "docIds": ["mgmt-documentation-records"],
+      "tags": ["QA", "safety", "critical results", "documentation", "amendments"],
+      "verified": true,
+      "verificationNote": "Checked against WHO LQMS records/reporting guidance and CMS CLIA Appendix C interpretive guidance on test reports and critical results; aligned with mgmt-documentation-records section 2."
+    },
+    {
+      "id": "q-mgmt-007",
+      "discipline": "Laboratory Management, Documentation, Ethics & Biosafety",
+      "type": "mcq",
+      "difficulty": "intermediate",
+      "question": "An add-on test is performed after a final report has been released, and the result is abnormal. What should the laboratory do?",
+      "options": [
+        "File the result silently as a separate entry.",
+        "Issue an amended report including the add-on result, retain the original, and notify the clinician if care may be affected.",
+        "Delete the original report and replace it.",
+        "Wait until the next outpatient visit to mention it."
+      ],
+      "answerIndex": 1,
+      "explanation": "An add-on result is reportable and must be communicated, not silently filed. Issue an amended report that includes the new result, retains the original report and explains the addition; notify the clinician if the delay or result could affect care. Deleting the original or waiting for a later visit breaks traceability and safe communication.",
+      "sourceUrls": [
+        "https://qsep.cms.gov/data/128/CLIABasicAccessible.pdf",
+        "https://www.who.int/publications/i/item/9789241548274"
+      ],
+      "docIds": ["mgmt-documentation-records"],
+      "tags": ["troubleshooting", "QA", "add-on testing", "amended report", "report integrity"],
+      "verified": true,
+      "verificationNote": "Checked against CMS CLIA Appendix C report requirements and WHO LQMS records guidance; aligned with mgmt-documentation-records section 2 and the teaching case."
+    },
+    {
+      "id": "q-mgmt-008",
+      "discipline": "Laboratory Management, Documentation, Ethics & Biosafety",
+      "type": "mcq",
+      "difficulty": "foundational",
+      "question": "Which practice best supports data integrity in an electronic laboratory record?",
+      "options": [
+        "Sharing one login so any staff member can enter results quickly.",
+        "Backdating entries to the time the specimen was collected.",
+        "Deleting erroneous results once they have been corrected.",
+        "Unique user accounts, an enabled audit trail, and corrections recorded rather than overwriting the original."
+      ],
+      "answerIndex": 3,
+      "explanation": "Electronic records should be attributable, with unique user accounts, access controls, an enabled audit trail and backup. Corrections should be recorded with the original preserved, never achieved by overwriting or deleting. Shared logins, backdating and deletion undermine traceability and accountability.",
+      "sourceUrls": [
+        "https://www.who.int/publications/i/item/9789241548274",
+        "https://qsep.cms.gov/data/128/CLIABasicAccessible.pdf"
+      ],
+      "docIds": ["mgmt-documentation-records"],
+      "tags": ["QA", "data integrity", "electronic records", "audit trail", "documentation"],
+      "verified": true,
+      "verificationNote": "Checked against WHO LQMS records guidance and CMS CLIA Appendix C record/audit-trail expectations; aligned with mgmt-documentation-records section 3."
+    },
+    {
+      "id": "q-mgmt-009",
+      "discipline": "Laboratory Management, Documentation, Ethics & Biosafety",
+      "type": "mcq",
+      "difficulty": "advanced",
+      "question": "Which practice is most consistent with laboratory billing compliance?",
+      "options": [
+        "Bill for tests that were ordered but not performed if the order is documented.",
+        "Use the highest-paying code for a panel regardless of the components performed.",
+        "Bill only for tests that were ordered, performed and verified, with coding and documentation that reflect what was done, and monitor through compliance auditing.",
+        "Add extra tests to the claim to increase reimbursement when a reflex test could have been considered."
+      ],
+      "answerIndex": 2,
+      "explanation": "Billing should match the order and the testing actually performed and verified, with accurate coding and supporting documentation. The HHS OIG's general compliance programme guidance describes elements such as leadership oversight, written policies, training, monitoring and auditing, and a route for reporting concerns; laboratories should correct problems when found.",
+      "sourceUrls": [
+        "https://oig.hhs.gov/documents/compliance-guidance/1135/HHS-OIG-GCPG-2023.pdf",
+        "https://qsep.cms.gov/data/128/CLIABasicAccessible.pdf"
+      ],
+      "docIds": ["mgmt-documentation-records"],
+      "tags": ["QA", "compliance", "billing", "documentation", "audit"],
+      "verified": true,
+      "verificationNote": "Checked against the HHS OIG General Compliance Program Guidance (compliance programme elements and laboratory risk areas) and CMS CLIA Appendix C documentation requirements; aligned with mgmt-documentation-records section 4."
+    },
+    {
+      "id": "q-mgmt-010",
+      "discipline": "Laboratory Management, Documentation, Ethics & Biosafety",
+      "type": "mcq",
+      "difficulty": "foundational",
+      "question": "Which statement about the Genetic Information Nondiscrimination Act (GINA) is correct?",
+      "options": [
+        "GINA prohibits genetic discrimination in health insurance and employment, but does not cover life, disability or long-term care insurance, and has exceptions including the military.",
+        "GINA prohibits insurers from using any health information, including non-genetic conditions.",
+        "GINA covers all insurance types and all employers without exception.",
+        "GINA requires patients to share genetic results with relatives."
+      ],
+      "answerIndex": 0,
+      "explanation": "GINA's Title I restricts health insurers from using genetic information in eligibility, coverage, underwriting or premium decisions, and Title II restricts employers from using it in employment decisions or requesting it. GINA does not cover life, disability or long-term care insurance, and there are exceptions, including the military; state laws may add protections.",
+      "sourceUrls": [
+        "https://www.genome.gov/about-genomics/policy-issues/Genetic-Discrimination"
+      ],
+      "docIds": ["mgmt-informed-consent-genetic-privacy"],
+      "tags": ["recall", "genetic privacy", "GINA", "discrimination", "ethics"],
+      "verified": true,
+      "verificationNote": "Checked against the NHGRI Genetic Discrimination page describing GINA Title I and Title II protections and their limits; aligned with mgmt-informed-consent-genetic-privacy section 3."
+    },
+    {
+      "id": "q-mgmt-011",
+      "discipline": "Laboratory Management, Documentation, Ethics & Biosafety",
+      "type": "mcq",
+      "difficulty": "intermediate",
+      "question": "In a clinical exome test with a documented secondary-findings preference, which result should be returned as a secondary finding under the ACMG SF v3.2 approach?",
+      "options": [
+        "Any variant of uncertain significance in a cancer gene.",
+        "A benign variant in a cardiovascular gene.",
+        "A pathogenic variant in an actionable gene on the defined secondary-findings list.",
+        "A variant in a gene outside the list if the patient requests it during the visit."
+      ],
+      "answerIndex": 2,
+      "explanation": "Under ACMG SF v3.2, secondary findings are returned from a defined minimum list of actionable gene-phenotype pairs, and only pathogenic or likely pathogenic variants are reported (with a small number of specified exceptions). VUS are not returned as secondary findings, and genes outside the list are not added on request.",
+      "sourceUrls": [
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC10524344/",
+        "https://pubmed.ncbi.nlm.nih.gov/23970068/"
+      ],
+      "docIds": ["mgmt-informed-consent-genetic-privacy"],
+      "tags": ["interpretation", "secondary findings", "ACMG SF v3.2", "consent", "reporting"],
+      "verified": true,
+      "verificationNote": "Checked against the ACMG SF v3.2 policy statement (minimum list, P/LP reporting, VUS exclusion) and the ACMG consent statement; aligned with mgmt-informed-consent-genetic-privacy section 2."
+    },
+    {
+      "id": "q-mgmt-012",
+      "discipline": "Laboratory Management, Documentation, Ethics & Biosafety",
+      "type": "mcq",
+      "difficulty": "intermediate",
+      "question": "Which content is most important to include in informed consent for clinical genome sequencing?",
+      "options": [
+        "Only the cost and the laboratory's address.",
+        "A guarantee that no uncertain or incidental findings will occur.",
+        "Scope and limits of testing, possible uncertain and secondary findings, implications for relatives, data storage and use, and the right to decline.",
+        "Instructions to share results with all relatives and employers."
+      ],
+      "answerIndex": 2,
+      "explanation": "Consent for genome or exome sequencing should cover the purpose and scope of testing, its benefits, risks and limitations, the possibility of uncertain and secondary findings, implications for relatives, data storage and use, costs and alternatives, and the right to decline or withdraw. It cannot guarantee that uncertain or incidental findings will not occur, and it does not require sharing results with relatives or employers.",
+      "sourceUrls": [
+        "https://pubmed.ncbi.nlm.nih.gov/23970068/",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC10524344/"
+      ],
+      "docIds": ["mgmt-informed-consent-genetic-privacy"],
+      "tags": ["interpretation", "informed consent", "genome sequencing", "ethics", "secondary findings"],
+      "verified": true,
+      "verificationNote": "Checked against the ACMG points-to-consider statement for informed consent in genome/exome sequencing and ACMG SF v3.2; aligned with mgmt-informed-consent-genetic-privacy section 1."
+    },
+    {
+      "id": "q-mgmt-013",
+      "discipline": "Laboratory Management, Documentation, Ethics & Biosafety",
+      "type": "mcq",
+      "difficulty": "advanced",
+      "question": "An adult patient's relative asks the laboratory to disclose and interpret the patient's genetic result. What is the most appropriate response?",
+      "options": [
+        "Disclose the result because relatives share genetic information.",
+        "Disclose only the variant name but not the interpretation.",
+        "Tell the relative to access the patient's record without further steps.",
+        "Do not disclose without an appropriate consent or legal basis; refer the relative to the patient, ordering clinician or genetic counselling and follow institutional policy."
+      ],
+      "answerIndex": 3,
+      "explanation": "Genetic information is confidential and may also affect relatives, but sharing it requires an appropriate consent or legal basis. The laboratory should not disclose or informally interpret the proband's result for a relative; the request should be handled through institutional policy, the patient and the genetics service or genetic counselling.",
+      "sourceUrls": [
+        "https://www.genome.gov/about-genomics/policy-issues/Genetic-Discrimination",
+        "https://pubmed.ncbi.nlm.nih.gov/23970068/"
+      ],
+      "docIds": ["mgmt-informed-consent-genetic-privacy"],
+      "tags": ["interpretation", "ethics", "privacy", "genetic information", "disclosure", "consent"],
+      "verified": true,
+      "verificationNote": "Checked against NHGRI GINA/privacy context and the ACMG informed consent statement on family implications; aligned with mgmt-informed-consent-genetic-privacy section 5 and troubleshooting."
+    },
+    {
+      "id": "q-mgmt-014",
+      "discipline": "Laboratory Management, Documentation, Ethics & Biosafety",
+      "type": "mcq",
+      "difficulty": "foundational",
+      "question": "Which statement best reflects current biosafety principles?",
+      "options": [
+        "Biosafety level is determined solely by the organism's name.",
+        "Personal protective equipment is the primary control for all hazards.",
+        "All clinical specimens can be handled at BSL-1.",
+        "Biosafety combines practices, safety equipment and facility design selected through protocol-specific risk assessment."
+      ],
+      "answerIndex": 3,
+      "explanation": "Biosafety is based on a risk assessment of the agent, the procedure, the concentration and volume, the route of exposure and the setting. Biosafety levels combine practices, safety equipment and facility design, with higher levels building on lower ones. PPE is important but is not the only or always the primary barrier, and routine clinical specimens generally require standard precautions and BSL-2 practices rather than BSL-1.",
+      "sourceUrls": [
+        "https://www.who.int/publications/i/item/9789240011311",
+        "https://www.cdc.gov/labs/bmbl/"
+      ],
+      "docIds": ["mgmt-biosafety-risk-assessment"],
+      "tags": ["recall", "biosafety", "risk assessment", "biosafety levels", "containment"],
+      "verified": true,
+      "verificationNote": "Checked against WHO Laboratory biosafety manual 4th edition (risk- and evidence-based approach) and the CDC/NIH BMBL 6th edition (protocol-driven risk assessment, biosafety levels); aligned with mgmt-biosafety-risk-assessment sections 1 and 2."
+    },
+    {
+      "id": "q-mgmt-015",
+      "discipline": "Laboratory Management, Documentation, Ethics & Biosafety",
+      "type": "mcq",
+      "difficulty": "intermediate",
+      "question": "A trainee plans to culture a respiratory specimen from a patient with suspected tuberculosis on an open bench because the biosafety cabinet is busy. What should happen?",
+      "options": [
+        "Proceed on the open bench; sputum is low risk.",
+        "Proceed if the trainee wears gloves and a lab coat.",
+        "Stop and escalate to the biosafety officer or laboratory director; complete a protocol-specific risk assessment and use appropriate containment or refer the work.",
+        "Open the window and proceed."
+      ],
+      "answerIndex": 2,
+      "explanation": "The work involves an agent that may be transmitted by the airborne route, and processing may generate aerosols. A protocol-specific risk assessment should determine the containment and practices before work begins, which may require a biological safety cabinet, specific precautions or referral to a suitably equipped laboratory. The trainee should not proceed on the open bench, and PPE alone does not address aerosol risk.",
+      "sourceUrls": [
+        "https://www.cdc.gov/labs/bmbl/",
+        "https://www.who.int/publications/i/item/9789240011311"
+      ],
+      "docIds": ["mgmt-biosafety-risk-assessment"],
+      "tags": ["safety", "biosafety", "risk assessment", "aerosol", "tuberculosis", "escalation"],
+      "verified": true,
+      "verificationNote": "Checked against BMBL 6th edition (protocol-driven risk assessment, containment) and WHO Laboratory biosafety manual 4th edition; aligned with mgmt-biosafety-risk-assessment section 3 and the teaching case."
+    },
+    {
+      "id": "q-mgmt-016",
+      "discipline": "Laboratory Management, Documentation, Ethics & Biosafety",
+      "type": "mcq",
+      "difficulty": "intermediate",
+      "question": "A staff member sustains a needlestick while processing a specimen. Which sequence is most appropriate?",
+      "options": [
+        "Finish the batch, then mention it at the end of the shift.",
+        "Stop work, provide first aid, report the exposure and seek occupational health assessment; preserve relevant information and review the incident for system causes.",
+        "Clean the area and take no further action if there is no visible blood.",
+        "Discard the needle and wait for symptoms to develop."
+      ],
+      "answerIndex": 1,
+      "explanation": "A potential exposure should be managed immediately: stop work, provide first aid, report the exposure and seek occupational health assessment, with the source and circumstances documented. The incident should also be reviewed for system causes and reported under local procedures. Delaying, ignoring or waiting for symptoms is unsafe.",
+      "sourceUrls": [
+        "https://www.who.int/publications/i/item/9789240011311",
+        "https://www.who.int/publications/i/item/9789241548274"
+      ],
+      "docIds": ["mgmt-biosafety-risk-assessment"],
+      "tags": ["safety", "troubleshooting", "exposure", "sharps", "occupational health", "incident reporting"],
+      "verified": true,
+      "verificationNote": "Checked against WHO biosafety and WHO LQMS safety/incident guidance; aligned with mgmt-biosafety-risk-assessment section 4 and troubleshooting."
+    },
+    {
+      "id": "q-mgmt-017",
+      "discipline": "Laboratory Management, Documentation, Ethics & Biosafety",
+      "type": "mcq",
+      "difficulty": "foundational",
+      "question": "Which principle is most consistent with the hierarchy of controls for laboratory chemical hazards?",
+      "options": [
+        "Elimination or substitution and engineering controls are preferred before relying primarily on personal protective equipment.",
+        "Personal protective equipment should always be the first and only control.",
+        "Administrative controls are always more effective than ventilation.",
+        "Chemical hazards are adequately controlled by smell and experience."
+      ],
+      "answerIndex": 0,
+      "explanation": "The hierarchy of controls places elimination and substitution first, then engineering controls such as fume hoods and ventilation, followed by administrative controls and finally personal protective equipment. PPE is a layer of protection, not the primary strategy, and odour is not a reliable indicator of hazard.",
+      "sourceUrls": [
+        "https://www.law.cornell.edu/cfr/text/29/1910.1450",
+        "https://www.who.int/publications/i/item/9789241548274"
+      ],
+      "docIds": ["mgmt-chemical-electrical-fire-safety"],
+      "tags": ["recall", "chemical safety", "hierarchy of controls", "engineering controls", "PPE"],
+      "verified": true,
+      "verificationNote": "Checked against OSHA 29 CFR 1910.1450 requirements for a Chemical Hygiene Plan, engineering controls and training, and WHO LQMS safety context; aligned with mgmt-chemical-electrical-fire-safety section 1."
+    },
+    {
+      "id": "q-mgmt-018",
+      "discipline": "Laboratory Management, Documentation, Ethics & Biosafety",
+      "type": "mcq",
+      "difficulty": "intermediate",
+      "question": "A laboratory power strip has several analysers daisy-chained to it, and one cord's insulation is cracked. What is the most appropriate action?",
+      "options": [
+        "Wrap the cord with tape and continue use.",
+        "Move the strip under a bench where it is less visible.",
+        "Keep using it until the next scheduled maintenance.",
+        "Remove the damaged equipment from service and have the electrical setup assessed by authorised facilities staff; do not rely on daisy-chained leads."
+      ],
+      "answerIndex": 3,
+      "explanation": "Damaged cords and overloaded or daisy-chained outlets are electrical hazards. Equipment with cracked insulation should be removed from service and repaired by authorised staff, and the electrical load should be assessed by facilities. Taping a cord, hiding the strip or deferring maintenance does not make it safe.",
+      "sourceUrls": [
+        "https://www.law.cornell.edu/cfr/text/29/1910.303"
+      ],
+      "docIds": ["mgmt-chemical-electrical-fire-safety"],
+      "tags": ["safety", "electrical safety", "equipment", "facilities", "hazard reporting"],
+      "verified": true,
+      "verificationNote": "Checked against OSHA 29 CFR 1910.303 requirements for safe electrical equipment, damaged parts and safe installation/use; aligned with mgmt-chemical-electrical-fire-safety section 2."
+    },
+    {
+      "id": "q-mgmt-019",
+      "discipline": "Laboratory Management, Documentation, Ethics & Biosafety",
+      "type": "mcq",
+      "difficulty": "intermediate",
+      "question": "Which statement about portable fire extinguishers in the laboratory is correct?",
+      "options": [
+        "Extinguishers should be inspected monthly, maintained annually, matched to the classes of fire anticipated, and staff trained in their general use and the hazards of incipient-stage fire fighting.",
+        "Extinguishers only need inspection after a fire.",
+        "Water extinguishers are appropriate for all electrical fires.",
+        "Staff should fight any fire, regardless of size, before evacuating."
+      ],
+      "answerIndex": 0,
+      "explanation": "Portable extinguishers must be accessible and appropriate for the anticipated fire classes, inspected monthly with an annual maintenance check, and supported by staff training in their general principles and the hazards of incipient-stage fire fighting. Staff should not attempt to fight anything beyond an incipient fire, and water is not appropriate for electrical fires.",
+      "sourceUrls": [
+        "https://www.law.cornell.edu/cfr/text/29/1910.157"
+      ],
+      "docIds": ["mgmt-chemical-electrical-fire-safety"],
+      "tags": ["recall", "safety", "fire safety", "fire extinguishers", "emergency preparedness"],
+      "verified": true,
+      "verificationNote": "Checked against OSHA 29 CFR 1910.157 requirements for placement, monthly inspection, annual maintenance, fire classes and training; aligned with mgmt-chemical-electrical-fire-safety section 3."
+    },
+    {
+      "id": "q-mgmt-020",
+      "discipline": "Laboratory Management, Documentation, Ethics & Biosafety",
+      "type": "mcq",
+      "difficulty": "advanced",
+      "question": "A near-miss mislabelled specimen is reported and caught at accessioning. Which response best demonstrates just culture and learning?",
+      "options": [
+        "Discipline the collector to deter future errors.",
+        "Investigate system conditions such as batching, interruptions and label printing; fix the workflow; give feedback to the reporter; and monitor a quality indicator, recognising near misses as valuable learning signals.",
+        "Close the report without action because no patient was harmed.",
+        "Restrict reporting to events that cause patient harm."
+      ],
+      "answerIndex": 1,
+      "explanation": "Just culture distinguishes human error, at-risk behaviour and reckless behaviour and responds to the behaviour rather than the outcome. A near miss in a workflow that invites error deserves a system investigation, feedback to the reporter and monitoring of the fix. Punishing the collector, closing without action or restricting reporting to harmful events would suppress the information the laboratory needs.",
+      "sourceUrls": [
+        "https://psnet.ahrq.gov/primer/culture-safety",
+        "https://www.who.int/publications/i/item/9789240010338"
+      ],
+      "docIds": ["mgmt-incident-reporting-just-culture"],
+      "tags": ["QA", "safety", "just culture", "incident reporting", "near miss", "systems thinking"],
+      "verified": true,
+      "verificationNote": "Checked against AHRQ PSNet Culture of Safety (just culture, human error/at-risk/reckless behaviour) and WHO patient safety incident reporting guidance; aligned with mgmt-incident-reporting-just-culture sections 2 and 3 and the teaching case."
+    }
+  ]
+}

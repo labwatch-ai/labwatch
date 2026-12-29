@@ -1,0 +1,596 @@
+{
+  "version": "1.0",
+  "questions": [
+    {
+      "id": "q-micro-001",
+      "discipline": "Microbiology & Parasitology",
+      "type": "mcq",
+      "difficulty": "foundational",
+      "question": "In an adult with suspected bloodstream infection, which collection practice best supports optimal blood culture yield?",
+      "options": [
+        "Collect a single aerobic bottle from an existing central line, adding an anaerobic bottle only if fever persists.",
+        "Collect at least two sets from separate peripheral venipuncture sites, with adequate volume, before antimicrobials when possible.",
+        "Collect one set from each arm using 5 mL per bottle, because timing matters more than volume.",
+        "Draw both sets through the central line and combine the blood into one aerobic bottle."
+      ],
+      "answerIndex": 1,
+      "explanation": "The correct answer is collecting at least two sets from separate peripheral venipuncture sites with adequate volume before antimicrobials when possible. CDC guidance targets roughly 40-60 mL total for two adult sets, and volume is a major determinant of yield. Single-bottle collection through a central line increases contamination risk and reduces sensitivity, while 5 mL fills are below the recommended volume per set. Combining bottles is invalid because each bottle is a closed culture system.",
+      "sourceUrls": [
+        "https://www.cdc.gov/lab-quality/php/preventing-adult-blood-culture-contamination/collect.html",
+        "https://journals.asm.org/doi/pdf/10.1128/cmr.00087-24"
+      ],
+      "docIds": [
+        "micro-blood-cultures-sepsis"
+      ],
+      "tags": [
+        "blood culture",
+        "collection",
+        "volume",
+        "contamination",
+        "sepsis"
+      ],
+      "verified": true,
+      "verificationNote": "Checked against CDC 'Collect Adult Blood Culture Sets' and the ASM Clinical Microbiology Reviews contamination guideline (accessed 2026-12-28); mapped to micro-blood-cultures-sepsis; aligned with LW-REF-007 two-identifier intake principles."
+    },
+    {
+      "id": "q-micro-002",
+      "discipline": "Microbiology & Parasitology",
+      "type": "mcq",
+      "difficulty": "intermediate",
+      "question": "Synthetic teaching scenario: During an adult blood culture collection, set 1 receives 8 mL in the aerobic bottle and 5 mL in the anaerobic bottle, while set 2 receives 10 mL in each bottle. Which action is most appropriate?",
+      "options": [
+        "Accept the collection as adequate because two sets were obtained.",
+        "Discard the smaller bottles and culture only the two 10 mL bottles.",
+        "Recognize that the total volume is below the 40-60 mL target for two adult sets and arrange an additional adequately filled set per local policy.",
+        "Pour the four bottles together into one larger bottle to reach the target volume."
+      ],
+      "answerIndex": 2,
+      "explanation": "The correct action is to recognize inadequate total volume and arrange an additional adequately filled set. The four bottles contain 8 + 5 + 10 + 10 = 33 mL, below the roughly 40-60 mL target for two adult sets, and underfilling reduces sensitivity. Two sets are not automatically adequate if the volumes are low. Discarding bottles loses culture opportunities, and pooling blood culture bottles is invalid because each is a closed system.",
+      "sourceUrls": [
+        "https://www.cdc.gov/lab-quality/php/preventing-adult-blood-culture-contamination/collect.html"
+      ],
+      "docIds": [
+        "micro-blood-cultures-sepsis"
+      ],
+      "tags": [
+        "blood culture",
+        "volume",
+        "calculation",
+        "underfilling"
+      ],
+      "verified": true,
+      "verificationNote": "Volume arithmetic (33 mL versus 40-60 mL target) checked against CDC adult blood culture collection guidance; mapped to micro-blood-cultures-sepsis."
+    },
+    {
+      "id": "q-micro-003",
+      "discipline": "Microbiology & Parasitology",
+      "type": "mcq",
+      "difficulty": "intermediate",
+      "question": "Synthetic teaching scenario: Of two blood culture sets, a single aerobic bottle grows coagulase-negative staphylococci at 72 hours. The other bottles and a repeat set are negative, and the patient has no intravascular device. Which interpretation is most appropriate?",
+      "options": [
+        "This proves a bloodstream infection and should be reported as confirmed bacteremia.",
+        "The laboratory should discard the report and take no further action.",
+        "The result must be treated as a true pathogen because 72 hours is too long for a contaminant.",
+        "The pattern is most consistent with contamination; report the isolate with collection context and let the clinical team determine significance."
+      ],
+      "answerIndex": 3,
+      "explanation": "The pattern is most consistent with contamination: a single bottle grew typical skin flora after a long time to positivity, without a device and with negative repeat cultures. The laboratory should still report the isolate and collection context rather than silently discarding it, because the clinical team must judge significance. Calling it confirmed bacteremia overstates the evidence, and the claim that a long time to positivity proves a pathogen is incorrect.",
+      "sourceUrls": [
+        "https://www.cdc.gov/lab-quality/php/prevent-adult-blood-culture-contamination/index.html",
+        "https://journals.asm.org/doi/pdf/10.1128/cmr.00087-24"
+      ],
+      "docIds": [
+        "micro-blood-cultures-sepsis"
+      ],
+      "tags": [
+        "blood culture",
+        "contamination",
+        "coagulase-negative staphylococci",
+        "interpretation"
+      ],
+      "verified": true,
+      "verificationNote": "Checked against CDC blood culture contamination resources and the ASM CMR guideline; mapped to micro-blood-cultures-sepsis."
+    },
+    {
+      "id": "q-micro-004",
+      "discipline": "Microbiology & Parasitology",
+      "type": "mcq",
+      "difficulty": "foundational",
+      "question": "Which sequence correctly describes the reagents used in a Gram stain?",
+      "options": [
+        "Crystal violet, then iodine, then alcohol-acetone decolorizer, then safranin or carbol fuchsin",
+        "Safranin, then iodine, then crystal violet, then alcohol-acetone decolorizer",
+        "Crystal violet, then alcohol-acetone decolorizer, then iodine, then safranin",
+        "Iodine, then crystal violet, then safranin, then alcohol-acetone decolorizer"
+      ],
+      "answerIndex": 0,
+      "explanation": "The correct sequence is crystal violet (primary stain), iodine (mordant), alcohol-acetone decolorizer, and safranin or carbol fuchsin (counterstain). Reversing the order, as in starting with safranin, would not establish the Gram reaction. Placing iodine after decolorization, or moving decolorization to the end, defeats the mordant step and gives an invalid result.",
+      "sourceUrls": [
+        "https://reach.cdc.gov/sites/default/files/video-transcripts/How%20to%20Perform%20a%20Gram%20Stain.pdf"
+      ],
+      "docIds": [
+        "micro-direct-microscopy-gram-stain"
+      ],
+      "tags": [
+        "Gram stain",
+        "reagents",
+        "principle",
+        "microscopy"
+      ],
+      "verified": true,
+      "verificationNote": "Checked against CDC 'Core Microbiology Skills: How to Perform a Gram Stain'; mapped to micro-direct-microscopy-gram-stain."
+    },
+    {
+      "id": "q-micro-005",
+      "discipline": "Microbiology & Parasitology",
+      "type": "mcq",
+      "difficulty": "intermediate",
+      "question": "A laboratory's Gram stain shows all organisms, including the known Gram-positive control, as pink-red. What is the most likely explanation and best immediate action?",
+      "options": [
+        "Under-decolorization; report the patient organisms as Gram-positive.",
+        "The counterstain is too intense; report the smear as Gram-variable.",
+        "Over-decolorization or another technique error; repeat the stain with a fresh thin smear and verified controls before reporting.",
+        "The culture is old; report all organisms as Gram-negative without repeating the stain."
+      ],
+      "answerIndex": 2,
+      "explanation": "A Gram-positive control that stains Gram-negative points to over-decolorization or another technical failure, so the stain should be repeated with a fresh, thin smear and working controls before any patient result is issued. Under-decolorization would make organisms look more Gram-positive, not less. Excessive counterstaining does not explain loss of crystal violet from the control. Age of culture can cause variable Gram reactions, but it does not justify reporting patient organisms as definitively Gram-negative when the control itself has failed.",
+      "sourceUrls": [
+        "https://reach.cdc.gov/sites/default/files/video-transcripts/How%20to%20Perform%20a%20Gram%20Stain.pdf"
+      ],
+      "docIds": [
+        "micro-direct-microscopy-gram-stain"
+      ],
+      "tags": [
+        "Gram stain",
+        "quality control",
+        "decolorization",
+        "microscopy"
+      ],
+      "verified": true,
+      "verificationNote": "Checked against CDC Gram stain training material; mapped to micro-direct-microscopy-gram-stain."
+    },
+    {
+      "id": "q-micro-006",
+      "discipline": "Microbiology & Parasitology",
+      "type": "mcq",
+      "difficulty": "advanced",
+      "question": "Synthetic teaching scenario: On a thin blood smear, 11 of 200 red cells contain Plasmodium trophozoites; two of those 11 cells contain two parasites each, and three gametocytes are also present. How should parasitemia be calculated and reported?",
+      "options": [
+        "6.5%, counting all parasites including gametocytes",
+        "5.5%, counting each infected red cell once and excluding gametocytes",
+        "7.0%, counting both parasites in each multiply infected cell",
+        "1.5%, excluding multiply infected cells from the count"
+      ],
+      "answerIndex": 1,
+      "explanation": "Parasitemia is 11 infected red cells divided by 200 red cells, or 5.5%. CDC guidance counts red cells containing more than one parasite as a single infected cell and excludes gametocytes from parasitemia, because gametocytes do not cause the clinical symptoms and may persist after treatment. Adding the three gametocytes gives 6.5%, double-counting parasites across multiply infected cells would overstate the burden, and excluding multiply infected cells from the numerator is not how parasitemia is derived.",
+      "sourceUrls": [
+        "https://www.cdc.gov/malaria/hcp/clinical-guidance/evaluation-and-diagnosis.html"
+      ],
+      "docIds": [
+        "micro-direct-microscopy-gram-stain"
+      ],
+      "tags": [
+        "malaria",
+        "parasitemia",
+        "calculation",
+        "blood smear"
+      ],
+      "verified": true,
+      "verificationNote": "Arithmetic and counting rules checked against CDC 'Evaluation and Diagnosis of Malaria' (accessed 2026-12-28); mapped to micro-direct-microscopy-gram-stain."
+    },
+    {
+      "id": "q-micro-007",
+      "discipline": "Microbiology & Parasitology",
+      "type": "mcq",
+      "difficulty": "intermediate",
+      "question": "Synthetic teaching scenario: A febrile patient returning from a malaria-endemic area has a negative malaria rapid diagnostic test and a negative first set of thick and thin smears. Clinical suspicion remains high. What is the most appropriate next step?",
+      "options": [
+        "Document that malaria is excluded and stop further testing.",
+        "Order malaria serology as the preferred test for acute diagnosis.",
+        "Repeat only the rapid diagnostic test and rely on it as the sole confirmation.",
+        "Repeat thick and thin smears at 12-24 hour intervals for up to three sets and discuss urgent molecular or reference testing with the clinical team."
+      ],
+      "answerIndex": 3,
+      "explanation": "When suspicion persists, thick and thin smears should be repeated every 12-24 hours for up to three sets, and molecular testing or reference consultation should be discussed because rapid antigen tests are less sensitive than microscopy and a single negative smear can occur with low parasite density. A single negative rapid test or smear does not exclude malaria. Serology is not recommended for acute diagnosis because antibodies can persist for months to years.",
+      "sourceUrls": [
+        "https://www.cdc.gov/malaria/hcp/clinical-guidance/evaluation-and-diagnosis.html"
+      ],
+      "docIds": [
+        "micro-direct-microscopy-gram-stain"
+      ],
+      "tags": [
+        "malaria",
+        "rapid diagnostic test",
+        "repeat smears",
+        "safety"
+      ],
+      "verified": true,
+      "verificationNote": "Checked against CDC 'Evaluation and Diagnosis of Malaria' (repeat smears, RDT limitations, serology); mapped to micro-direct-microscopy-gram-stain."
+    },
+    {
+      "id": "q-micro-008",
+      "discipline": "Microbiology & Parasitology",
+      "type": "mcq",
+      "difficulty": "foundational",
+      "question": "Which specimen is most appropriate for culture of a suspected deep anaerobic abscess?",
+      "options": [
+        "Aspirated fluid or tissue collected so that air is excluded",
+        "A superficial swab of the wound surface",
+        "A midstream urine specimen",
+        "An expectorated sputum specimen"
+      ],
+      "answerIndex": 0,
+      "explanation": "Deep aspirates or tissue preserve anaerobes while avoiding contamination by surface flora, and air must be excluded during collection and transport. A surface swab samples normal skin flora and exposes organisms to oxygen, so it is a poor substitute for deep material. Urine and expectorated sputum are not representative of a deep abscess and contain commensal flora that obscures the pathogen.",
+      "sourceUrls": [
+        "https://iris.who.int/handle/10665/388085",
+        "https://pubmed.ncbi.nlm.nih.gov/23845951/"
+      ],
+      "docIds": [
+        "micro-specimen-collection-culture-basics"
+      ],
+      "tags": [
+        "anaerobic culture",
+        "specimen collection",
+        "abscess",
+        "transport"
+      ],
+      "verified": true,
+      "verificationNote": "Checked against the WHO bacteriology/mycology SOP toolkit and the IDSA/ASM laboratory utilization guide; mapped to micro-specimen-collection-culture-basics."
+    },
+    {
+      "id": "q-micro-009",
+      "discipline": "Microbiology & Parasitology",
+      "type": "mcq",
+      "difficulty": "intermediate",
+      "question": "Synthetic teaching scenario: A sputum specimen collected after three days of antimicrobial therapy arrives six hours late at room temperature. The Gram stain shows many squamous epithelial cells, few neutrophils, and mixed morphotypes. What is the best laboratory action?",
+      "options": [
+        "Accept the specimen as representative and culture it without comment.",
+        "Discard the specimen without contacting the collector.",
+        "Apply local sputum quality criteria, report the limitation, and request a properly collected or induced specimen while noting the prior therapy.",
+        "Report the smear as showing a definite mixed bacterial infection."
+      ],
+      "answerIndex": 2,
+      "explanation": "Many squamous epithelial cells indicate oropharyngeal contamination, and the transport delay plus recent antimicrobial exposure reduce the likelihood that culture will answer the clinical question. The laboratory should apply local quality criteria, report the limitation, and request a properly collected specimen. Accepting the specimen without comment ignores the quality signal; discarding it without contact is not transparent and forfeits a better specimen; interpreting mixed morphotypes as definite infection overstates the evidence.",
+      "sourceUrls": [
+        "https://iris.who.int/handle/10665/388085",
+        "https://pubmed.ncbi.nlm.nih.gov/23845951/"
+      ],
+      "docIds": [
+        "micro-specimen-collection-culture-basics"
+      ],
+      "tags": [
+        "sputum quality",
+        "preanalytical",
+        "specimen rejection",
+        "communication"
+      ],
+      "verified": true,
+      "verificationNote": "Checked against the WHO SOP toolkit and IDSA/ASM laboratory utilization guidance; mapped to micro-specimen-collection-culture-basics; consistent with LabWatch specimen-quality principles."
+    },
+    {
+      "id": "q-micro-010",
+      "discipline": "Microbiology & Parasitology",
+      "type": "mcq",
+      "difficulty": "foundational",
+      "question": "A clinic asks whether a negative rapid group A streptococcal antigen test rules out streptococcal pharyngitis. Which response is most accurate?",
+      "options": [
+        "Yes; the rapid antigen test is more sensitive than culture, so no further testing is needed.",
+        "No; the rapid antigen test is less sensitive than culture, and local algorithms may advise a throat culture after a negative result in selected patients.",
+        "No; rapid antigen tests have no role in group A streptococcal diagnosis.",
+        "Yes, provided the patient has had symptoms for more than 48 hours."
+      ],
+      "answerIndex": 1,
+      "explanation": "Rapid antigen tests are fast but less sensitive than culture, so a negative result does not exclude group A Streptococcus; CDC notes that a rapid test is generally followed by culture when the result is negative and clinical decisions require it. The statement that rapid antigen testing is more sensitive than culture is incorrect, and rapid tests clearly have a role as a first-line test. Symptom duration does not convert a negative rapid antigen result into a rule-out.",
+      "sourceUrls": [
+        "https://www.cdc.gov/group-a-strep/testing/index.html"
+      ],
+      "docIds": [
+        "micro-aerobic-anaerobic-culture-id"
+      ],
+      "tags": [
+        "group A Streptococcus",
+        "rapid antigen",
+        "throat culture",
+        "interpretation"
+      ],
+      "verified": true,
+      "verificationNote": "Checked against CDC 'Testing for Strep Throat or Scarlet Fever' (accessed 2026-12-28); mapped to micro-aerobic-anaerobic-culture-id."
+    },
+    {
+      "id": "q-micro-011",
+      "discipline": "Microbiology & Parasitology",
+      "type": "mcq",
+      "difficulty": "intermediate",
+      "question": "A MALDI-TOF mass spectrometry run gives a low-confidence identification for a blood isolate, and the result conflicts with the Gram stain and colony morphology. What is the best next step?",
+      "options": [
+        "Report the MALDI-TOF species because the instrument is definitive.",
+        "Discard the isolate and report no identification.",
+        "Ignore the Gram stain and colony morphology because they are less specific than MALDI-TOF.",
+        "Repeat testing from a fresh colony, review morphology and Gram stain, and send the isolate for sequencing or reference identification if the discrepancy persists."
+      ],
+      "answerIndex": 3,
+      "explanation": "MALDI-TOF accuracy depends on spectrum quality and database coverage, so low-confidence scores and discordance with morphology or Gram stain require confirmation. Repeating the test from a fresh colony is the first step, with sequencing or reference identification for persistent discrepancies, especially from a sterile site. Reporting the species anyway accepts an unconfirmed result; discarding the isolate loses a potentially important pathogen; and ignoring morphology or Gram stain removes independent evidence that could reveal a misidentification.",
+      "sourceUrls": [
+        "https://iris.who.int/handle/10665/388085"
+      ],
+      "docIds": [
+        "micro-aerobic-anaerobic-culture-id"
+      ],
+      "tags": [
+        "MALDI-TOF",
+        "identification",
+        "discordance",
+        "reference laboratory"
+      ],
+      "verified": true,
+      "verificationNote": "Checked against the WHO SOP toolkit (identification, MALDI-TOF, quality control); mapped to micro-aerobic-anaerobic-culture-id."
+    },
+    {
+      "id": "q-micro-012",
+      "discipline": "Microbiology & Parasitology",
+      "type": "mcq",
+      "difficulty": "intermediate",
+      "question": "Synthetic teaching scenario: A urine culture from a pregnant patient grows mixed flora. The direct Gram stain shows bacteria and many white cells. What is the most appropriate laboratory approach?",
+      "options": [
+        "Review the collection method, colony count, and direct smear; apply local reporting criteria and communicate the positive findings for clinical follow-up, recognizing the higher risk in pregnancy.",
+        "Report 'mixed flora, contaminated' and take no further action because the patient is pregnant.",
+        "Report every organism in the mixture with a full susceptibility panel.",
+        "Ignore the culture because mixed growth is always contamination."
+      ],
+      "answerIndex": 0,
+      "explanation": "Mixed growth can reflect contamination or genuine infection, and pregnancy raises the stakes, so the laboratory should review collection and direct microscopy, apply validated criteria, and communicate findings rather than dismiss them. Treating mixed growth as automatically meaningless risks missing a clinically important infection, while reporting every organism with a full susceptibility panel over-reports commensal flora and encourages unnecessary broad testing. The laboratory supports clinical follow-up; it does not decide treatment.",
+      "sourceUrls": [
+        "https://iris.who.int/handle/10665/388085"
+      ],
+      "docIds": [
+        "micro-aerobic-anaerobic-culture-id"
+      ],
+      "tags": [
+        "urine culture",
+        "mixed growth",
+        "pregnancy",
+        "reporting"
+      ],
+      "verified": true,
+      "verificationNote": "Checked against the WHO SOP toolkit (urine culture, reporting, quality); mapped to micro-aerobic-anaerobic-culture-id."
+    },
+    {
+      "id": "q-micro-013",
+      "discipline": "Microbiology & Parasitology",
+      "type": "mcq",
+      "difficulty": "foundational",
+      "question": "A laboratory switches its susceptibility interpretation from one standards body's breakpoints to another's without updating comments, validation, or clinician communication. What is the main risk?",
+      "options": [
+        "There is no risk because breakpoints are harmonized worldwide.",
+        "The only effect is a change in quality-control frequency.",
+        "The same MIC or zone diameter may be interpreted differently, changing reported categories; interpretation rules, validation, and reporting must be updated and the standard documented.",
+        "Breakpoints only matter for antifungal testing."
+      ],
+      "answerIndex": 2,
+      "explanation": "Breakpoints differ between standards and are revised over time, so the same measurement can move between susceptible, intermediate or susceptible-increased-exposure, and resistant categories. Changing standards therefore requires updating interpretation tables, validating the analyzer and LIS, communicating with clinicians, and stating which standard was used. Harmonization is incomplete, so there is real risk; quality-control frequency is not the main issue; and breakpoints are central to antibacterial as well as antifungal susceptibility testing.",
+      "sourceUrls": [
+        "https://clsi.org/shop/standards/m100/",
+        "https://www.fda.gov/drugs/development-resources/antibacterial-susceptibility-test-interpretive-criteria"
+      ],
+      "docIds": [
+        "micro-ast-resistance-interpretation"
+      ],
+      "tags": [
+        "breakpoints",
+        "CLSI",
+        "EUCAST",
+        "validation",
+        "reporting"
+      ],
+      "verified": true,
+      "verificationNote": "Checked against the CLSI M100 product summary and FDA susceptibility test interpretive criteria; mapped to micro-ast-resistance-interpretation."
+    },
+    {
+      "id": "q-micro-014",
+      "discipline": "Microbiology & Parasitology",
+      "type": "mcq",
+      "difficulty": "advanced",
+      "question": "Synthetic teaching scenario: An Escherichia coli urine isolate has a ceftriaxone MIC of 8 micrograms/mL. The laboratory reports it as a presumed extended-spectrum beta-lactamase (ESBL) producer under local policy. Which statement best explains this reasoning and its limits?",
+      "options": [
+        "Ceftriaxone resistance proves ESBL production; no other mechanism is possible.",
+        "ESBL testing is performed only on blood isolates, so the urine result is invalid.",
+        "ESBL-producing organisms are always carbapenem-resistant, so the carbapenem result can be ignored.",
+        "A ceftriaxone MIC of 4 micrograms/mL or higher can support a presumed ESBL phenotype in E. coli, K. pneumoniae, and K. oxytoca under current IDSA guidance, but other mechanisms can produce resistance and reporting follows local confirmatory policy."
+      ],
+      "answerIndex": 3,
+      "explanation": "Current IDSA AMR guidance describes ceftriaxone MIC of 4 micrograms/mL or higher as a criterion for presumed ESBL production in E. coli, K. pneumoniae, and K. oxytoca. 'Presumed' is not proof: AmpC beta-lactamases, porin loss, or carbapenemases can also raise cephalosporin MICs, and the laboratory's confirmatory and selective reporting policy still applies. Ceftriaxone resistance does not prove ESBL, ESBL phenotypes are relevant across specimen types, and ESBL producers are not automatically carbapenem-resistant.",
+      "sourceUrls": [
+        "https://www.idsociety.org/practice-guideline/amr-guidance/"
+      ],
+      "docIds": [
+        "micro-ast-resistance-interpretation"
+      ],
+      "tags": [
+        "ESBL",
+        "ceftriaxone",
+        "MIC",
+        "resistance phenotype"
+      ],
+      "verified": true,
+      "verificationNote": "Checked against IDSA 2026 AMR Guidance (accessed 2026-12-28); mapped to micro-ast-resistance-interpretation."
+    },
+    {
+      "id": "q-micro-015",
+      "discipline": "Microbiology & Parasitology",
+      "type": "mcq",
+      "difficulty": "advanced",
+      "question": "Synthetic teaching scenario: A blood isolate is a carbapenem-resistant Enterobacterales (CRE), and the laboratory's carbapenemase test is pending. What is the most appropriate immediate action?",
+      "options": [
+        "Wait for the final susceptibility report before any comment or notification.",
+        "Notify according to local policy and infection prevention early, report that carbapenemase confirmation is pending, and follow the local or reference pathway for carbapenemase testing.",
+        "Report the isolate as carbapenem-susceptible until the carbapenemase result is available.",
+        "Repeat the blood culture and withhold all communication until a second isolate is obtained."
+      ],
+      "answerIndex": 1,
+      "explanation": "CRE is a high-priority resistance threat, so early notification and a clear comment about pending carbapenemase testing support patient care and infection control. Waiting for final results or for a second isolate delays action and could compromise care or containment. Reporting the isolate as carbapenem-susceptible contradicts the susceptibility result; a pending mechanism test does not make a carbapenem-resistant isolate susceptible.",
+      "sourceUrls": [
+        "https://www.idsociety.org/practice-guideline/amr-guidance/",
+        "https://clsi.org/shop/standards/m100/"
+      ],
+      "docIds": [
+        "micro-ast-resistance-interpretation"
+      ],
+      "tags": [
+        "CRE",
+        "carbapenemase",
+        "notification",
+        "infection control"
+      ],
+      "verified": true,
+      "verificationNote": "Checked against IDSA 2026 AMR Guidance and the CLSI M100 summary; mapped to micro-ast-resistance-interpretation."
+    },
+    {
+      "id": "q-micro-016",
+      "discipline": "Microbiology & Parasitology",
+      "type": "mcq",
+      "difficulty": "intermediate",
+      "question": "Synthetic teaching scenario: A blood culture set arrives for a septic patient. The patient's name matches the order, but the MRN on the bottle label does not. What should the laboratory do?",
+      "options": [
+        "Quarantine the set, do not analyze it, contact the collector, request a properly identified recollection, and document the discrepancy.",
+        "Process the bottles because the name matches and the patient is urgent.",
+        "Relabel the bottles to match the LIS and proceed.",
+        "Process the set and add a comment that the MRN may be incorrect."
+      ],
+      "answerIndex": 0,
+      "explanation": "Two independent identifiers are required, and a matching name does not cancel an MRN mismatch; the set should be quarantined, not analyzed or relabeled, and a verified recollection obtained. Urgency does not exempt a specimen from identity requirements. Processing the set risks reporting results from a mislabeled tube, and relabeling is explicitly unsafe because it conceals the discrepancy; the LabWatch LW-ID-002 teaching procedure prohibits relabeling.",
+      "sourceUrls": [
+        "https://www.cdc.gov/lab-quality/php/preventing-adult-blood-culture-contamination/collect.html"
+      ],
+      "docIds": [
+        "micro-blood-cultures-sepsis"
+      ],
+      "tags": [
+        "specimen identity",
+        "blood culture",
+        "quarantine",
+        "recollection",
+        "safety"
+      ],
+      "verified": true,
+      "verificationNote": "Checked against CDC blood culture collection requirements for two unique identifiers; mapped to micro-blood-cultures-sepsis; aligned with LW-ID-002 v1.4 and LW-REF-007 v1.2."
+    },
+    {
+      "id": "q-micro-017",
+      "discipline": "Microbiology & Parasitology",
+      "type": "mcq",
+      "difficulty": "foundational",
+      "question": "Which statement best describes the roles of acid-fast bacilli (AFB) smear, nucleic acid amplification testing (NAAT), and culture in tuberculosis diagnosis?",
+      "options": [
+        "A negative AFB smear excludes tuberculosis.",
+        "NAAT detects mycobacteria but cannot provide information about rifampin resistance.",
+        "NAAT can rapidly detect M. tuberculosis complex and rifampin-resistance mutations, but it does not replace smear, culture, and drug susceptibility testing.",
+        "Culture is unnecessary once a NAAT is positive."
+      ],
+      "answerIndex": 2,
+      "explanation": "CDC describes NAAT, including Xpert MTB/RIF, as a rapid way to detect M. tuberculosis complex and mutations predicting rifampin resistance, while stressing that NAAT does not replace AFB smear, culture, growth-based susceptibility testing, or genotyping. Smear sensitivity is limited, so a negative smear does not exclude disease. Some NAATs do report rifampin-resistance mutations, and culture remains the reference method needed for comprehensive susceptibility testing.",
+      "sourceUrls": [
+        "https://www.cdc.gov/tb/hcp/testing-diagnosis/clinical-and-laboratory-diagnosis.html"
+      ],
+      "docIds": [
+        "micro-mycobacteria-fungi-specialized-identification"
+      ],
+      "tags": [
+        "tuberculosis",
+        "AFB smear",
+        "NAAT",
+        "culture",
+        "drug susceptibility testing"
+      ],
+      "verified": true,
+      "verificationNote": "Checked against CDC 'Clinical and Laboratory Diagnosis for Tuberculosis' (accessed 2026-12-28); mapped to micro-mycobacteria-fungi-specialized-identification."
+    },
+    {
+      "id": "q-micro-018",
+      "discipline": "Microbiology & Parasitology",
+      "type": "mcq",
+      "difficulty": "advanced",
+      "question": "Synthetic teaching scenario: A yeast isolate from a patient with extensive healthcare exposure gives an equivocal identification on a phenotypic system, and the laboratory is concerned about Candida auris. What is the best action?",
+      "options": [
+        "Report Candida albicans based on the phenotypic result alone.",
+        "Discard the isolate because Candida species are normal flora.",
+        "Send the isolate only for routine bacterial culture and susceptibility.",
+        "Use MALDI-TOF for identification, pursue confirmation or reference testing if suspected, notify infection prevention promptly, and perform antifungal susceptibility testing as recommended."
+      ],
+      "answerIndex": 3,
+      "explanation": "CDC notes that C. auris is hard to distinguish phenotypically and that MALDI-TOF is the most reliable routine identification method; possible or confirmed cases should be reported promptly to infection control, and antifungal susceptibility testing follows guidance. Reporting C. albicans from an equivocal phenotypic result risks misidentification and delayed containment. Discarding the isolate or sending it only for bacterial work-up ignores a high-consequence, often multidrug-resistant pathogen and its infection-control implications.",
+      "sourceUrls": [
+        "https://www.cdc.gov/Candida-auris/hcp/laboratories/"
+      ],
+      "docIds": [
+        "micro-mycobacteria-fungi-specialized-identification"
+      ],
+      "tags": [
+        "Candida auris",
+        "MALDI-TOF",
+        "infection control",
+        "antifungal susceptibility"
+      ],
+      "verified": true,
+      "verificationNote": "Checked against CDC 'Laboratory Information for C. auris' (accessed 2026-12-28); mapped to micro-mycobacteria-fungi-specialized-identification."
+    },
+    {
+      "id": "q-micro-019",
+      "discipline": "Microbiology & Parasitology",
+      "type": "mcq",
+      "difficulty": "intermediate",
+      "question": "Synthetic teaching scenario: A patient with suspected pulmonary tuberculosis has a negative AFB smear but a NAAT that is positive for M. tuberculosis complex. What is the most appropriate laboratory action?",
+      "options": [
+        "Report and communicate the NAAT result per policy, ensure culture and drug susceptibility testing are performed, and do not treat the negative smear as excluding disease.",
+        "Report the NAAT as a false positive because the smear is negative.",
+        "Cancel culture and susceptibility testing because the NAAT is positive.",
+        "Withhold the result until culture is final."
+      ],
+      "answerIndex": 0,
+      "explanation": "NAAT is more sensitive than smear, so a positive NAAT with a negative smear is plausible; culture and susceptibility testing remain necessary, and appropriate preliminary communication should not wait for culture. Calling the NAAT a false positive inverts the sensitivity relationship. Canceling culture would remove the isolate needed for comprehensive susceptibility testing, and withholding the result delays actionable information. CDC emphasizes that the different tuberculosis tests answer different questions.",
+      "sourceUrls": [
+        "https://www.cdc.gov/tb/hcp/testing-diagnosis/clinical-and-laboratory-diagnosis.html"
+      ],
+      "docIds": [
+        "micro-mycobacteria-fungi-specialized-identification"
+      ],
+      "tags": [
+        "tuberculosis",
+        "NAAT",
+        "culture",
+        "reporting"
+      ],
+      "verified": true,
+      "verificationNote": "Checked against CDC tuberculosis diagnosis guidance; mapped to micro-mycobacteria-fungi-specialized-identification."
+    },
+    {
+      "id": "q-micro-020",
+      "discipline": "Microbiology & Parasitology",
+      "type": "mcq",
+      "difficulty": "intermediate",
+      "question": "Which preanalytical practice is most likely to produce a misleading culture result?",
+      "options": [
+        "Transporting a specimen promptly under the conditions specified for that specimen type.",
+        "Refrigerating a specimen that requires room-temperature transport, or delaying transport so that fastidious organisms die and other flora overgrow.",
+        "Collecting blood cultures before antimicrobials when it is safe to do so.",
+        "Labeling a specimen with two identifiers plus source and collection time."
+      ],
+      "answerIndex": 1,
+      "explanation": "Transport conditions are organism- and specimen-specific; inappropriate refrigeration can kill cold-sensitive organisms, and delay can reduce viability while allowing overgrowth, so the culture may not represent the original infection. Prompt transport under specified conditions, collecting blood cultures before antimicrobials when safe, and labeling with two identifiers plus source and time are all appropriate practices that support specimen integrity and interpretation.",
+      "sourceUrls": [
+        "https://iris.who.int/handle/10665/388085",
+        "https://pubmed.ncbi.nlm.nih.gov/23845951/"
+      ],
+      "docIds": [
+        "micro-specimen-collection-culture-basics"
+      ],
+      "tags": [
+        "transport",
+        "preanalytical",
+        "fastidious organisms",
+        "culture"
+      ],
+      "verified": true,
+      "verificationNote": "Checked against the WHO SOP toolkit and IDSA/ASM laboratory utilization guidance; mapped to micro-specimen-collection-culture-basics."
+    }
+  ]
+}

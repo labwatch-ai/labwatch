@@ -1,0 +1,19 @@
+# Local runtime data and secrets — never committed
+data/*.sqlite
+data/*.sqlite-*
+data/*.json
+data/*.log
+!data/.gitkeep
+.env
+.env.*
+*.pem
+*.key
+*.p12
+node_modules/
+npm-debug.log*
+.DS_Store
+Thumbs.db
+coverage/
+.tools/
+.playwright/
+*.tmp

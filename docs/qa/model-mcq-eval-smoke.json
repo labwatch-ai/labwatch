@@ -1,0 +1,254 @@
+{
+  "startedAt": "2026-12-29T01:09:13.355Z",
+  "modelRoutes": [
+    {
+      "id": "groq-primary",
+      "model": "openai/gpt-oss-20b"
+    },
+    {
+      "id": "groq-fallback",
+      "model": "openai/gpt-oss-120b"
+    },
+    {
+      "id": "openrouter-fallback",
+      "model": "nvidia/nemotron-3.5-lightning:free"
+    }
+  ],
+  "batchSize": 10,
+  "results": {
+    "q-bb-001": {
+      "id": "q-bb-001",
+      "discipline": "Blood Banking & Transfusion Science",
+      "difficulty": "foundational",
+      "expectedLetter": "C",
+      "answerLetter": "C",
+      "correct": true,
+      "missing": false,
+      "route": "groq-primary",
+      "model": "openai/gpt-oss-20b",
+      "evaluatedAt": "2026-12-29T01:09:14.145Z"
+    },
+    "q-bb-002": {
+      "id": "q-bb-002",
+      "discipline": "Blood Banking & Transfusion Science",
+      "difficulty": "intermediate",
+      "expectedLetter": "A",
+      "answerLetter": "A",
+      "correct": true,
+      "missing": false,
+      "route": "groq-primary",
+      "model": "openai/gpt-oss-20b",
+      "evaluatedAt": "2026-12-29T01:09:14.145Z"
+    },
+    "q-bb-003": {
+      "id": "q-bb-003",
+      "discipline": "Blood Banking & Transfusion Science",
+      "difficulty": "advanced",
+      "expectedLetter": "D",
+      "answerLetter": "D",
+      "correct": true,
+      "missing": false,
+      "route": "groq-primary",
+      "model": "openai/gpt-oss-20b",
+      "evaluatedAt": "2026-12-29T01:09:14.145Z"
+    },
+    "q-bb-004": {
+      "id": "q-bb-004",
+      "discipline": "Blood Banking & Transfusion Science",
+      "difficulty": "foundational",
+      "expectedLetter": "A",
+      "answerLetter": "A",
+      "correct": true,
+      "missing": false,
+      "route": "groq-primary",
+      "model": "openai/gpt-oss-20b",
+      "evaluatedAt": "2026-12-29T01:09:14.145Z"
+    },
+    "q-bb-005": {
+      "id": "q-bb-005",
+      "discipline": "Blood Banking & Transfusion Science",
+      "difficulty": "intermediate",
+      "expectedLetter": "C",
+      "answerLetter": "C",
+      "correct": true,
+      "missing": false,
+      "route": "groq-primary",
+      "model": "openai/gpt-oss-20b",
+      "evaluatedAt": "2026-12-29T01:09:14.145Z"
+    },
+    "q-bb-006": {
+      "id": "q-bb-006",
+      "discipline": "Blood Banking & Transfusion Science",
+      "difficulty": "intermediate",
+      "expectedLetter": "B",
+      "answerLetter": "B",
+      "correct": true,
+      "missing": false,
+      "route": "groq-primary",
+      "model": "openai/gpt-oss-20b",
+      "evaluatedAt": "2026-12-29T01:09:14.145Z"
+    },
+    "q-bb-007": {
+      "id": "q-bb-007",
+      "discipline": "Blood Banking & Transfusion Science",
+      "difficulty": "intermediate",
+      "expectedLetter": "B",
+      "answerLetter": "B",
+      "correct": true,
+      "missing": false,
+      "route": "groq-primary",
+      "model": "openai/gpt-oss-20b",
+      "evaluatedAt": "2026-12-29T01:09:14.145Z"
+    },
+    "q-bb-008": {
+      "id": "q-bb-008",
+      "discipline": "Blood Banking & Transfusion Science",
+      "difficulty": "intermediate",
+      "expectedLetter": "A",
+      "answerLetter": "A",
+      "correct": true,
+      "missing": false,
+      "route": "groq-primary",
+      "model": "openai/gpt-oss-20b",
+      "evaluatedAt": "2026-12-29T01:09:14.145Z"
+    },
+    "q-bb-009": {
+      "id": "q-bb-009",
+      "discipline": "Blood Banking & Transfusion Science",
+      "difficulty": "foundational",
+      "expectedLetter": "D",
+      "answerLetter": "D",
+      "correct": true,
+      "missing": false,
+      "route": "groq-primary",
+      "model": "openai/gpt-oss-20b",
+      "evaluatedAt": "2026-12-29T01:09:14.145Z"
+    },
+    "q-bb-010": {
+      "id": "q-bb-010",
+      "discipline": "Blood Banking & Transfusion Science",
+      "difficulty": "intermediate",
+      "expectedLetter": "C",
+      "answerLetter": "C",
+      "correct": true,
+      "missing": false,
+      "route": "groq-primary",
+      "model": "openai/gpt-oss-20b",
+      "evaluatedAt": "2026-12-29T01:09:14.145Z"
+    }
+  },
+  "batches": [
+    {
+      "batch": 1,
+      "status": "ok",
+      "ids": [
+        "q-bb-001",
+        "q-bb-002",
+        "q-bb-003",
+        "q-bb-004",
+        "q-bb-005",
+        "q-bb-006",
+        "q-bb-007",
+        "q-bb-008",
+        "q-bb-009",
+        "q-bb-010"
+      ],
+      "answered": 10,
+      "missing": 0,
+      "route": "groq-primary",
+      "model": "openai/gpt-oss-20b",
+      "latencyMs": 647,
+      "usage": {
+        "inputTokens": 1255,
+        "outputTokens": 284,
+        "totalTokens": 1539
+      },
+      "at": "2026-12-29T01:09:14.145Z"
+    }
+  ],
+  "summary": {
+    "answered": 10,
+    "correct": 10,
+    "accuracy": 1,
+    "missing": 0,
+    "byDiscipline": {
+      "Blood Banking & Transfusion Science": {
+        "total": 10,
+        "correct": 10,
+        "accuracy": 1
+      }
+    },
+    "byDifficulty": {
+      "foundational": {
+        "total": 3,
+        "correct": 3,
+        "accuracy": 1
+      },
+      "intermediate": {
+        "total": 6,
+        "correct": 6,
+        "accuracy": 1
+      },
+      "advanced": {
+        "total": 1,
+        "correct": 1,
+        "accuracy": 1
+      }
+    },
+    "routesUsed": {
+      "groq-primary": 10
+    }
+  },
+  "selectedSummary": {
+    "answered": 10,
+    "correct": 10,
+    "accuracy": 1,
+    "missing": 0,
+    "byDiscipline": {
+      "Blood Banking & Transfusion Science": {
+        "total": 10,
+        "correct": 10,
+        "accuracy": 1
+      }
+    },
+    "byDifficulty": {
+      "foundational": {
+        "total": 3,
+        "correct": 3,
+        "accuracy": 1
+      },
+      "intermediate": {
+        "total": 6,
+        "correct": 6,
+        "accuracy": 1
+      },
+      "advanced": {
+        "total": 1,
+        "correct": 1,
+        "accuracy": 1
+      }
+    },
+    "routesUsed": {
+      "groq-primary": 10
+    }
+  },
+  "finishedAt": "2026-12-29T01:09:14.146Z",
+  "usage": {
+    "before": {
+      "day": "2026-12-29",
+      "calls": 5,
+      "failures": 1,
+      "input_tokens": 14406,
+      "output_tokens": 609,
+      "updated_at": "2026-12-29T01:05:16.806Z"
+    },
+    "after": {
+      "day": "2026-12-29",
+      "calls": 6,
+      "failures": 1,
+      "input_tokens": 15661,
+      "output_tokens": 893,
+      "updated_at": "2026-12-29T01:09:14.141Z"
+    }
+  }
+}

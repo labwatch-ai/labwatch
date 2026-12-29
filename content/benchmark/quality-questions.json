@@ -1,0 +1,460 @@
+{
+  "version": "1.0",
+  "questions": [
+    {
+      "id": "q-qa-001",
+      "discipline": "Quality Control, Quality Assurance & Accreditation",
+      "type": "mcq",
+      "difficulty": "foundational",
+      "question": "In Westgard-style multirule QC, which finding is a warning that triggers inspection rather than a rejection by itself?",
+      "options": [
+        "One control measurement exceeds the mean by 2 standard deviations (1-2s).",
+        "One control measurement exceeds the mean by 3 standard deviations (1-3s).",
+        "Two consecutive control measurements exceed the same +2 SD limit (2-2s).",
+        "Four consecutive control measurements exceed the same +1 SD limit (4-1s)."
+      ],
+      "answerIndex": 0,
+      "explanation": "The 1-2s rule is classically a warning rule that prompts inspection of the control data using the rejection rules. A single measurement beyond 3 SD (1-3s), two consecutive measurements beyond the same 2 SD limit (2-2s) and four consecutive measurements beyond the same 1 SD limit (4-1s) are rejection rules in the usual multirule scheme.",
+      "sourceUrls": [
+        "https://www.westgard.com/lessons/westgard-rules/westgard-rules/mltirule.html",
+        "https://clsi.org/shop/standards/c24/"
+      ],
+      "docIds": ["qa-westgard-investigation"],
+      "tags": ["recall", "quality control", "Westgard", "1-2s", "multirule"],
+      "verified": true,
+      "verificationNote": "Checked against the Westgard 'Rules and Multirules' lesson (1-2s warning; 1-3s, 2-2s, 4-1s rejection) and the CLSI C24 public summary; aligned with qa-westgard-investigation section 1."
+    },
+    {
+      "id": "q-qa-002",
+      "discipline": "Quality Control, Quality Assurance & Accreditation",
+      "type": "mcq",
+      "difficulty": "foundational",
+      "question": "An urgent CBC is waiting when the low-level control triggers a 1-3s rejection. What is the first priority?",
+      "options": [
+        "Repeat the low control once; if it is acceptable, report the CBC.",
+        "Hold the run and results from the affected run, then investigate the cause.",
+        "Release the CBC with a comment that QC is pending.",
+        "Switch to the other analyser without documenting the failure."
+      ],
+      "answerIndex": 1,
+      "explanation": "A rejection rule stops release from the affected run, regardless of urgency. The first priority is containment: hold the run and results while the cause is investigated and recovery is verified. Repeating only the failing control, releasing with a comment or silently switching analysers does not resolve the validity question.",
+      "sourceUrls": [
+        "https://www.westgard.com/lessons/westgard-rules/westgard-rules/mltirule.html",
+        "https://clsi.org/shop/standards/c24/"
+      ],
+      "docIds": ["qa-westgard-investigation"],
+      "tags": ["safety", "QA", "quality control", "hold", "1-3s", "release criteria"],
+      "verified": true,
+      "verificationNote": "Checked against the Westgard rules lesson and CLSI C24 principles on responding to out-of-control conditions; aligned with qa-westgard-investigation section 2."
+    },
+    {
+      "id": "q-qa-003",
+      "discipline": "Quality Control, Quality Assurance & Accreditation",
+      "type": "mcq",
+      "difficulty": "intermediate",
+      "question": "A run shows two consecutive control measurements exceeding the +2 SD limit on the same side; both are still within +3 SD. Which rule is violated?",
+      "options": [
+        "1-2s warning only",
+        "R-4s",
+        "2-2s rejection",
+        "10x"
+      ],
+      "answerIndex": 2,
+      "explanation": "The 2-2s rule is violated when two consecutive control measurements exceed the same +2 SD or -2 SD limit. Because both points are within 3 SD, 1-3s is not triggered. R-4s requires one point above +2 SD and another below -2 SD, and 10x requires ten consecutive measurements on one side of the mean.",
+      "sourceUrls": [
+        "https://www.westgard.com/lessons/westgard-rules/westgard-rules/mltirule.html"
+      ],
+      "docIds": ["qa-westgard-investigation"],
+      "tags": ["interpretation", "quality control", "Westgard", "2-2s", "R-4s"],
+      "verified": true,
+      "verificationNote": "Checked against the Westgard rules definitions for 2-2s, R-4s, 1-3s and 10x; aligned with qa-westgard-investigation section 1."
+    },
+    {
+      "id": "q-qa-004",
+      "discipline": "Quality Control, Quality Assurance & Accreditation",
+      "type": "mcq",
+      "difficulty": "intermediate",
+      "question": "A failed control passes when repeated once, but no cause has been identified or corrected. What is the best next step?",
+      "options": [
+        "Accept the repeat and release the run.",
+        "Release only the urgent specimens.",
+        "Average the failed and repeat values.",
+        "Do not treat the repeat as recovery; continue investigating and verify with fresh controls before release."
+      ],
+      "answerIndex": 3,
+      "explanation": "A passing repeat without a cause does not establish that the original run was valid, and selective repetition can mask a real shift. Recovery requires an identified and corrected cause plus fresh controls at all required levels under the same conditions. If the cause cannot be found, escalate rather than releasing results.",
+      "sourceUrls": [
+        "https://clsi.org/shop/standards/c24/",
+        "https://www.westgard.com/lessons/westgard-rules/westgard-rules/mltirule.html"
+      ],
+      "docIds": ["qa-westgard-investigation"],
+      "tags": ["troubleshooting", "quality control", "recovery", "repeat testing", "hold"],
+      "verified": true,
+      "verificationNote": "Checked against CLSI C24 guidance on recovering from an out-of-control condition and the Westgard rules lesson; aligned with qa-westgard-investigation section 2, section 4 and troubleshooting."
+    },
+    {
+      "id": "q-qa-005",
+      "discipline": "Quality Control, Quality Assurance & Accreditation",
+      "type": "mcq",
+      "difficulty": "advanced",
+      "question": "According to the scope described in the CLSI C24 public summary, which type of error is least likely to be detected by statistical QC alone?",
+      "options": [
+        "A gradual reagent-lot shift affecting all specimens in a run.",
+        "A specimen-specific interference or preanalytical problem affecting an individual result.",
+        "A calibration drift affecting both control levels.",
+        "Deterioration of one control material affecting a single control level."
+      ],
+      "answerIndex": 1,
+      "explanation": "CLSI C24 notes that statistical QC may not detect random errors that affect individual specimens, such as viscosity effects, carryover, specimen-specific interference, operator error or preanalytical problems. Shifts and drift affecting the run or a control level are the kinds of systematic problems that control measurements are designed to detect.",
+      "sourceUrls": [
+        "https://clsi.org/shop/standards/c24/"
+      ],
+      "docIds": ["qa-westgard-investigation"],
+      "tags": ["interpretation", "quality control", "CLSI C24", "specimen-specific errors", "limits of QC"],
+      "verified": true,
+      "verificationNote": "Checked against the CLSI C24 fourth-edition scope statement on specimen-specific and preanalytical errors not detected by statistical QC; aligned with qa-westgard-investigation section 3."
+    },
+    {
+      "id": "q-qa-006",
+      "discipline": "Quality Control, Quality Assurance & Accreditation",
+      "type": "mcq",
+      "difficulty": "foundational",
+      "question": "Which statement best distinguishes internal QC (IQC) from external quality assessment (EQA) or proficiency testing (PT)?",
+      "options": [
+        "IQC compares results with peer laboratories; EQA checks daily stability.",
+        "IQC checks stability of the measurement process against local limits; EQA and PT compare performance with external peers or an assigned value.",
+        "EQA replaces IQC once a laboratory participates in a PT programme.",
+        "Both use the same materials and frequency, so they are interchangeable."
+      ],
+      "answerIndex": 1,
+      "explanation": "IQC uses control materials analysed alongside patient specimens to check daily stability against locally established limits. EQA and PT use periodic external materials compared with peers or an assigned value and are often linked to regulatory requirements. They answer different questions and cannot substitute for each other.",
+      "sourceUrls": [
+        "https://clsi.org/shop/standards/c24/",
+        "https://www.cms.gov/medicare/health-safety-standards/clinical-laboratory-improvement-amendments-clia/clia-regulations-compliance/proficiency-testing-program-requirements-general-cytology"
+      ],
+      "docIds": ["qa-iqc-eqa-proficiency"],
+      "tags": ["recall", "internal quality control", "EQA", "proficiency testing", "quality system"],
+      "verified": true,
+      "verificationNote": "Checked against CLSI C24's scope (internal statistical QC) and the CMS CLIA proficiency testing requirements page; aligned with qa-iqc-eqa-proficiency section 1."
+    },
+    {
+      "id": "q-qa-007",
+      "discipline": "Quality Control, Quality Assurance & Accreditation",
+      "type": "mcq",
+      "difficulty": "intermediate",
+      "question": "A laboratory receives a proficiency testing shipment. Which practice is most appropriate?",
+      "options": [
+        "Handle the material like a patient specimen, with the same preparation, analysers and staff, and do not refer it to another laboratory.",
+        "Run the PT material only after all patient specimens are finished, using a different operator.",
+        "Repeat the PT material until the result matches the peer group.",
+        "Ask a reference laboratory for its result before submitting."
+      ],
+      "answerIndex": 0,
+      "explanation": "PT and EQA materials should be handled as much like patient specimens as possible, and referral of PT materials is prohibited where PT is used for regulatory assessment. Special handling, repeat-until-acceptable testing or obtaining another laboratory's result defeats the purpose of the assessment and can be a compliance problem.",
+      "sourceUrls": [
+        "https://www.cms.gov/medicare/health-safety-standards/clinical-laboratory-improvement-amendments-clia/clia-regulations-compliance/proficiency-testing-program-requirements-general-cytology",
+        "https://www.cap.org/laboratory-quality-solutions/proficiency-testing/"
+      ],
+      "docIds": ["qa-iqc-eqa-proficiency"],
+      "tags": ["QA", "proficiency testing", "EQA", "PT referral", "CLIA"],
+      "verified": true,
+      "verificationNote": "Checked against the CMS CLIA proficiency testing requirements page (including PT referral resources) and the CAP proficiency testing overview; aligned with qa-iqc-eqa-proficiency section 3."
+    },
+    {
+      "id": "q-qa-008",
+      "discipline": "Quality Control, Quality Assurance & Accreditation",
+      "type": "mcq",
+      "difficulty": "intermediate",
+      "question": "A laboratory's creatinine PT result at the low end fails while daily IQC is acceptable. Which is the best initial approach?",
+      "options": [
+        "Immediately change to a different method.",
+        "Dismiss the failure because IQC is acceptable.",
+        "Repeat only the PT material and resubmit the same result.",
+        "Check material handling, units, report codes and peer group, then evaluate low-end bias with patient samples and calibration."
+      ],
+      "answerIndex": 3,
+      "explanation": "A PT failure with acceptable IQC requires investigation, not dismissal or an immediate method change. First exclude preanalytical and administrative causes (handling, storage, units, report codes), then review the peer group and evaluate whether there is a true low-end bias using patient samples and calibration. The cause should be documented, corrected if found and monitored.",
+      "sourceUrls": [
+        "https://www.cms.gov/medicare/health-safety-standards/clinical-laboratory-improvement-amendments-clia/clia-regulations-compliance/proficiency-testing-program-requirements-general-cytology",
+        "https://www.cap.org/laboratory-quality-solutions/proficiency-testing/"
+      ],
+      "docIds": ["qa-iqc-eqa-proficiency"],
+      "tags": ["troubleshooting", "proficiency testing", "bias", "EQA", "investigation"],
+      "verified": true,
+      "verificationNote": "Checked against CMS PT requirements and CAP PT resources on evaluating unacceptable PT performance; aligned with qa-iqc-eqa-proficiency section 4 and the teaching case."
+    },
+    {
+      "id": "q-qa-009",
+      "discipline": "Quality Control, Quality Assurance & Accreditation",
+      "type": "mcq",
+      "difficulty": "advanced",
+      "question": "A laboratory using a method that differs from the largest peer group fails a PT event. Which interpretation is most sound?",
+      "options": [
+        "The provider material must be faulty because the laboratory's IQC passes.",
+        "The laboratory should ignore peer-group comparison and accept its own result.",
+        "A method-specific difference or commutability effect is possible, but the laboratory still must investigate handling, calibration and bias before changing anything.",
+        "PT failure always proves the method is unsuitable for patient testing."
+      ],
+      "answerIndex": 2,
+      "explanation": "EQA materials may behave differently from patient specimens, and peer-group composition can affect evaluation, especially near the limits of the measuring interval. Those possibilities do not excuse the laboratory from investigating its own handling, calibration and bias. Equally, a single PT event does not by itself prove a method is unsuitable; the cause must be established before changing practice.",
+      "sourceUrls": [
+        "https://www.cap.org/laboratory-quality-solutions/proficiency-testing/",
+        "https://www.cms.gov/medicare/health-safety-standards/clinical-laboratory-improvement-amendments-clia/clia-regulations-compliance/proficiency-testing-program-requirements-general-cytology"
+      ],
+      "docIds": ["qa-iqc-eqa-proficiency"],
+      "tags": ["interpretation", "proficiency testing", "commutability", "peer group", "method bias"],
+      "verified": true,
+      "verificationNote": "Checked against CAP and CMS PT resources and general EQA principles; aligned with qa-iqc-eqa-proficiency section 4 (peer-group and commutability considerations)."
+    },
+    {
+      "id": "q-qa-010",
+      "discipline": "Quality Control, Quality Assurance & Accreditation",
+      "type": "mcq",
+      "difficulty": "foundational",
+      "question": "A laboratory introduces an FDA-cleared assay and uses it exactly as intended. Which activity is generally required before patient testing?",
+      "options": [
+        "Full validation establishing new performance specifications.",
+        "Verification of the manufacturer's performance claims in the laboratory's hands.",
+        "No local study if the manufacturer's package insert is included.",
+        "Only enrolment in an EQA programme."
+      ],
+      "answerIndex": 1,
+      "explanation": "For a cleared or approved method used as intended, the laboratory generally verifies the manufacturer's performance claims (for example, precision, bias or accuracy, reportable range and reference intervals) in its own environment. Validation is for in-house, modified or otherwise novel methods. EQA or PT participation does not replace verification.",
+      "sourceUrls": [
+        "https://clsi.org/shop/standards/ep15/",
+        "https://qsep.cms.gov/data/128/CLIABasicAccessible.pdf"
+      ],
+      "docIds": ["qa-verification-validation"],
+      "tags": ["recall", "method verification", "method validation", "CLIA", "EP15"],
+      "verified": true,
+      "verificationNote": "Checked against the CLSI EP15 public summary (verification of manufacturer claims) and the CMS CLIA survey/interpretive guidance; aligned with qa-verification-validation section 1."
+    },
+    {
+      "id": "q-qa-011",
+      "discipline": "Quality Control, Quality Assurance & Accreditation",
+      "type": "mcq",
+      "difficulty": "intermediate",
+      "question": "Which statement about CLSI EP15 is correct?",
+      "options": [
+        "It provides a protocol to verify precision claims and estimate bias, typically within about five days, and has limited power to reject claims.",
+        "It establishes precision and bias from scratch for any new method.",
+        "It is a full validation protocol that replaces EP05 and EP09.",
+        "It is intended only for qualitative methods."
+      ],
+      "answerIndex": 0,
+      "explanation": "EP15 describes user verification of precision and estimation of bias, commonly completed within about five working days using a defined design and at least 25 measurements for bias estimation. It is designed to verify manufacturer claims, not to establish performance from scratch, and it has relatively weak power to reject claims. Fuller evaluations use other CLSI protocols such as EP05, EP06, EP09 and EP17.",
+      "sourceUrls": [
+        "https://clsi.org/shop/standards/ep15/"
+      ],
+      "docIds": ["qa-verification-validation"],
+      "tags": ["recall", "EP15", "precision", "bias", "verification"],
+      "verified": true,
+      "verificationNote": "Checked against the CLSI EP15 third-edition public abstract and scope (five-day design, 25+ measurements, verification not establishment); aligned with qa-verification-validation section 2."
+    },
+    {
+      "id": "q-qa-012",
+      "discipline": "Quality Control, Quality Assurance & Accreditation",
+      "type": "mcq",
+      "difficulty": "intermediate",
+      "question": "In a method comparison using patient samples, two methods show a correlation coefficient of 0.99, but the new method reads 0.5 units higher near a clinical decision point. What is the best conclusion?",
+      "options": [
+        "The methods agree well because the correlation is high.",
+        "The correlation proves there is no clinically important bias.",
+        "A difference plot or regression is unnecessary when correlation exceeds 0.95.",
+        "High correlation does not establish agreement; the bias near the decision point is clinically important and must be evaluated against acceptance criteria."
+      ],
+      "answerIndex": 3,
+      "explanation": "Correlation measures the strength of a linear relationship, not agreement. Two methods can correlate almost perfectly while differing by a clinically important bias. The comparison should use difference plots and regression, assess bias at clinical decision points, and compare the result with predefined acceptance criteria.",
+      "sourceUrls": [
+        "https://clsi.org/shop/standards/ep09/"
+      ],
+      "docIds": ["qa-verification-validation"],
+      "tags": ["interpretation", "method comparison", "EP09", "bias", "correlation"],
+      "verified": true,
+      "verificationNote": "Checked against the CLSI EP09 public abstract and scope (difference plots, regression, bias at clinical decision points) and the method-comparison principles in qa-verification-validation section 3."
+    },
+    {
+      "id": "q-qa-013",
+      "discipline": "Quality Control, Quality Assurance & Accreditation",
+      "type": "mcq",
+      "difficulty": "advanced",
+      "question": "Which statement best describes the scope of CLSI EP09 for method comparison?",
+      "options": [
+        "It compares patient samples to estimate bias using difference plots, regression and confidence intervals, and can evaluate bias at clinical decision points; it is not intended for qualitative methods.",
+        "It verifies precision only and does not address bias.",
+        "It is designed for qualitative ordinal methods and not for quantitative assays.",
+        "It replaces the need for a precision study."
+      ],
+      "answerIndex": 0,
+      "explanation": "EP09 addresses comparison of two quantitative measurement procedures using patient samples, including difference and scatter plots, regression approaches such as Deming or Passing-Bablok, bias estimates and confidence intervals, and evaluation of bias at clinical decision points. It is not intended for qualitative methods and does not assess random error or replace a precision study.",
+      "sourceUrls": [
+        "https://clsi.org/shop/standards/ep09/"
+      ],
+      "docIds": ["qa-verification-validation"],
+      "tags": ["recall", "EP09", "method comparison", "bias", "scope"],
+      "verified": true,
+      "verificationNote": "Checked against the CLSI EP09 third-edition public abstract and scope statement (quantitative methods, patient samples, not for qualitative, not random error); aligned with qa-verification-validation section 3."
+    },
+    {
+      "id": "q-qa-014",
+      "discipline": "Quality Control, Quality Assurance & Accreditation",
+      "type": "mcq",
+      "difficulty": "foundational",
+      "question": "A laboratory implements a new method for an analyte whose reference interval was established on a different analyser and population. What should the laboratory do?",
+      "options": [
+        "Adopt the other method's reference interval without change if the analyte is the same.",
+        "Verify or establish reference intervals appropriate for its own method and population.",
+        "Use the manufacturer's interval only for adults and no interval for children.",
+        "Reference intervals are universal and do not need verification."
+      ],
+      "answerIndex": 1,
+      "explanation": "Reference intervals depend on the method, the reference population and preanalytical and analytical conditions. A laboratory should verify a transferred interval or establish its own, following a defined protocol; copying another laboratory's interval or assuming universality can misclassify patients.",
+      "sourceUrls": [
+        "https://clsi.org/shop/standards/ep28/",
+        "https://qsep.cms.gov/data/128/CLIABasicAccessible.pdf"
+      ],
+      "docIds": ["qa-verification-validation"],
+      "tags": ["recall", "reference intervals", "EP28", "verification", "method change"],
+      "verified": true,
+      "verificationNote": "Checked against the CLSI EP28 public abstract on establishing and verifying reference intervals and transferring intervals, plus CMS CLIA guidance; aligned with qa-verification-validation section 3."
+    },
+    {
+      "id": "q-qa-015",
+      "discipline": "Quality Control, Quality Assurance & Accreditation",
+      "type": "mcq",
+      "difficulty": "intermediate",
+      "question": "Which statement best characterises ISO 15189:2022?",
+      "options": [
+        "It is a US federal regulation that replaces CLIA.",
+        "It is a product certification standard for IVD manufacturers.",
+        "It specifies requirements for quality and competence in medical laboratories and is used by accreditation bodies.",
+        "It is a voluntary QC rule set limited to Westgard rules."
+      ],
+      "answerIndex": 2,
+      "explanation": "ISO 15189:2022 is an international standard specifying requirements for quality and competence in medical laboratories, applicable to laboratories developing management systems and to accreditation bodies recognising their competence. It is not a US regulation, a manufacturer product standard or a QC rule set.",
+      "sourceUrls": [
+        "https://www.iso.org/standard/15189",
+        "https://www.gov.uk/government/publications/antenatal-and-newborn-screening-laboratory-quality-assurance/introduction"
+      ],
+      "docIds": ["qa-accreditation-readiness"],
+      "tags": ["recall", "ISO 15189", "accreditation", "quality and competence"],
+      "verified": true,
+      "verificationNote": "Checked against the ISO 15189:2022 public abstract and the GOV.UK/UKAS page describing ISO 15189:2022 accreditation of NHS screening laboratories; aligned with qa-accreditation-readiness section 1."
+    },
+    {
+      "id": "q-qa-016",
+      "discipline": "Quality Control, Quality Assurance & Accreditation",
+      "type": "mcq",
+      "difficulty": "intermediate",
+      "question": "A laboratory prepares its quality records intensively in the month before an accreditation assessment, then pauses most quality activities until the next visit. What is the main problem?",
+      "options": [
+        "Nothing; accreditation only requires evidence at the time of assessment.",
+        "The laboratory should have hired an external consultant.",
+        "Only PT enrolment matters between assessments.",
+        "Accreditation is maintained through ongoing surveillance and reassessment, so evidence must be current throughout the cycle, not assembled just before a visit."
+      ],
+      "answerIndex": 3,
+      "explanation": "Accreditation bodies typically use a cycle that includes surveillance and reassessment (for example, a four-year cycle with annual surveillance visits in the UKAS/NHS example). Internal audits, management reviews, competency, EQA and corrective actions should be current throughout the cycle; assembling evidence only before a visit does not demonstrate a functioning quality system.",
+      "sourceUrls": [
+        "https://www.gov.uk/government/publications/antenatal-and-newborn-screening-laboratory-quality-assurance/introduction",
+        "https://www.cap.org/laboratory-quality-solutions/accreditation/"
+      ],
+      "docIds": ["qa-accreditation-readiness"],
+      "tags": ["QA", "accreditation", "surveillance", "internal audit", "continual improvement"],
+      "verified": true,
+      "verificationNote": "Checked against the GOV.UK/UKAS description of the four-year ISO 15189:2022 cycle with surveillance/reassessment and CAP accreditation resources; aligned with qa-accreditation-readiness section 5."
+    },
+    {
+      "id": "q-qa-017",
+      "discipline": "Quality Control, Quality Assurance & Accreditation",
+      "type": "mcq",
+      "difficulty": "foundational",
+      "question": "Which practice best demonstrates effective document control for a bench SOP?",
+      "options": [
+        "A current, approved version with a unique identifier, effective date and visible revision history is available at the point of use, and superseded copies are removed.",
+        "The latest version is kept only on one supervisor's computer.",
+        "Staff may use any version as long as the steps are similar.",
+        "Verbal updates are sufficient if staff are informed at a meeting."
+      ],
+      "answerIndex": 0,
+      "explanation": "Controlled documents should have a unique identifier, version, approval, effective date, review date and change history, and the current version should be available where the work is done. Obsolete copies should be removed so only the approved version is used; verbal changes and uncontrolled copies undermine traceability.",
+      "sourceUrls": [
+        "https://www.iso.org/standard/15189",
+        "https://www.who.int/publications/i/item/9789241548274"
+      ],
+      "docIds": ["qa-document-control-audits"],
+      "tags": ["QA", "document control", "SOP", "version control"],
+      "verified": true,
+      "verificationNote": "Checked against the ISO 15189:2022 public abstract/scope for a management system context and WHO LQMS documentation guidance; aligned with qa-document-control-audits section 1 and section 2."
+    },
+    {
+      "id": "q-qa-018",
+      "discipline": "Quality Control, Quality Assurance & Accreditation",
+      "type": "mcq",
+      "difficulty": "intermediate",
+      "question": "A scientist records an incorrect QC value on a worksheet. Which correction is most appropriate?",
+      "options": [
+        "Erase the entry and write the correct value.",
+        "Use correction fluid and initial it.",
+        "Draw a single line through the error, write the correct value with date, initials and the reason for the correction, and retain the original entry legible.",
+        "Discard the worksheet and start a new one."
+      ],
+      "answerIndex": 2,
+      "explanation": "Corrections should preserve the original entry so the record remains a complete and traceable account. A single line through the error, the correct value, the date, the initials of the person correcting it and, where required, the reason is the standard approach. Erasure, correction fluid, overwriting and discarding records destroy traceability.",
+      "sourceUrls": [
+        "https://www.who.int/publications/i/item/9789241548274",
+        "https://www.iso.org/standard/15189"
+      ],
+      "docIds": ["qa-document-control-audits"],
+      "tags": ["QA", "records", "data integrity", "correction", "documentation"],
+      "verified": true,
+      "verificationNote": "Checked against WHO LQMS guidance on records and the ISO 15189:2022 management-system context; aligned with qa-document-control-audits section 3."
+    },
+    {
+      "id": "q-qa-019",
+      "discipline": "Quality Control, Quality Assurance & Accreditation",
+      "type": "mcq",
+      "difficulty": "intermediate",
+      "question": "Which approach is most consistent with effective internal audit practice?",
+      "options": [
+        "Audit only the benches where a problem is already suspected.",
+        "Have each scientist audit their own work so they know it best.",
+        "Audit only documents, not bench practice, to avoid disruption.",
+        "Use independent, competent auditors, a planned risk-based programme, and vertical audits that trace specimens through the pathway."
+      ],
+      "answerIndex": 3,
+      "explanation": "Internal audits should be planned, risk-based and independent, with auditors not auditing their own work. A vertical audit that follows specimens from request through collection, testing, QC, reporting and storage is often the most revealing method because it crosses departmental boundaries and tests the real process rather than only the paperwork.",
+      "sourceUrls": [
+        "https://www.who.int/publications/i/item/9789241548274",
+        "https://www.iso.org/standard/15189"
+      ],
+      "docIds": ["qa-document-control-audits"],
+      "tags": ["QA", "internal audit", "independence", "vertical audit", "risk-based"],
+      "verified": true,
+      "verificationNote": "Checked against WHO LQMS internal audit guidance and ISO 15189:2022 management-system context; aligned with qa-document-control-audits section 4."
+    },
+    {
+      "id": "q-qa-020",
+      "discipline": "Quality Control, Quality Assurance & Accreditation",
+      "type": "mcq",
+      "difficulty": "advanced",
+      "question": "Three mislabelled specimens occur in one month. The initial corrective action is 'retrain all phlebotomists'. Which statement best reflects good CAPA practice?",
+      "options": [
+        "The action is sufficient because retraining addresses the human error.",
+        "The laboratory should close the action once training is documented.",
+        "Root cause should address why the workflow allowed mislabelling, and effectiveness should be verified by monitoring a labelling indicator after the change.",
+        "The laboratory should discipline the staff involved and take no further action."
+      ],
+      "answerIndex": 2,
+      "explanation": "Retraining alone rarely fixes a workflow that invites error. Good corrective action examines system conditions such as batching, interruptions, label printing and the absence of a two-identifier check, changes the process, and verifies effectiveness by monitoring a relevant quality indicator over time. Closing the action requires evidence that the problem improved, not just that training was delivered.",
+      "sourceUrls": [
+        "https://www.who.int/publications/i/item/9789241548274",
+        "https://ifcc.org/ifcc-education-division/working-groups-special-projects/wg-leps/quality-indicators-project/"
+      ],
+      "docIds": ["qa-root-cause-capa"],
+      "tags": ["troubleshooting", "QA", "CAPA", "root cause analysis", "quality indicators", "preanalytical"],
+      "verified": true,
+      "verificationNote": "Checked against WHO LQMS corrective-action guidance and the IFCC WG-LEPS quality indicators project; aligned with qa-root-cause-capa sections 2 to 5 and the teaching case."
+    }
+  ]
+}

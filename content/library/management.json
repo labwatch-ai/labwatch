@@ -1,0 +1,647 @@
+{
+  "discipline": "Laboratory Management, Documentation, Ethics & Biosafety",
+  "documents": [
+    {
+      "id": "mgmt-leadership-staffing-competency",
+      "title": "Leadership, Staffing and Competency in the Laboratory",
+      "subtitle": "The quality system runs on people, so selection, training and assessment are quality controls",
+      "level": "intermediate",
+      "summary": "A laboratory's quality system is carried by people. Leadership sets the direction and provides the resources; job design and staffing determine whether competent staff are available when needed; and competency assessment provides evidence that each person can perform the tasks they are assigned. This document outlines the leadership, staffing and competency principles that underpin safe laboratory practice, including how to handle performance concerns fairly. Local regulations, job descriptions and institutional policies define the specific requirements.",
+      "sections": [
+        {
+          "heading": "Leadership and accountability",
+          "body": "The laboratory director is accountable for the quality and safety of the service, even when many responsibilities are delegated. Effective leadership sets a quality policy and objectives, provides resources for staff, equipment, quality control and improvement, and creates a culture in which problems are reported rather than hidden. Management review is the formal opportunity to examine quality indicators, audit findings, incidents, complaints and performance data and to make decisions about priorities. Leadership also sets the tone for how errors are treated; staff are more likely to report a near miss when they believe the response will focus on the system rather than on blame. Accountability cannot be delegated away, but the work of leading must be distributed so that supervision is available on every shift."
+        },
+        {
+          "heading": "Roles, qualifications and safe staffing",
+          "body": "Each role should have a clear job description stating the duties, the qualifications required and the supervision arrangements. Qualifications may include education, licensure, certification, experience and specific training, depending on the test complexity and the applicable regulations; these requirements should be verified and recorded before a person performs testing independently. Staffing should be planned around workload, test complexity, turnaround requirements, shift patterns and the need for supervision, not only around the number of benches. Chronic understaffing increases errors, delays and burnout, and it can make quality control, maintenance and documentation the first tasks to be skipped. Contingency plans for absence and vacancies, cross-training and a clear escalation route for unsafe staffing are part of good management. Point-of-care testing and satellite sites need the same oversight."
+        },
+        {
+          "heading": "Competency assessment",
+          "body": "Competency assessment is the evidence that a person can perform their assigned tasks reliably. It should occur before independent work, after a change in method or instrument, when performance suggests a problem, and at the interval required by the laboratory's policy and applicable regulations. The assessment should include direct observation of testing, review of records, review of quality control and proficiency testing performance, problem-solving and communication, and safety practices. A signature alone is not evidence. The assessor should be qualified and should record the tasks assessed, the basis for the decision and any corrective action or training needed. When a person is not yet competent, the response should be a structured remediation plan with restricted duties until competence is verified. Competency records should be retained and reviewed alongside training records."
+        },
+        {
+          "heading": "Training, development and retention",
+          "body": "Training and competence are related but distinct. Training is the process of teaching and practising a task; competence is the demonstrated ability to perform it. Good onboarding covers the laboratory's quality system, safety and biosafety, information systems, specimen handling, relevant SOPs and the specific tests the person will perform. Cross-training provides resilience and helps staff understand how their work affects other stages. Career development, recognition and access to continuing education support retention, while excessive workload, poor shift design and unsupportive supervision drive people away. Staff should be able to raise concerns about workload, safety or resources without fear of retaliation. A diverse workforce and fair treatment matter for both morale and patient care, and succession planning should identify gaps before they become crises."
+        },
+        {
+          "heading": "When performance concerns arise",
+          "body": "Not every error is an individual performance problem, and not every performance problem is a system issue. A just-culture approach distinguishes human error from at-risk behaviour and reckless behaviour, and responds accordingly. Where a person's performance is below the required standard, the first step is to understand why: was the training incomplete, the procedure unclear, the workload unsafe, the person unwell, or was there a genuine gap in skill? Support, extra supervision, retraining and reassessment are appropriate for many situations, while repeated or reckless disregard of safety requirements needs a formal process under local policy. Decisions should be documented, proportionate and fair, with attention to patient safety throughout. The rest of the team should learn from the event without the individual being publicly blamed."
+        }
+      ],
+      "key_points": [
+        "Leadership sets the quality culture and provides resources; accountability remains with the director.",
+        "Job descriptions and qualifications must align with the tests performed and applicable regulations.",
+        "Competency is verified by observation and records, not by a signature alone.",
+        "Staffing levels affect error rates; workload and fatigue are patient-safety issues.",
+        "Just culture separates human error from at-risk and reckless behaviour."
+      ],
+      "red_flags": [
+        "Competency assessments signed without direct observation or supporting evidence.",
+        "Staffing levels that consistently prevent breaks, supervision or required QC.",
+        "A supervisor unavailable on a shift performing high-complexity testing.",
+        "Qualifications or licensure not verified before independent testing."
+      ],
+      "troubleshooting": [
+        {
+          "problem": "A newly appointed scientist is not achieving competence in the required tasks.",
+          "checks": [
+            "Review the training plan, prior observations and the tasks that remain unsatisfactory",
+            "Identify system barriers such as workload, unclear SOPs or insufficient supervised practice",
+            "Agree a structured remediation plan with specific milestones and reassessment",
+            "Restrict independent work until competence is verified"
+          ],
+          "escalate_if": "Patient safety is at risk or competence cannot be verified within a reasonable timeframe."
+        },
+        {
+          "problem": "The laboratory is chronically understaffed and quality tasks are slipping.",
+          "checks": [
+            "Quantify workload, overtime, vacancies, turnover and the specific tasks being missed",
+            "Review incident, error, QC and turnaround data for the impact on safety",
+            "Escalate with data to leadership and agree interim controls",
+            "Consider limiting services or adjusting scope if safe staffing cannot be maintained"
+          ],
+          "escalate_if": "Safe staffing cannot be maintained or patient results may be compromised."
+        }
+      ],
+      "common_errors": [
+        "Treating annual competency assessment as a formality to sign.",
+        "Assigning tasks outside a person's qualifications or scope of practice.",
+        "Ignoring workload and fatigue when investigating errors.",
+        "Blaming individuals for failures created by the system."
+      ],
+      "teaching_case": {
+        "prompt": "Synthetic teaching case: A newly appointed scientist's competency checklist is signed by a supervisor who was on leave during the assessment period. Three months later, the scientist reports a QC problem that should have been detected during training. On review, the checklist contains no observation record, and several tasks were signed by colleagues who did not assess them. What should happen?",
+        "analysis": "The competency process did not provide evidence that the scientist could perform the tasks. The laboratory should review the scientist's actual competence, provide structured training and supervision, and reassess with direct observation. Other competency records signed under the same conditions should be reviewed. The root cause is likely a process and culture problem - a rush to fill a vacancy, unclear accountability for assessment, and a checklist treated as paperwork - rather than a single careless act. Corrective action should address the sign-off process, assessor competence and workload.",
+        "lessons": [
+          "Competency must be evidenced by observation and records, not by signatures.",
+          "A rushed appointment can create patient-safety risk for months.",
+          "The competency process itself needs to be designed and audited."
+        ]
+      },
+      "citations": [
+        {
+          "title": "Laboratory quality management system: handbook",
+          "publisher": "World Health Organization",
+          "url": "https://www.who.int/publications/i/item/9789241548274",
+          "accessed": "2026-12-28",
+          "supports": "Quality-management guidance on organisation, personnel, job descriptions, training, competency, supervision and records in laboratories."
+        },
+        {
+          "title": "State Operations Manual Appendix C: Survey Procedures and Interpretive Guidelines for Laboratories and Laboratory Services",
+          "publisher": "Centers for Medicare & Medicaid Services",
+          "url": "https://qsep.cms.gov/data/128/CLIABasicAccessible.pdf",
+          "accessed": "2026-12-28",
+          "supports": "CLIA personnel requirements and survey guidance, including qualifications for laboratory directors and testing personnel and the assessment of personnel records."
+        },
+        {
+          "title": "Clinical Laboratory Improvement Amendments (CLIA)",
+          "publisher": "Centers for Disease Control and Prevention",
+          "url": "https://www.cdc.gov/clia/index.html",
+          "accessed": "2026-12-28",
+          "supports": "Overview of CLIA federal standards applicable to laboratories testing human specimens, including the partnership among CDC, CMS and FDA."
+        }
+      ],
+      "tags": ["leadership", "staffing", "competency", "training", "supervision", "human resources", "just culture", "laboratory management"],
+      "version": "1.0.0",
+      "updated": "2026-12-28",
+      "review_status": "educator-review-required",
+      "disclaimer": "Educational training summary. Not a clinical protocol, accredited standard, or substitute for the local laboratory's validated procedures and qualified review."
+    },
+    {
+      "id": "mgmt-documentation-records",
+      "title": "Documentation, Medical Records and Report Integrity",
+      "subtitle": "Accurate, attributable and timely records are the evidence of testing and care",
+      "level": "beginner",
+      "summary": "The laboratory record is the evidence that testing was requested, performed, verified and reported correctly. It supports patient care, continuity, regulatory compliance and payment. This document explains what a complete record contains, how to report and amend results without losing traceability, how retention and privacy apply, and how documentation connects to billing compliance. It is an educational overview; privacy and billing laws and contractual requirements vary, so local policy and compliance advice should be followed.",
+      "sections": [
+        {
+          "heading": "What the record must show",
+          "body": "A complete laboratory record allows another person to reconstruct what happened and why. It begins with an authorised request or order that identifies the patient, the test and the clinical reason where required, and continues through specimen collection, transport, receipt, accessioning, processing, testing, quality control, review and reporting. It should capture who did each step and when, any deviations or problems, and the results of critical-result communications. Records should be made at the time of the activity, or as soon as practicable, and should be legible, attributable and unambiguous. In electronic systems, access controls and audit trails protect the record and show who viewed or changed it. A result that cannot be linked to a valid order, a traceable specimen and the supporting quality checks is vulnerable in any review."
+        },
+        {
+          "heading": "Reports, critical results and amendments",
+          "body": "A final report should identify the patient and specimen, the test performed, the result with units, the reference interval or decision limit applicable to the method, the reporting laboratory, the date and time, and the person who released it. Reference intervals and interpretive thresholds are method- and population-specific, so they should be verified or established locally rather than copied from another laboratory. Where relevant, the report should state limitations, the measuring interval and interpretive comments within the laboratory's competence. Critical results should be communicated promptly, with the recipient, time and read-back documented. If a report must be changed after release, the laboratory should issue an amended report that preserves the original result, explains the reason for the change and identifies who authorised it; the clinician should be notified if patient care may be affected."
+        },
+        {
+          "heading": "Retention, privacy and access",
+          "body": "Records must be kept for the period required by applicable regulations, accreditation requirements, payer contracts and the laboratory's policy, and must remain retrievable throughout that period. Storage should protect against loss, unauthorised access and alteration, with backup and disaster-recovery arrangements for electronic systems. Access should be limited to staff and authorised recipients with a legitimate need, and release of results should follow local privacy rules and, where required, patient authorisation. Downtime procedures should allow testing and reporting to continue safely and should generate records that can be reconciled with the electronic system afterwards. Destruction should be secure and documented. Privacy and healthcare law vary by jurisdiction; the laboratory should follow institutional policy and seek compliance advice rather than relying on general summaries."
+        },
+        {
+          "heading": "Compliance and billing documentation",
+          "body": "Documentation also underpins accurate billing. Laboratories should be able to show that a test was ordered, that it was medically necessary where required, that it was actually performed and verified, and that the coding reflects what was done. Routine practices such as add-on testing, reflex testing and standing orders should follow documented rules and local requirements. Unbundling, upcoding, billing for tests not performed and ordering without adequate documentation are recognised compliance risks. A laboratory compliance programme typically includes leadership oversight, written policies, training, monitoring and auditing, a route for reporting concerns and a process for correcting problems. The HHS Office of Inspector General publishes general compliance programme guidance for health care, including laboratory risk areas; it is voluntary guidance, not a substitute for legal or coding advice."
+        },
+        {
+          "heading": "Common failures and controls",
+          "body": "Frequent documentation problems include tests added without a documented order, results released before review, critical-result calls that are not recorded, amendments made without traceability, entries completed late or copied forward, and records that cannot be located when needed. Controls include structured order-entry checks, positive patient identification, review before release, a critical-result log, amendment workflows that retain the original, audit-trail review and periodic record audits. Quality indicators such as missing order documentation, corrected report rates and critical-result notification timeliness make these problems visible. When a documentation failure occurs, the first questions are whether patient care was affected and what in the workflow allowed the gap; the response should correct the record honestly and fix the process."
+        }
+      ],
+      "key_points": [
+        "Report only what was performed and verified; keep the original and any amendment traceable.",
+        "Reference intervals and interpretive limits are method-, population- and laboratory-specific.",
+        "Critical-result communication should be documented with time, recipient and read-back.",
+        "Billing must match the order and the testing actually performed; compliance is a shared responsibility.",
+        "Retention, privacy and release requirements follow applicable law, accreditation rules and institutional policy."
+      ],
+      "red_flags": [
+        "A result released without a documented order or verified specimen.",
+        "A report altered after release without an amended report or notification.",
+        "No documentation of a critical-result communication.",
+        "Records completed after the fact or backdated."
+      ],
+      "troubleshooting": [
+        {
+          "problem": "A critical result was communicated but the call is not documented.",
+          "checks": [
+            "Confirm whether the result was communicated and to whom, and contact the recipient if uncertain",
+            "Record the facts and the time of the enquiry without backdating the original record",
+            "Report the event and identify why the log or documentation step was missed",
+            "Review other critical results from the same period for similar gaps"
+          ],
+          "escalate_if": "The patient may not have received the result or may have been harmed."
+        },
+        {
+          "problem": "A result needs to be corrected after the final report has been released.",
+          "checks": [
+            "Verify the correct result and the reason for the change, and preserve the original report",
+            "Issue an amended report with the correction, reason and authorisation",
+            "Notify the clinician promptly if care may have been affected",
+            "Review the root cause and monitor corrected-report quality indicators"
+          ],
+          "escalate_if": "A wrong result may have been acted on or patient harm is possible."
+        }
+      ],
+      "common_errors": [
+        "Backdating entries or completing records from memory at the end of a shift.",
+        "Copying forward previous results or comments without rechecking them.",
+        "Amending a report without notifying the clinician or retaining the original.",
+        "Billing for tests that were not ordered, performed or verified."
+      ],
+      "teaching_case": {
+        "prompt": "Synthetic teaching case: A clinician requests an add-on test after a biochemistry report has been finalised. The result is entered into the laboratory information system and filed as a separate result, but no amended report is issued and the clinician is not notified. The result is abnormal. What should happen?",
+        "analysis": "The abnormal add-on result should be communicated promptly and an amended report should be issued that includes the new result, retains the original report and explains the addition. If the delay or the absence of notification could have affected care, the clinician should be informed explicitly. The laboratory should review how add-on requests are received and authorised, how results are appended to reports, and whether the workflow made notification likely to be missed. A record audit and a quality indicator for add-on reporting can help prevent recurrence.",
+        "lessons": [
+          "An add-on result is a reportable result; filing it silently is not sufficient.",
+          "Amendments must preserve the original and be communicated when care may be affected.",
+          "Workflow design, not individual vigilance alone, determines whether add-ons are handled safely."
+        ]
+      },
+      "citations": [
+        {
+          "title": "Laboratory quality management system: handbook",
+          "publisher": "World Health Organization",
+          "url": "https://www.who.int/publications/i/item/9789241548274",
+          "accessed": "2026-12-28",
+          "supports": "Quality-system guidance on records, reports, documentation, retention and the control of laboratory information."
+        },
+        {
+          "title": "State Operations Manual Appendix C: Survey Procedures and Interpretive Guidelines for Laboratories and Laboratory Services",
+          "publisher": "Centers for Medicare & Medicaid Services",
+          "url": "https://qsep.cms.gov/data/128/CLIABasicAccessible.pdf",
+          "accessed": "2026-12-28",
+          "supports": "CLIA interpretive guidance on test requests, specimen records, result reporting, critical results, record retention and report content."
+        },
+        {
+          "title": "General Compliance Program Guidance",
+          "publisher": "U.S. Department of Health and Human Services, Office of Inspector General",
+          "url": "https://oig.hhs.gov/documents/compliance-guidance/1135/HHS-OIG-GCPG-2023.pdf",
+          "accessed": "2026-12-28",
+          "supports": "General compliance programme guidance for health care, including compliance programme elements, risk areas relevant to clinical laboratories and the voluntary nature of the guidance."
+        }
+      ],
+      "tags": ["documentation", "medical records", "report integrity", "critical results", "amendments", "retention", "compliance", "billing"],
+      "version": "1.0.0",
+      "updated": "2026-12-28",
+      "review_status": "educator-review-required",
+      "disclaimer": "Educational training summary. Not legal advice. Not a clinical protocol, accredited standard, or substitute for the local laboratory's validated procedures, qualified review and applicable privacy and billing requirements."
+    },
+    {
+      "id": "mgmt-informed-consent-genetic-privacy",
+      "title": "Informed Consent, Genetic Privacy and Ethical Return of Results",
+      "subtitle": "Consent that explains uncertainty, privacy that protects families, and reporting that respects limits",
+      "level": "advanced",
+      "summary": "Genetic testing can reveal information about a patient that also has meaning for relatives, and sometimes information that was not expected. Consent, privacy and return-of-results practices therefore need to be clear, documented and proportionate. This document explains what consent for genetic testing should cover, how secondary findings are handled, what genetic privacy and anti-discrimination protections do and do not cover, and the ethical tensions that laboratories and clinicians should anticipate. It is general education, not legal advice or a substitute for institutional policy, genetic counselling and applicable law.",
+      "sections": [
+        {
+          "heading": "Consent as a process, not a signature",
+          "body": "Informed consent is the ongoing conversation that allows a person to decide whether to have a genetic test and what to do with the results. It should cover the purpose and type of testing - screening or diagnostic, targeted, panel, exome or genome - the benefits, risks and limitations, the kinds of results that may come back (including uncertain and secondary findings), implications for relatives, data storage and use, costs and alternatives, and the right to decline or withdraw. Capacity, age and parental involvement need explicit consideration, especially for children and prenatal or carrier testing. Consent should be documented at ordering or accessioning, and re-consent may be needed if the test or its scope changes."
+        },
+        {
+          "heading": "Secondary findings and return of results",
+          "body": "Secondary findings are pathogenic or likely pathogenic variants in genes unrelated to the original indication but relevant to health. The ACMG SF v3.2 policy statement defines a minimum list of gene-phenotype pairs with established interventions, updates the list regularly, and recommends reporting only pathogenic or likely pathogenic variants, with a small number of specified exceptions; variants of uncertain significance are not returned as secondary findings. The policy also states that reporting secondary findings is not a substitute for indication-based diagnostic testing or population screening. Laboratories should have a clear policy on whether secondary findings are offered, how patient preferences are documented, and how results are returned, usually through the ordering clinician and genetic counselling. Findings in children and findings with reproductive implications need particular care."
+        },
+        {
+          "heading": "Privacy and genetic discrimination",
+          "body": "Genetic information is sensitive health information. In the United States, individually identifiable genetic information held by covered entities is generally treated as protected health information under the HIPAA Privacy Rule; other countries have their own data-protection laws. The Genetic Information Nondiscrimination Act (GINA) of 2008 adds specific protections: Title I restricts health insurers from using genetic information for eligibility, coverage, underwriting or premium decisions and from requesting genetic testing; Title II restricts employers from using genetic information in employment decisions or requesting it. GINA does not cover life, disability or long-term care insurance, and there are exceptions, including the military; state laws may add protections. Because genetic information is shared within families, confidentiality and the patient's wishes must be balanced carefully when relatives ask about their own risk."
+        },
+        {
+          "heading": "Ethical tensions",
+          "body": "Uncertainty is the central ethical challenge in genomic testing. A variant of uncertain significance can be frightening or reassuring in ways the evidence does not justify. Prenatal screening and diagnostic testing raise questions about what is tested for, what choices are available and what support exists, including for conditions with a wide range of outcomes. Testing can reveal non-paternity, consanguinity or a mismatch between assumed and biological relationships, and secondary findings may raise health risks for relatives who did not consent. Cultural and religious values, health literacy, cost and access shape how results are understood. The laboratory's responsibility is to report accurately and with clear limits, and to ensure that consent, counselling and communication are adequate for the complexity of the test."
+        },
+        {
+          "heading": "Laboratory practice",
+          "body": "The laboratory should verify that consent and authorisation are in place before testing, release results only to authorised recipients, and protect genetic data from unauthorised access or disclosure. Reports should state the assay scope and limitations and should avoid language that presents uncertain results as diagnoses. Requests to interpret a result for a relative, or to disclose a proband's result, should go through the proper consent and genetics channels. Policies should address refusal, withdrawal of consent, storage and secondary use of samples and data, recontact and reanalysis. Staff should be trained in these requirements and in the ethical communication of uncertainty, and privacy or consent incidents should be reported and investigated. Genetic counselling and clinical genetics are partners in this work, not optional extras."
+        }
+      ],
+      "key_points": [
+        "Consent should cover scope, limits, possible uncertain and secondary results, family implications and data use.",
+        "Secondary findings are a policy choice; only predefined actionable pathogenic or likely pathogenic variants are returned, not VUS.",
+        "GINA protects against genetic discrimination in health insurance and employment but has significant gaps; other laws may apply.",
+        "Genetic results can affect relatives; handle disclosure carefully through the patient and genetics services.",
+        "The laboratory reports findings and limits; genetic counselling supports interpretation and decisions."
+      ],
+      "red_flags": [
+        "Testing performed without documented consent or authorisation.",
+        "A variant of uncertain significance presented or treated as a diagnosis.",
+        "Results disclosed to relatives, employers or others without an appropriate basis.",
+        "Claims that GINA protects against all forms of genetic discrimination."
+      ],
+      "troubleshooting": [
+        {
+          "problem": "A genetic test has been ordered or performed but consent is not documented.",
+          "checks": [
+            "Confirm the ordering process and whether consent was obtained elsewhere",
+            "Pause testing or reporting as required by local policy until the position is clarified",
+            "Contact the ordering clinician and document the resolution",
+            "Escalate to the laboratory director or genetics service if consent cannot be established"
+          ],
+          "escalate_if": "Testing has already been performed or reporting is urgent and consent cannot be verified."
+        },
+        {
+          "problem": "A relative asks the laboratory to disclose or interpret a patient's genetic result.",
+          "checks": [
+            "Verify the legal and consent basis for any disclosure and refer to institutional policy",
+            "Refer the relative to the patient, the ordering clinician or genetic counselling",
+            "Do not provide informal interpretation of another person's result",
+            "Document the request and the response"
+          ],
+          "escalate_if": "There is a concern about harm, a minor, or a specific legal or regulatory obligation to disclose."
+        }
+      ],
+      "common_errors": [
+        "Treating consent as a formality or an administrative step.",
+        "Reporting a VUS as if it explained the patient's condition.",
+        "Overstating GINA or assuming it covers all insurance and employment situations.",
+        "Sharing genetic information with family members or others without authorisation."
+      ],
+      "teaching_case": {
+        "prompt": "Synthetic teaching case: An adult with unexplained cardiomyopathy consents to exome sequencing, including a documented preference to receive secondary findings. The result includes a pathogenic variant in a cancer-predisposition gene on the ACMG secondary findings list, unrelated to the cardiomyopathy. What should happen?",
+        "analysis": "The laboratory should report the primary and secondary findings in accordance with its consent and reporting policy, with clear information on the evidence and implications. The result should be returned through the ordering clinician, with referral to genetic counselling to discuss surveillance, family testing and uncertainty. The laboratory should not contact relatives directly without an appropriate basis or consent. The patient's preference should be documented, and the report should make clear that the finding was not the reason for testing.",
+        "lessons": [
+          "Secondary findings should be anticipated in consent and returned through a defined pathway.",
+          "A finding in one person has implications for relatives, but disclosure must respect consent and privacy.",
+          "Clear reporting and genetic counselling support informed decisions without the laboratory prescribing care."
+        ]
+      },
+      "citations": [
+        {
+          "title": "Points to consider for informed consent for genome/exome sequencing",
+          "publisher": "Genetics in Medicine (via PubMed); ACMG Board of Directors",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/23970068/",
+          "accessed": "2026-12-28",
+          "supports": "ACMG policy statement on the need for and content of informed consent before clinical genome and exome sequencing for germline testing."
+        },
+        {
+          "title": "Genetic Discrimination",
+          "publisher": "National Human Genome Research Institute (NIH)",
+          "url": "https://www.genome.gov/about-genomics/policy-issues/Genetic-Discrimination",
+          "accessed": "2026-12-28",
+          "supports": "Overview of GINA protections in health insurance and employment, and the gaps in coverage such as life, disability and long-term care insurance and military exceptions."
+        },
+        {
+          "title": "ACMG SF v3.2 list for reporting of secondary findings in clinical exome and genome sequencing: A policy statement of the American College of Medical Genetics and Genomics (ACMG)",
+          "publisher": "Genetics in Medicine (via PubMed Central)",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10524344/",
+          "accessed": "2026-12-28",
+          "supports": "Minimum list of actionable secondary-finding genes, annual updates, reporting only pathogenic or likely pathogenic variants, exclusion of VUS, and the statement that secondary findings are not a substitute for diagnostic testing or population screening."
+        }
+      ],
+      "tags": ["informed consent", "genetic privacy", "GINA", "secondary findings", "return of results", "prenatal screening", "ethics", "genetic counselling"],
+      "version": "1.0.0",
+      "updated": "2026-12-28",
+      "review_status": "educator-review-required",
+      "disclaimer": "Educational training summary, not legal advice. Not a clinical protocol, accredited standard, or substitute for the local laboratory's validated procedures, qualified review, genetic counselling and applicable privacy law."
+    },
+    {
+      "id": "mgmt-biosafety-risk-assessment",
+      "title": "Biosafety Levels, Risk Assessment and Containment Principles",
+      "subtitle": "Matching practices, equipment and facility design to the actual risk of the work",
+      "level": "beginner",
+      "summary": "Biosafety is the practical application of risk assessment to work with biological agents. It combines practices, safety equipment and facility design so that the risk to staff, the community and the environment is reduced to a level appropriate to the work. This document explains risk assessment, the concept of biosafety levels, the main containment principles and the roles that make a biosafety programme work. It is deliberately principle-level and does not describe operational procedures for hazardous agents; local regulations, national guidance and institutional policies govern the specifics.",
+      "sections": [
+        {
+          "heading": "Risk assessment comes first",
+          "body": "Biosafety begins with a structured assessment of the work, not with a label attached to an organism. The assessment considers the agent or specimen and its risk group, the procedures to be performed and whether they could generate aerosols or involve sharps, the concentration and volume of material, the route of exposure, the susceptibility of the people doing the work, and the surrounding environment. The result is a set of controls proportionate to the risk. WHO's Laboratory biosafety manual, fourth edition, emphasises a risk- and evidence-based approach in which assessment is repeated when the agent, procedure, scale or context changes; the CDC/NIH BMBL similarly frames biosafety as protocol-driven risk assessment. The assessment should be documented and reviewed with the people who will do the work."
+        },
+        {
+          "heading": "Biosafety levels and containment",
+          "body": "Biosafety levels are combinations of practices, safety equipment and facility design, organised by the degree of protection they provide. In the BMBL framework, BSL-1 is suitable for well-characterised agents that present minimal risk to immunocompetent adults; BSL-2 adds practices and equipment for agents associated with human disease, including many clinical specimens; BSL-3 and BSL-4 add progressively more stringent practices, engineering controls and facility design for high-consequence agents. Higher levels build on the lower ones. The level is selected for the specific work, not simply for the organism's name: a procedure that generates aerosols may need more containment than routine handling of the same specimen. Primary barriers protect the worker and the immediate environment - for example, biological safety cabinets and personal protective equipment - while secondary barriers such as access control, airflow and facility design protect the wider environment."
+        },
+        {
+          "heading": "Clinical laboratory biosafety",
+          "body": "Routine work with clinical specimens is generally performed with standard precautions and BSL-2 practices, but the details depend on the specimen, the agent and the procedure. Hand hygiene, safe sharps practice, careful specimen handling, appropriate personal protective equipment, spill procedures, decontamination and waste management are foundational. Procedures that may generate aerosols, such as some centrifuging, vortexing, pipetting or culture work, need controls that prevent inhalation exposure. Clinical specimens may contain unrecognised pathogens, so risk assessment should not depend only on a known diagnosis. In molecular laboratories, contamination control and pathogen containment are different problems; both need attention. Point-of-care and field settings require equivalent thought, adapted to the available facilities, transport and supervision."
+        },
+        {
+          "heading": "Programme and roles",
+          "body": "A biosafety programme needs ownership and structure. A biosafety officer or committee, depending on the size of the organisation, coordinates risk assessments, policies, training, incident review and liaison with occupational health and facilities. Each laboratory area should have clear responsibilities for containment equipment, maintenance, waste, decontamination, inventory and emergency response. Training should be specific to the work and should be refreshed when procedures or agents change. Exposure and incident reporting must be simple, timely and non-punitive, with a clear route to occupational health. Drills and review of spills or near misses test whether the plans work in practice. Permits, import/export requirements, select-agent rules and dual-use review may apply to certain work and should be identified early."
+        },
+        {
+          "heading": "Limits and escalation",
+          "body": "This document describes principles, not a permission to perform hazardous work. Containment requirements, required training and approved facilities vary with the agent, the procedure and the jurisdiction, and they may be stricter than general guidance suggests. If the agent or procedure is unfamiliar, if the required containment or equipment is unavailable, or if a procedure would generate aerosols without appropriate controls, the work should stop and the biosafety officer should be consulted. Research, diagnostic and teaching work may have different requirements, and clinical specimens from patients with suspected high-consequence infections need specific protocols and public health involvement. A strong safety culture encourages staff to ask questions and raise concerns before an exposure occurs, and leadership should respond to those concerns with resources and action."
+        }
+      ],
+      "key_points": [
+        "Biosafety is based on protocol-specific risk assessment, not organism labels alone.",
+        "Biosafety levels combine practices, equipment and facility design; higher levels build on lower ones.",
+        "Routine clinical specimen work generally uses standard precautions and BSL-2 practices, with added controls for aerosols and high-consequence agents.",
+        "Containment relies on engineering controls and safe practice, with PPE as a layer rather than the only barrier.",
+        "Know when to stop and escalate for an unfamiliar agent or procedure."
+      ],
+      "red_flags": [
+        "BSL-1 practices used for work that requires BSL-2 precautions.",
+        "No risk assessment for a new agent, procedure or scale of work.",
+        "Aerosol-generating procedures performed on an open bench without controls.",
+        "Sharps recapped or handled unsafely."
+      ],
+      "troubleshooting": [
+        {
+          "problem": "A specimen or agent is received whose risk is unknown or higher than expected.",
+          "checks": [
+            "Do not proceed with processing until the risk is assessed; consult the biosafety officer",
+            "Review the clinical history, source and any public health information",
+            "Determine whether the work must be referred to a laboratory with appropriate containment",
+            "Document the assessment and the route of transfer"
+          ],
+          "escalate_if": "A high-consequence pathogen is suspected or the required containment is unavailable."
+        },
+        {
+          "problem": "A staff member has a potential exposure, such as a puncture, splash or aerosol event.",
+          "checks": [
+            "Stop work, provide first aid and report the exposure immediately",
+            "Assess the source and the nature of the exposure with occupational health",
+            "Decontaminate the area and preserve relevant records or samples",
+            "Review the incident for system causes and report under local procedures"
+          ],
+          "escalate_if": "There is a percutaneous or mucosal exposure, a high-risk agent, or the person is unwell; seek urgent occupational health advice."
+        }
+      ],
+      "common_errors": [
+        "Assuming all routine clinical specimens can be handled at BSL-1.",
+        "Relying on personal protective equipment instead of engineering controls.",
+        "Performing a new procedure without updating the risk assessment.",
+        "Recapping needles or leaving sharps unattended."
+      ],
+      "teaching_case": {
+        "prompt": "Synthetic teaching case: A laboratory is asked to culture a respiratory specimen from a patient with suspected tuberculosis. A new scientist plans to process it on the open bench using standard BSL-1 practices because 'it is just a sputum sample'. What should happen?",
+        "analysis": "The work involves an agent that may be transmitted by the airborne route, and processing may generate aerosols. The risk assessment should determine the appropriate containment and practices before work begins, which may require a biological safety cabinet, specific precautions and possibly referral to a laboratory with the appropriate facilities and expertise. The scientist should stop and consult the biosafety officer and the laboratory director. The request should be managed as a protocol-specific risk decision, not as a routine bench task, and the outcome documented.",
+        "lessons": [
+          "The organism and the procedure both determine containment; 'just a specimen' is not a risk assessment.",
+          "When in doubt, stop and escalate before exposure occurs.",
+          "Referral to a suitably equipped laboratory may be the safest and most appropriate action."
+        ]
+      },
+      "citations": [
+        {
+          "title": "Laboratory biosafety manual, 4th edition",
+          "publisher": "World Health Organization",
+          "url": "https://www.who.int/publications/i/item/9789240011311",
+          "accessed": "2026-12-28",
+          "supports": "Risk- and evidence-based biosafety principles, risk assessment, core requirements and containment controls for laboratory work."
+        },
+        {
+          "title": "Biosafety in Microbiological and Biomedical Laboratories (BMBL), 6th Edition",
+          "publisher": "Centers for Disease Control and Prevention and National Institutes of Health",
+          "url": "https://www.cdc.gov/labs/bmbl/",
+          "accessed": "2026-12-28",
+          "supports": "Biosafety levels, protocol-driven risk assessment, containment practices and a clinical laboratory biosafety appendix."
+        },
+        {
+          "title": "Laboratory quality management system: handbook",
+          "publisher": "World Health Organization",
+          "url": "https://www.who.int/publications/i/item/9789241548274",
+          "accessed": "2026-12-28",
+          "supports": "Quality-management context for laboratory safety, including responsibilities, training, incident reporting and a safe working environment."
+        }
+      ],
+      "tags": ["biosafety", "risk assessment", "biosafety levels", "containment", "BSL-2", "clinical laboratory safety", "training"],
+      "version": "1.0.0",
+      "updated": "2026-12-28",
+      "review_status": "educator-review-required",
+      "disclaimer": "Educational training summary at the level of principles. Not a clinical protocol or operational hazardous-procedures guide; follow local regulations, national guidance, institutional policy and trained biosafety advice."
+    },
+    {
+      "id": "mgmt-chemical-electrical-fire-safety",
+      "title": "Chemical, Electrical and Fire Safety in the Laboratory",
+      "subtitle": "Engineering controls, safe work practices and emergency readiness for physical hazards",
+      "level": "beginner",
+      "summary": "Laboratories handle flammable solvents, corrosive reagents, electrical equipment, compressed gases and heat sources. Most serious incidents are preventable through engineering controls, safe work practices and emergency readiness. This document outlines the principles for chemical, electrical and fire safety: identifying hazards, controlling them in the right order, maintaining equipment and emergency systems, and reporting near misses. It is general safety education, not a substitute for local safety policies, safety data sheets or regulatory requirements.",
+      "sections": [
+        {
+          "heading": "Chemical safety",
+          "body": "Chemical safety starts with knowing what is present. Containers should be labelled, safety data sheets should be accessible, and the inventory should identify hazardous properties such as flammability, corrosivity, toxicity, reactivity and incompatibility. The hierarchy of controls puts elimination and substitution first, then engineering controls such as fume hoods and ventilation, then administrative controls and finally personal protective equipment. A written chemical hygiene plan sets out standard operating procedures, control measures, training, emergency procedures and provisions for particularly hazardous substances such as carcinogens and reproductive toxins. Storage should separate incompatible chemicals, and spills and waste should be managed with the right materials. Exposure limits and monitoring may apply. Personal protective equipment is important, but it should not be the only thing standing between a worker and a hazard."
+        },
+        {
+          "heading": "Electrical safety",
+          "body": "Electrical equipment should be suitable for its location, properly installed, grounded and maintained. Damaged cords, cracked plugs, missing covers and modified equipment should be removed from service and repaired by authorised staff rather than patched. Outlets should not be overloaded, and extension leads should not be daisy-chained or used as permanent wiring. Areas with water or wet hands need appropriate protection, such as ground-fault protection, and electrical equipment should be kept away from sinks and spills. Live parts must be guarded, and working space around panels and equipment must remain clear. Only qualified staff should service or open electrical equipment; lockout and tagout principles apply when equipment must be de-energised for maintenance. Unusual smells, buzzing, overheating or repeated tripping are reasons to stop and escalate to facilities, not to ignore."
+        },
+        {
+          "heading": "Fire safety",
+          "body": "Fire needs fuel, oxygen and an ignition source. Laboratories contain all three: flammable solvents and gases, paper and plastic, hot plates, ovens, autoclaves, electrical equipment, static and open flames. Flammable liquids should be stored in appropriate cabinets away from heat and ignition sources, and quantities at the bench kept to what is needed. Portable fire extinguishers must be matched to the classes of fire anticipated, located so they are readily accessible, inspected monthly and maintained annually, with staff trained in their general use and in the hazards of fighting incipient fires. Fire detection, alarms, evacuation routes and drills should be in place, and staff should know when to evacuate rather than attempt to fight a fire. Good housekeeping, maintenance of heating equipment and care with compressed gases reduce ignition risk."
+        },
+        {
+          "heading": "Emergency readiness",
+          "body": "Plans are only useful if people know them and have practised them. Emergency readiness includes accessible eyewash stations and safety showers, spill kits, first-aid supplies, fire extinguishers, clear evacuation routes and a communication plan. Staff should know how to raise the alarm, isolate equipment if it is safe to do so, evacuate and account for colleagues. Spill response should follow the safety data sheet and local procedure, with appropriate protective equipment and waste handling; large or dangerous spills should be left to trained responders. Exposures and near misses should be reported and reviewed, and the area restocked and cleaned afterwards. Drills and walkthroughs reveal blocked exits, missing equipment and unclear roles before an emergency does. The occupational health route for exposure and injury should be clear."
+        },
+        {
+          "heading": "Culture and continuous improvement",
+          "body": "Safety is a shared responsibility and a culture, not a binder. Staff should be able to report hazards, near misses and unsafe conditions without fear, because those reports are leading indicators of harm. Regular safety walkthroughs, equipment inspections, training and review of incidents help keep risks visible. When something goes wrong, the question is what in the design, procedures or resources allowed it, along with any individual accountability for reckless behaviour. Lab managers should model safe practice, provide time and resources for safety tasks, and involve staff in selecting controls. Regulatory requirements vary by country and institution; the local safety office, safety data sheets and applicable regulations are the authoritative sources for specific practices. When a hazard is beyond the laboratory's competence, stop and call for expert help."
+        }
+      ],
+      "key_points": [
+        "Hazard communication, labels, safety data sheets and a written chemical hygiene plan are foundational.",
+        "The hierarchy of controls places elimination and engineering controls ahead of personal protective equipment.",
+        "Electrical safety depends on maintained equipment, guarding, clear working space and removing damaged items from service.",
+        "Extinguishers must be accessible, inspected, maintained and matched to fire classes; staff need training.",
+        "Emergency readiness is practised, not assumed."
+      ],
+      "red_flags": [
+        "Blocked eyewash stations, safety showers or fire extinguishers.",
+        "Unlabelled chemicals or missing safety data sheets.",
+        "Damaged cords, overloaded outlets or daisy-chained extension leads.",
+        "Flammable solvents stored near heat or ignition sources."
+      ],
+      "troubleshooting": [
+        {
+          "problem": "A chemical spill occurs in the laboratory.",
+          "checks": [
+            "Alert people nearby, evacuate the area if needed and consult the safety data sheet",
+            "Contain the spill only if it is safe and you are trained and equipped to do so",
+            "Provide first aid and seek medical attention for any exposure",
+            "Report the incident, restock the spill kit and review how the spill occurred"
+          ],
+          "escalate_if": "The spill is large or uncontrolled, involves a toxic or flammable release, or causes injury or exposure."
+        },
+        {
+          "problem": "Smoke or a burning smell comes from a piece of equipment.",
+          "checks": [
+            "If safe, switch off and isolate the equipment; do not use water on electrical equipment",
+            "Raise the alarm and follow the evacuation plan; call emergency services for any fire or smoke",
+            "Report the event and prevent use of the equipment until it is inspected",
+            "Review the cause and whether other equipment or electrical loads are at risk"
+          ],
+          "escalate_if": "There is any fire, smoke, arcing or visible damage; evacuate and call for help."
+        }
+      ],
+      "common_errors": [
+        "Using personal protective equipment as a substitute for engineering controls.",
+        "Storing flammable chemicals near heat sources or inappropriately.",
+        "Overloading outlets or using damaged electrical equipment.",
+        "Blocking emergency equipment or exits with stored items."
+      ],
+      "teaching_case": {
+        "prompt": "Synthetic teaching case: A scientist notices a tray of flammable solvent left on a bench next to a hot plate that was switched on earlier. Nothing has happened, but the bench is busy and the solvent has been there for an hour. What should happen?",
+        "analysis": "This is a near miss with serious potential. The immediate action is to move the solvent to a suitable flammable-storage location and ensure the hot plate is off and not used until the situation is reviewed. The solvent should be checked against the hot plate's maximum surface temperature and the laboratory's storage rules. The near miss should be reported and reviewed: how did the tray end up next to the hot plate, why was it left there, and what design or workflow change would prevent it? Blaming an individual is less useful than fixing the setup and reinforcing safe habits.",
+        "lessons": [
+          "Near misses are free lessons; reporting them prevents more serious events.",
+          "Physical separation of flammables and ignition sources is a design issue, not only a personal one.",
+          "Reviewing how the situation arose is more effective than blame."
+        ]
+      },
+      "citations": [
+        {
+          "title": "29 CFR 1910.1450 - Occupational exposure to hazardous chemicals in laboratories",
+          "publisher": "Occupational Safety and Health Administration (via Legal Information Institute, Cornell Law School)",
+          "url": "https://www.law.cornell.edu/cfr/text/29/1910.1450",
+          "accessed": "2026-12-28",
+          "supports": "Requirements for a written chemical hygiene plan, standard operating procedures, engineering controls, training, hazard identification and medical consultation in laboratories."
+        },
+        {
+          "title": "29 CFR 1910.303 - General (design safety standards for electrical systems)",
+          "publisher": "Occupational Safety and Health Administration (via Legal Information Institute, Cornell Law School)",
+          "url": "https://www.law.cornell.edu/cfr/text/29/1910.303",
+          "accessed": "2026-12-28",
+          "supports": "Requirements for examination, installation, guarding of live parts, working space, markings and safe use of electrical equipment."
+        },
+        {
+          "title": "29 CFR 1910.157 - Portable fire extinguishers",
+          "publisher": "Occupational Safety and Health Administration (via Legal Information Institute, Cornell Law School)",
+          "url": "https://www.law.cornell.edu/cfr/text/29/1910.157",
+          "accessed": "2026-12-28",
+          "supports": "Requirements for portable fire extinguisher placement, monthly inspection, annual maintenance, hydrostatic testing and employee training."
+        }
+      ],
+      "tags": ["chemical safety", "electrical safety", "fire safety", "safety data sheets", "engineering controls", "emergency preparedness", "laboratory safety"],
+      "version": "1.0.0",
+      "updated": "2026-12-28",
+      "review_status": "educator-review-required",
+      "disclaimer": "Educational training summary. Not a clinical protocol, safety manual, or substitute for local safety policies, safety data sheets, training and applicable occupational health and safety regulations."
+    },
+    {
+      "id": "mgmt-incident-reporting-just-culture",
+      "title": "Incident Reporting, Just Culture and Learning from Error",
+      "subtitle": "Building a system where the truth about errors reaches the people who can fix it",
+      "level": "intermediate",
+      "summary": "Errors and near misses are inevitable in complex laboratory work; what matters is whether the organisation hears about them and learns. Incident reporting, just culture and open disclosure are the mechanisms that turn individual experience into system improvement. This document explains what should be reported, how just culture distinguishes different types of behaviour, how reports are investigated and closed, and how to communicate with patients and families. It is an educational overview; local policy, privacy law and regulatory reporting requirements govern the specifics.",
+      "sections": [
+        {
+          "heading": "What should be reported",
+          "body": "A useful reporting system captures more than events that reach a patient. Near misses - errors caught before harm - are particularly valuable because they reveal hazards without the distress of injury. Reports should cover patient-safety incidents, adverse events, exposures, quality-control failures, specimen and identification problems, delayed or missed critical results, device and information-system failures, and security or privacy breaches. Staff should know how and where to report, and how quickly. Common barriers include fear of blame, time pressure, unclear reporting routes, the belief that 'someone else will report it', and routines that normalise risk. Leadership can reduce these barriers by making reporting simple, acknowledging reports, and showing that reports lead to change. Reporting is not the endpoint; learning and improvement are."
+        },
+        {
+          "heading": "Just culture",
+          "body": "Just culture is the practical balance between no-blame and accountability. It distinguishes human error, such as a slip or lapse; at-risk behaviour, such as taking a shortcut that is tolerated or not recognised as risky; and reckless behaviour, such as knowingly ignoring a required safety step. The response is based on the behaviour, not on the severity of the outcome: a reckless act can warrant action even if no one was harmed, while an honest error in a poorly designed process should not be punished. AHRQ describes a culture of safety as one with a blame-free environment for reporting, collaboration across ranks and organisational commitment to resources. Leaders shape this culture through what they investigate, what they tolerate and how they respond. Just culture does not mean that anything goes; it means accountability is proportionate, transparent and fair."
+        },
+        {
+          "heading": "From report to learning",
+          "body": "Every report needs triage. Serious events require immediate containment, notification of clinical leaders and, where relevant, disclosure to the patient. Lower-risk events may be reviewed proportionately or aggregated to look for patterns. Investigation should look at the system and human factors, not just the last person in the chain, and should involve the people who do the work. The reporter should receive feedback - what happened next, what was found and what changed - because feedback sustains reporting. Actions should have owners and dates and should be monitored for effectiveness. WHO guidance on patient safety incident reporting notes that incident data have important limitations, including under-reporting and variation in reporting practice, so they should be interpreted with caution and combined with audits, quality indicators and other safety data. The point of the report is to change the system, not just to record the event."
+        },
+        {
+          "heading": "Disclosure and communication",
+          "body": "When an incident affects a patient, open disclosure is part of good care. It should be timely, factual and led by someone with the appropriate role and knowledge. The conversation should acknowledge what is known, what is not yet known, what is being done to investigate and prevent recurrence, and what support is available. An apology or expression of sympathy is appropriate; speculation about cause or blame should be avoided. The patient's and family's questions should be invited and answered honestly, and the discussion documented. In some situations, the laboratory's result has been released to a clinician, and communication should flow through the clinical team while the laboratory provides the technical facts. Staff involved in an incident also need support; they may be distressed and may hesitate to report again if they feel abandoned by the organisation."
+        },
+        {
+          "heading": "External reporting and governance",
+          "body": "Not every incident stops at the laboratory door. Public health notifiable diseases, certain occupational exposures, device malfunctions, serious safety events and privacy breaches may require external reporting to public health authorities, regulators, accreditation bodies, occupational health services or other agencies. The laboratory should know which events trigger external reporting, who is responsible and the timelines; internal investigation should begin immediately rather than waiting for external processes. Reporting must respect privacy and confidentiality rules, and information should be shared only with those who need it. Governance through management review, quality indicators and audit ensures that recurring themes are addressed at the right level. Leaders should ask not only how many reports were received but what was learned and what changed, and should protect staff who report concerns in good faith."
+        }
+      ],
+      "key_points": [
+        "Report near misses and errors promptly; the goal is learning, not blame.",
+        "Just culture distinguishes human error, at-risk behaviour and reckless behaviour, and responds accordingly.",
+        "Incident reports are a biased sample; combine them with audits, quality indicators and patient feedback.",
+        "Close the loop: give feedback to reporters, act on findings and monitor effectiveness.",
+        "Open disclosure should be timely, factual, supportive and documented."
+      ],
+      "red_flags": [
+        "No feedback to people who report incidents.",
+        "Disciplinary action for errors caused by system conditions.",
+        "Low reporting rates treated as evidence of safety.",
+        "Patients and families not informed of harm or near harm."
+      ],
+      "troubleshooting": [
+        {
+          "problem": "Staff say they are afraid to report errors and near misses.",
+          "checks": [
+            "Ask staff what happened after previous reports and what would make reporting safer",
+            "Review whether reports have been used for blame or whether feedback has been absent",
+            "Simplify the reporting route and protect confidentiality where appropriate",
+            "Share examples of reports that led to real changes and escalate persistent cultural concerns"
+          ],
+          "escalate_if": "Fear of reporting is widespread or staff describe pressure to conceal errors."
+        },
+        {
+          "problem": "A serious laboratory error is identified, such as a wrong result being released.",
+          "checks": [
+            "Contain the risk: notify the clinical team promptly, correct the report and support the patient",
+            "Preserve records and specimens and begin an investigation focused on system and human factors",
+            "Provide open disclosure through the appropriate clinical and organisational route",
+            "Check external reporting requirements and support the staff involved"
+          ],
+          "escalate_if": "Patient harm is possible or has occurred; immediate escalation to leadership and clinical teams is required."
+        }
+      ],
+      "common_errors": [
+        "Using incident reports as a basis for discipline rather than learning.",
+        "Reporting only events that caused harm and ignoring near misses.",
+        "Investigating to find a person to blame rather than a system cause.",
+        "Collecting reports without feedback, action or closure."
+      ],
+      "teaching_case": {
+        "prompt": "Synthetic teaching case: A mislabelled chemistry tube is caught at accessioning before any result is reported. The staff member who drew the blood reports it immediately. On review, the labels were printed in a central office, tubes were batched, and the collector had been interrupted several times. What should happen?",
+        "analysis": "The immediate containment is complete because the error was caught before reporting, but the near miss should still be investigated. The review should focus on the conditions that made the error likely - batching, central label printing, interruptions and the absence of a two-identifier check - rather than on the individual who had the courage to report. The laboratory should redesign the collection workflow, monitor a labelling quality indicator and ensure the reporter receives feedback and support. Recognising the report as valuable reinforces a reporting culture.",
+        "lessons": [
+          "Near misses deserve investigation and thanks, not blame.",
+          "System conditions often make individual error predictable.",
+          "Feedback and visible action are what keep staff reporting."
+        ]
+      },
+      "citations": [
+        {
+          "title": "Patient safety incident reporting and learning systems: technical report and guidance",
+          "publisher": "World Health Organization",
+          "url": "https://www.who.int/publications/i/item/9789240010338",
+          "accessed": "2026-12-28",
+          "supports": "Purpose, strengths and limitations of patient safety incident reporting and learning systems, and guidance on using incident data carefully for improvement."
+        },
+        {
+          "title": "Culture of Safety",
+          "publisher": "Agency for Healthcare Research and Quality, PSNet",
+          "url": "https://psnet.ahrq.gov/primer/culture-safety",
+          "accessed": "2026-12-28",
+          "supports": "Patient safety culture, just culture, the distinction among human error, at-risk behaviour and reckless behaviour, and the features of a blame-free reporting environment."
+        },
+        {
+          "title": "Laboratory quality management system: handbook",
+          "publisher": "World Health Organization",
+          "url": "https://www.who.int/publications/i/item/9789241548274",
+          "accessed": "2026-12-28",
+          "supports": "Quality-system guidance on incident and nonconformity management, corrective action, records, audit and continual improvement in laboratories."
+        }
+      ],
+      "tags": ["incident reporting", "just culture", "patient safety", "open disclosure", "near miss", "learning", "root cause analysis", "quality improvement"],
+      "version": "1.0.0",
+      "updated": "2026-12-28",
+      "review_status": "educator-review-required",
+      "disclaimer": "Educational training summary. Not legal advice, a clinical protocol, or a substitute for the local incident reporting, disclosure and privacy policies and qualified review."
+    }
+  ]
+}

@@ -1,0 +1,465 @@
+{
+  "version": "1.0",
+  "questions": [
+    {
+      "id": "q-mol-001",
+      "discipline": "Molecular Diagnostics & Genetics",
+      "type": "mcq",
+      "difficulty": "foundational",
+      "question": "A laboratory measures a DNA extract by spectrophotometry and obtains an A260/A280 ratio of 1.9. Which conclusion is best supported by this result alone?",
+      "options": [
+        "The extract is free of PCR inhibitors and suitable for any molecular assay.",
+        "The extract is likely adequate in purity by this measure, but amplifiability still needs to be demonstrated.",
+        "The DNA is intact and has not degraded during storage.",
+        "The DNA concentration is too low for reliable amplification."
+      ],
+      "answerIndex": 1,
+      "explanation": "A ratio near 1.9 is consistent with reasonably pure DNA, but spectrophotometry is distorted by free nucleotides, residual salts, phenol, ethanol and RNA, and it says nothing about integrity or inhibitors. Amplifiability must be shown functionally, for example by internal-control or spike amplification, and purity expectations are method- and specimen-specific.",
+      "sourceUrls": [
+        "https://academic.oup.com/clinchem/article/71/6/634/8119148",
+        "https://journals.tubitak.gov.tr/biology/vol30/iss2/8/"
+      ],
+      "docIds": ["mol-nucleic-acid-extraction-quality"],
+      "tags": ["interpretation", "extraction", "quality assessment", "spectrophotometry"],
+      "verified": true,
+      "verificationNote": "Checked against MIQE 2.0 guidance on sample quality and inhibitors and the Aygan extraction review; mapped to mol-nucleic-acid-extraction-quality section 3. Distractors reflect common over-interpretations covered in the doc."
+    },
+    {
+      "id": "q-mol-002",
+      "discipline": "Molecular Diagnostics & Genetics",
+      "type": "mcq",
+      "difficulty": "foundational",
+      "question": "In a real-time PCR assay, a patient specimen shows no amplification for the target, but the internal control carried through extraction and amplification also fails. The extraction blank and no-template control are clean. What is the most appropriate interpretation?",
+      "options": [
+        "The patient is negative for the target; the internal control failure can be ignored because the negative controls are clean.",
+        "The specimen is negative but inhibited; report the negative with a comment.",
+        "The target is absent and the internal control failed because the patient has a low viral load.",
+        "The result is invalid; the specimen must be re-extracted or retested before a negative can be reported."
+      ],
+      "answerIndex": 3,
+      "explanation": "When the internal control fails, the run cannot distinguish inhibition or extraction failure from genuine absence of target. Clean negative controls show that contamination is less likely, but they do not rescue the patient result. Re-extract or retest using a validated approach, and do not report a negative until an internal control supports amplifiability.",
+      "sourceUrls": [
+        "https://academic.oup.com/clinchem/article/71/6/634/8119148",
+        "https://www.who.int/publications/i/item/diagnostic-testing-for-sars-cov-2"
+      ],
+      "docIds": ["mol-nucleic-acid-extraction-quality", "mol-pcr-qpcr-contamination"],
+      "tags": ["interpretation", "troubleshooting", "internal control", "inhibition", "invalid result"],
+      "verified": true,
+      "verificationNote": "Checked against MIQE 2.0 control/quality guidance and WHO diagnostic testing guidance; consistent with both mol-nucleic-acid-extraction-quality and mol-pcr-qpcr-contamination."
+    },
+    {
+      "id": "q-mol-003",
+      "discipline": "Molecular Diagnostics & Genetics",
+      "type": "mcq",
+      "difficulty": "intermediate",
+      "question": "Several specimens in one extraction batch show later-than-expected cycle thresholds and reduced amplification efficiency, while the positive control performs normally. Which investigation best helps distinguish inhibition from low target concentration?",
+      "options": [
+        "Repeat the same extracts without any change and accept the repeat if the internal control passes once.",
+        "Test a dilution series and/or re-extract a parallel aliquot using a different validated chemistry, then compare amplification and internal-control performance.",
+        "Increase the number of PCR cycles until the affected specimens amplify.",
+        "Reclassify the specimens as negative because the positive control worked."
+      ],
+      "answerIndex": 1,
+      "explanation": "Inhibition is specimen- or batch-related and can suppress both target and internal control. A dilution series can relieve inhibition (or reveal that target is simply low), and a parallel re-extraction with a different validated chemistry can separate inhibitor carryover from low target. Adding cycles does not fix inhibition and can increase contamination risk; a working positive control only shows that the reagents and instrument can amplify.",
+      "sourceUrls": [
+        "https://academic.oup.com/clinchem/article/71/6/634/8119148",
+        "https://journals.tubitak.gov.tr/biology/vol30/iss2/8/"
+      ],
+      "docIds": ["mol-nucleic-acid-extraction-quality", "mol-pcr-qpcr-contamination"],
+      "tags": ["troubleshooting", "inhibition", "cycle threshold", "dilution", "extraction"],
+      "verified": true,
+      "verificationNote": "Checked against MIQE 2.0 efficiency/quality guidance and the Aygan extraction review; aligned with mol-nucleic-acid-extraction-quality section 4 and mol-pcr-qpcr-contamination section 2."
+    },
+    {
+      "id": "q-mol-004",
+      "discipline": "Molecular Diagnostics & Genetics",
+      "type": "mcq",
+      "difficulty": "foundational",
+      "question": "During a respiratory multiplex run, the no-template control shows late amplification for one target. What should happen to the patient results from that run?",
+      "options": [
+        "Hold the run's results and investigate contamination before any negative or positive result is reported.",
+        "Report negative results because late amplification in a negative control is background noise.",
+        "Report only the positives for the other targets and discard the affected target.",
+        "Repeat the no-template control once; if it is negative, release the run."
+      ],
+      "answerIndex": 0,
+      "explanation": "A positive no-template control is a contamination signal and invalidates the run's negative results until the cause is resolved. Hold all results and investigate reagents, consumables, setup and product handling; repeat with fresh material rather than accepting a single clean repeat. Selectively reporting only some targets from an invalid run is not acceptable.",
+      "sourceUrls": [
+        "https://europepmc.org/article/MED/15015033",
+        "https://academic.oup.com/clinchem/article/71/6/634/8119148"
+      ],
+      "docIds": ["mol-pcr-qpcr-contamination"],
+      "tags": ["safety", "QA", "no-template control", "contamination", "run validity"],
+      "verified": true,
+      "verificationNote": "Checked against the Borst contamination review and MIQE 2.0 control guidance; aligned with mol-pcr-qpcr-contamination section 4 and section 5."
+    },
+    {
+      "id": "q-mol-005",
+      "discipline": "Molecular Diagnostics & Genetics",
+      "type": "mcq",
+      "difficulty": "intermediate",
+      "question": "Why is physical separation of pre-amplification setup from post-amplification product handling a core contamination control in PCR?",
+      "options": [
+        "Separation is required only for quantitative PCR, not for qualitative PCR.",
+        "It prevents inhibition of the polymerase by specimen proteins.",
+        "It removes the need for negative controls in the run.",
+        "Amplified products contain millions of copies of target and can carry over as aerosol or droplet contamination into later reactions."
+      ],
+      "answerIndex": 3,
+      "explanation": "Amplicon carryover is the most efficient source of false-positive contamination because a tiny droplet contains an enormous number of copies. Physically separating pre-PCR setup from post-PCR handling, using dedicated equipment and aliquoting reagents are design controls. Separation does not remove inhibition or replace negative controls.",
+      "sourceUrls": [
+        "https://europepmc.org/article/MED/15015033",
+        "https://www.who.int/publications/i/item/diagnostic-testing-for-sars-cov-2"
+      ],
+      "docIds": ["mol-pcr-qpcr-contamination"],
+      "tags": ["QA", "contamination", "amplicon carryover", "PCR", "workflow"],
+      "verified": true,
+      "verificationNote": "Checked against the Borst contamination review (amplicon and workflow sources) and WHO diagnostic testing guidance; aligned with mol-pcr-qpcr-contamination section 3."
+    },
+    {
+      "id": "q-mol-006",
+      "discipline": "Molecular Diagnostics & Genetics",
+      "type": "mcq",
+      "difficulty": "intermediate",
+      "question": "A laboratory introduces uracil-N-glycosylase (UNG) into its PCR workflow. Which statement best describes what UNG can and cannot do?",
+      "options": [
+        "UNG destroys all contaminating nucleic acid, including genomic DNA and RNA, so cleaning and separation are no longer needed.",
+        "UNG reduces carryover from dU-containing amplicons from earlier runs, but it does not replace workflow separation, cleaning and negative controls.",
+        "UNG prevents specimen inhibition by degrading hemoglobin and heparin.",
+        "UNG increases the amount of target amplified from low-copy specimens."
+      ],
+      "answerIndex": 1,
+      "explanation": "UNG is an adjunct that degrades uracil-containing amplicons from earlier reactions, reducing carryover. It does not destroy native target DNA or RNA, does not remove specimen inhibitors, and cannot replace physical separation, cleaning, aliquoting and negative controls.",
+      "sourceUrls": [
+        "https://academic.oup.com/clinchem/article/71/6/634/8119148",
+        "https://europepmc.org/article/MED/15015033"
+      ],
+      "docIds": ["mol-pcr-qpcr-contamination"],
+      "tags": ["interpretation", "contamination", "UNG", "amplicon carryover"],
+      "verified": true,
+      "verificationNote": "Checked against MIQE 2.0 and the Borst contamination review; UNG is presented as a carryover-reduction measure within a multi-layered contamination strategy, consistent with mol-pcr-qpcr-contamination section 3."
+    },
+    {
+      "id": "q-mol-007",
+      "discipline": "Molecular Diagnostics & Genetics",
+      "type": "mcq",
+      "difficulty": "foundational",
+      "question": "Which statement best describes the principle of Sanger sequencing?",
+      "options": [
+        "It sequences millions of fragments in parallel by detecting light emitted as nucleotides are added to clonal clusters.",
+        "It measures the size of a single PCR product on a gel to infer the sequence.",
+        "It hybridises patient DNA to allele-specific probes to detect one known variant at a time.",
+        "It uses chain-terminating dideoxynucleotides to generate dye-labelled fragments of different lengths, which are separated and detected to read the sequence."
+      ],
+      "answerIndex": 3,
+      "explanation": "Sanger sequencing uses dideoxynucleotides to terminate synthesis at each base, producing dye-labelled fragments separated by capillary electrophoresis; the resulting chromatogram is read as the sequence. Parallel clonal sequencing describes NGS, gel sizing gives fragment length only, and allele-specific probes are a genotyping method.",
+      "sourceUrls": [
+        "https://www.genome.gov/about-genomics/fact-sheets/DNA-Sequencing-Fact-Sheet",
+        "https://www.acgs.uk.com/quality/best-practice-guidelines/"
+      ],
+      "docIds": ["mol-sanger-ngs-basics"],
+      "tags": ["recall", "Sanger sequencing", "principle", "molecular diagnostics"],
+      "verified": true,
+      "verificationNote": "Checked against the NHGRI sequencing fact sheet and the ACGS Sanger sequencing best-practice listing; aligned with mol-sanger-ngs-basics section 1."
+    },
+    {
+      "id": "q-mol-008",
+      "discipline": "Molecular Diagnostics & Genetics",
+      "type": "mcq",
+      "difficulty": "intermediate",
+      "question": "A Sanger chromatogram from a patient shows overlapping peaks at the expected position. The gene has a highly similar pseudogene, and both strands show the same complex pattern. What is the most appropriate next step?",
+      "options": [
+        "Report a heterozygous variant because overlapping peaks always indicate heterozygosity.",
+        "Report the variant as homozygous because the pseudogene also amplified.",
+        "Ignore the result and issue a negative report.",
+        "Investigate primer specificity and pseudogene co-amplification, repeat from a fresh amplification, and consider an alternative method before reporting."
+      ],
+      "answerIndex": 3,
+      "explanation": "Mixed peaks can reflect a true heterozygous variant, but in a gene with a similar pseudogene they can also arise from co-amplification or misalignment. The pattern needs investigation, including primer specificity, fresh amplification, sample identity and an orthogonal method, before any call is reported. Neither a heterozygous call nor a negative report is justified without resolving the pattern.",
+      "sourceUrls": [
+        "https://www.acgs.uk.com/quality/best-practice-guidelines/",
+        "https://www.fda.gov/regulatory-information/search-fda-guidance-documents/considerations-design-development-and-analytical-validation-next-generation-sequencing-ngs-based"
+      ],
+      "docIds": ["mol-sanger-ngs-basics"],
+      "tags": ["troubleshooting", "Sanger sequencing", "pseudogene", "mixed peaks", "orthogonal confirmation"],
+      "verified": true,
+      "verificationNote": "Checked against the ACGS best-practice guidelines (including the Sanger sequencing guideline listing) and the sequencing/pseudogene principles in mol-sanger-ngs-basics; FDA NGS guidance is included as validation context."
+    },
+    {
+      "id": "q-mol-009",
+      "discipline": "Molecular Diagnostics & Genetics",
+      "type": "mcq",
+      "difficulty": "intermediate",
+      "question": "An NGS report states that a gene was 'sequenced', but the coverage table shows a clinically important exon with a mean depth of 8 reads and a minimum of 0. Which conclusion is best?",
+      "options": [
+        "The exon was fully assessed because the gene was included on the panel.",
+        "The low depth and zero coverage mean the assay may have missed variants in that exon; the report should state this limitation and consider an alternative method.",
+        "Depth is irrelevant for germline variants because variants are expected to be heterozygous.",
+        "The result is a confirmed negative for the exon because some reads were present."
+      ],
+      "answerIndex": 1,
+      "explanation": "Coverage is not uniform, and low depth or zero coverage means the region was not reliably assessed. The report should disclose the gap and consider Sanger sequencing or another method if the exon is clinically important. Inclusion of a gene on a panel does not guarantee that every base was interpretable.",
+      "sourceUrls": [
+        "https://www.fda.gov/regulatory-information/search-fda-guidance-documents/considerations-design-development-and-analytical-validation-next-generation-sequencing-ngs-based",
+        "https://www.acgs.uk.com/quality/best-practice-guidelines/"
+      ],
+      "docIds": ["mol-sanger-ngs-basics"],
+      "tags": ["interpretation", "QA", "NGS", "coverage", "reporting limits"],
+      "verified": true,
+      "verificationNote": "Checked against FDA NGS design/validation guidance and ACGS sequencing/bioinformatics best-practice listings; aligned with mol-sanger-ngs-basics sections 2, 4 and 5."
+    },
+    {
+      "id": "q-mol-010",
+      "discipline": "Molecular Diagnostics & Genetics",
+      "type": "mcq",
+      "difficulty": "advanced",
+      "question": "Under the ACMG/AMP 2015 framework, which statement best describes the term 'likely pathogenic'?",
+      "options": [
+        "It is a provisional label used when a variant is in a gene that matches the patient's phenotype but evidence is still limited.",
+        "It means the variant is probably benign but has not yet been seen in controls.",
+        "It denotes a high likelihood of pathogenicity (the guidance uses greater than 90% certainty as a working threshold) and should be reported with the associated condition and inheritance.",
+        "It is equivalent to 'variant of uncertain significance' when the variant is novel."
+      ],
+      "answerIndex": 2,
+      "explanation": "The five-tier framework distinguishes pathogenic, likely pathogenic, uncertain significance, likely benign and benign. 'Likely pathogenic' reflects high likelihood of pathogenicity (the original guidance uses >90% as a working threshold) and is an assertion about a variant in relation to a named condition and inheritance pattern, not a phenotype-only or novelty-based label.",
+      "sourceUrls": [
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC4544753/",
+        "https://www.clinicalgenome.org/tools/clingen-variant-classification-guidance/"
+      ],
+      "docIds": ["mol-variant-interpretation"],
+      "tags": ["recall", "variant classification", "ACMG/AMP", "likely pathogenic"],
+      "verified": true,
+      "verificationNote": "Checked against the ACMG/AMP 2015 consensus recommendation (five-tier terminology and >90% working threshold) and ClinGen guidance; aligned with mol-variant-interpretation section 1."
+    },
+    {
+      "id": "q-mol-011",
+      "discipline": "Molecular Diagnostics & Genetics",
+      "type": "mcq",
+      "difficulty": "intermediate",
+      "question": "A 3-year-old with developmental delay and seizures has a variant of uncertain significance (VUS) in a gene associated with a similar phenotype. The parents ask whether it is 'the cause' so they can decide about further testing. What is the best response?",
+      "options": [
+        "Explain that the variant is of uncertain significance and is not currently diagnostic, discuss what evidence could change the classification, and refer to genetic counselling.",
+        "Call it likely pathogenic because the phenotype fits so closely.",
+        "Tell them it is benign because it is only a VUS.",
+        "Advise the parents to be tested immediately to confirm the diagnosis."
+      ],
+      "answerIndex": 0,
+      "explanation": "A VUS is not a diagnosis. Phenotype fit supports but does not replace variant-level evidence, and a VUS is not automatically benign either. The family should receive clear information about uncertainty, what evidence could lead to reclassification and referral to genetic counselling for decisions about family testing and reanalysis.",
+      "sourceUrls": [
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC4544753/",
+        "https://www.clinicalgenome.org/tools/clingen-variant-classification-guidance/"
+      ],
+      "docIds": ["mol-variant-interpretation"],
+      "tags": ["interpretation", "ethics", "VUS", "variant interpretation", "genetic counselling"],
+      "verified": true,
+      "verificationNote": "Checked against ACMG/AMP 2015 guidance on VUS and ClinGen criteria guidance; aligned with mol-variant-interpretation sections 3 and 4 and the teaching case."
+    },
+    {
+      "id": "q-mol-012",
+      "discipline": "Molecular Diagnostics & Genetics",
+      "type": "mcq",
+      "difficulty": "advanced",
+      "question": "When applying ACMG/AMP evidence criteria, which practice is most consistent with current ClinGen guidance?",
+      "options": [
+        "Count multiple in-silico predictors as independent strong evidence for pathogenicity.",
+        "Sum the total number of criteria met, regardless of their strength or independence, to assign a classification.",
+        "Use gene-specific expert-panel specifications and document which criteria were met, avoiding double-counting the same evidence.",
+        "Apply BA1 (high population frequency) only when the variant is also absent from the patient's family."
+      ],
+      "answerIndex": 2,
+      "explanation": "ClinGen recommendations and Variant Curation Expert Panel specifications refine how individual criteria apply. Computational predictions are generally supporting-level evidence, criteria differ in strength and independence, and the same evidence should not be counted twice. Point systems are aids to consistency, not a substitute for documented reasoning.",
+      "sourceUrls": [
+        "https://www.clinicalgenome.org/tools/clingen-variant-classification-guidance/",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC4544753/"
+      ],
+      "docIds": ["mol-variant-interpretation"],
+      "tags": ["QA", "interpretation", "ACMG/AMP", "ClinGen", "evidence criteria"],
+      "verified": true,
+      "verificationNote": "Checked against the ClinGen variant classification guidance page and ACMG/AMP 2015 criteria framework; aligned with mol-variant-interpretation section 2."
+    },
+    {
+      "id": "q-mol-013",
+      "discipline": "Molecular Diagnostics & Genetics",
+      "type": "mcq",
+      "difficulty": "advanced",
+      "question": "Which statement best reflects the ACMG SF v3.2 policy on secondary findings from clinical exome or genome sequencing?",
+      "options": [
+        "All pathogenic, likely pathogenic and uncertain variants in any medically relevant gene should be returned.",
+        "Secondary findings are a substitute for population screening in adults.",
+        "Secondary findings should be returned only from a defined minimum list of actionable gene-phenotype pairs, only for pathogenic or likely pathogenic variants (with specified exceptions), and not as a substitute for indication-based testing or population screening.",
+        "Secondary findings are returned only when the patient has a strong family history of the relevant condition."
+      ],
+      "answerIndex": 2,
+      "explanation": "ACMG SF v3.2 defines a minimum list of gene-phenotype pairs with established interventions, updated regularly. Only pathogenic or likely pathogenic variants from that list are returned (with a small number of specified exceptions); VUS are not returned as secondary findings. The policy explicitly states that secondary findings are not a substitute for indication-based diagnostic testing or population screening.",
+      "sourceUrls": [
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC10524344/",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC4544753/"
+      ],
+      "docIds": ["mol-variant-interpretation"],
+      "tags": ["recall", "secondary findings", "ACMG SF v3.2", "reporting"],
+      "verified": true,
+      "verificationNote": "Checked against the ACMG SF v3.2 policy statement (minimum list, P/LP reporting, VUS exclusion, not a substitute for diagnostic testing or screening); aligned with mol-variant-interpretation section 3."
+    },
+    {
+      "id": "q-mol-014",
+      "discipline": "Molecular Diagnostics & Genetics",
+      "type": "mcq",
+      "difficulty": "foundational",
+      "question": "A sputum cartridge NAAT is positive for Mycobacterium tuberculosis complex and reports rifampicin resistance. Which statement best describes the role of this result?",
+      "options": [
+        "It confirms active TB disease and provides a complete drug susceptibility profile, so culture is unnecessary.",
+        "It supports a rapid presumptive diagnosis and an early signal of rifampicin resistance, but does not replace smear, culture, growth-based susceptibility testing or comprehensive resistance testing.",
+        "It is useful only if the AFB smear is positive; a negative smear invalidates the NAAT.",
+        "It should be reported as negative until culture confirms the result."
+      ],
+      "answerIndex": 1,
+      "explanation": "Cartridge NAATs such as Xpert MTB/RIF detect M. tuberculosis complex and mutations associated with rifampicin resistance quickly, which can guide early clinical and infection-control decisions. They do not replace AFB smear, culture, growth-based drug susceptibility testing or comprehensive molecular resistance testing, and a negative smear does not invalidate a positive NAAT.",
+      "sourceUrls": [
+        "https://www.cdc.gov/tb/hcp/testing-diagnosis/clinical-and-laboratory-diagnosis.html",
+        "https://www.who.int/publications/i/item/9789240029415"
+      ],
+      "docIds": ["mol-infectious-disease"],
+      "tags": ["recall", "interpretation", "tuberculosis", "NAAT", "Xpert MTB/RIF"],
+      "verified": true,
+      "verificationNote": "Checked against CDC clinical and laboratory TB diagnosis guidance and the WHO TB module 3 rapid-diagnostics guidelines; aligned with mol-infectious-disease section 2."
+    },
+    {
+      "id": "q-mol-015",
+      "discipline": "Molecular Diagnostics & Genetics",
+      "type": "mcq",
+      "difficulty": "intermediate",
+      "question": "A patient with cavitary lung disease and weight loss has a negative sputum NAAT for M. tuberculosis, but the specimen was scanty and collected early in the course. Which action is most appropriate?",
+      "options": [
+        "Exclude TB because the NAAT is negative.",
+        "Repeat the NAAT on the same specimen until it is positive.",
+        "Report the negative as definitive and stop further testing.",
+        "Interpret the result in light of specimen adequacy and pre-test probability, obtain additional specimens, and pursue culture and other testing without delaying clinical assessment."
+      ],
+      "answerIndex": 3,
+      "explanation": "A negative NAAT does not exclude TB, particularly with a scanty specimen, early collection or high pre-test probability. Additional specimens and culture are needed, and the result should be interpreted alongside smear, imaging and clinical findings. Repeating the same specimen until it turns positive is not a valid strategy.",
+      "sourceUrls": [
+        "https://www.cdc.gov/tb/hcp/testing-diagnosis/clinical-and-laboratory-diagnosis.html",
+        "https://www.who.int/publications/i/item/9789240029415"
+      ],
+      "docIds": ["mol-infectious-disease"],
+      "tags": ["interpretation", "troubleshooting", "tuberculosis", "negative NAAT"],
+      "verified": true,
+      "verificationNote": "Checked against CDC guidance on NAA testing and the limits of a negative result and WHO rapid-diagnostics guidance; aligned with mol-infectious-disease section 4 and troubleshooting."
+    },
+    {
+      "id": "q-mol-016",
+      "discipline": "Molecular Diagnostics & Genetics",
+      "type": "mcq",
+      "difficulty": "intermediate",
+      "question": "A molecular resistance assay reports no resistance mutation in an M. tuberculosis isolate that is phenotypically resistant on growth-based testing. Which explanation is most consistent with current guidance?",
+      "options": [
+        "Molecular assays detect selected known resistance markers; absence of a detected mutation does not prove susceptibility, and growth-based susceptibility testing remains important.",
+        "The molecular result proves that the phenotypic result is a laboratory error.",
+        "Molecular resistance results are always complete and replace growth-based testing.",
+        "The isolate must be contaminated because the two methods disagreed."
+      ],
+      "answerIndex": 0,
+      "explanation": "Molecular resistance tests detect specific genetic markers and cannot exclude every resistance mechanism, including some low-level or novel mechanisms and mixed populations. Detection of a mutation supports resistance, but its absence does not prove susceptibility. Both molecular and growth-based results should inform care, and disagreement warrants review rather than automatic dismissal.",
+      "sourceUrls": [
+        "https://www.who.int/publications/i/item/9789240029415",
+        "https://www.cdc.gov/tb/hcp/testing-diagnosis/clinical-and-laboratory-diagnosis.html"
+      ],
+      "docIds": ["mol-infectious-disease"],
+      "tags": ["interpretation", "antimicrobial resistance", "molecular DST", "tuberculosis"],
+      "verified": true,
+      "verificationNote": "Checked against WHO TB module 3 guidance on molecular diagnostics and CDC guidance on molecular detection of drug resistance and growth-based susceptibility testing; aligned with mol-infectious-disease section 4."
+    },
+    {
+      "id": "q-mol-017",
+      "discipline": "Molecular Diagnostics & Genetics",
+      "type": "mcq",
+      "difficulty": "foundational",
+      "question": "A pharmacogenomic panel reports a 'normal metaboliser' phenotype for CYP2D6. Which statement best describes what this result means?",
+      "options": [
+        "The patient has two fully functional copies of CYP2D6 and will respond normally to every CYP2D6 substrate.",
+        "No CYP2D6 variants exist anywhere in the patient's genome.",
+        "The assay did not detect the variants it covers; rare or unassayed alleles and some copy-number states may still affect metabolism.",
+        "The patient should avoid all drugs metabolised by CYP2D6."
+      ],
+      "answerIndex": 2,
+      "explanation": "A normal phenotype means the assay did not detect the variants it is designed to detect. It is not a guarantee of two functional copies or of normal response to every substrate, because rare alleles, unassayed variants and some copy-number or hybrid-allele states may be missed. Clinical response also depends on other factors, so the result should not be treated as a blanket drug prohibition.",
+      "sourceUrls": [
+        "https://www.fda.gov/medical-devices/precision-medicine/table-pharmacogenetic-associations",
+        "https://www.fda.gov/drugs/science-and-research-drugs/table-pharmacogenomic-biomarkers-drug-labeling"
+      ],
+      "docIds": ["mol-pharmacogenomics"],
+      "tags": ["interpretation", "pharmacogenomics", "CYP2D6", "assay limitations"],
+      "verified": true,
+      "verificationNote": "Checked against the FDA Table of Pharmacogenetic Associations and FDA labeling table, plus CPIC phenotype concepts; aligned with mol-pharmacogenomics section 2."
+    },
+    {
+      "id": "q-mol-018",
+      "discipline": "Molecular Diagnostics & Genetics",
+      "type": "mcq",
+      "difficulty": "intermediate",
+      "question": "A patient being considered for clopidogrel has a CYP2C19 *2/*2 result. Which is the most appropriate content for the laboratory report?",
+      "options": [
+        "Instruct the patient to stop clopidogrel and start prasugrel immediately.",
+        "Report only 'CYP2C19 positive' with no phenotype or evidence source.",
+        "Report the genotype and predicted poor-metaboliser phenotype, state the evidence source and its implications (for example, FDA labeling or CPIC guidance), note limitations, and leave the prescribing decision to the clinician.",
+        "State that the result is a diagnosis of clopidogrel failure and that no further clinical review is needed."
+      ],
+      "answerIndex": 2,
+      "explanation": "The report should give the genotype, the predicted phenotype and the evidence source (with version where relevant), plus the limitations and the fact that other clinical factors matter. It should not prescribe, instruct the patient, or present the result as a diagnosis; the clinician decides whether an alternative agent is appropriate.",
+      "sourceUrls": [
+        "https://pubmed.ncbi.nlm.nih.gov/35034351/",
+        "https://www.fda.gov/medical-devices/precision-medicine/table-pharmacogenetic-associations"
+      ],
+      "docIds": ["mol-pharmacogenomics"],
+      "tags": ["interpretation", "pharmacogenomics", "CYP2C19", "clopidogrel", "reporting"],
+      "verified": true,
+      "verificationNote": "Checked against the CPIC CYP2C19-clopidogrel 2022 guideline record and the FDA pharmacogenetic associations table (clopidogrel/CYP2C19); aligned with mol-pharmacogenomics section 3 and the teaching case."
+    },
+    {
+      "id": "q-mol-019",
+      "discipline": "Molecular Diagnostics & Genetics",
+      "type": "mcq",
+      "difficulty": "intermediate",
+      "question": "Which gene-drug association is supported by the FDA's Table of Pharmacogenetic Associations for therapeutic management?",
+      "options": [
+        "HLA-B*57:01 positivity and abacavir hypersensitivity risk.",
+        "CYP2D6 ultrarapid metabolism and reduced codeine efficacy.",
+        "HLA-B*57:01 positivity and warfarin sensitivity.",
+        "TPMT/NUDT15 normal metabolism and increased azathioprine toxicity."
+      ],
+      "answerIndex": 0,
+      "explanation": "The FDA table lists HLA-B*57:01 positivity with higher abacavir hypersensitivity reaction risk and recommends not using abacavir in those patients. For codeine, ultrarapid CYP2D6 metabolism is associated with higher active-metabolite concentrations and toxicity risk, while poor metabolism is associated with reduced efficacy. TPMT/NUDT15 intermediate or poor metabolism increases thiopurine toxicity risk, and warfarin associations involve CYP2C9, VKORC1 and CYP4F2 rather than HLA-B*57:01.",
+      "sourceUrls": [
+        "https://www.fda.gov/medical-devices/precision-medicine/table-pharmacogenetic-associations",
+        "https://www.fda.gov/drugs/science-and-research-drugs/table-pharmacogenomic-biomarkers-drug-labeling"
+      ],
+      "docIds": ["mol-pharmacogenomics"],
+      "tags": ["recall", "pharmacogenomics", "HLA-B*57:01", "abacavir", "FDA"],
+      "verified": true,
+      "verificationNote": "Checked against the FDA Table of Pharmacogenetic Associations, including the HLA-B*57:01/abacavir, CYP2D6/codeine, TPMT-NUDT15/thiopurine and warfarin entries; aligned with mol-pharmacogenomics section 1."
+    },
+    {
+      "id": "q-mol-020",
+      "discipline": "Molecular Diagnostics & Genetics",
+      "type": "mcq",
+      "difficulty": "advanced",
+      "question": "A laboratory's CYP2D6 assay uses targeted genotyping and does not reliably detect gene duplications, deletions or hybrid alleles. A patient's result is reported as 'normal metaboliser'. What is the main quality concern?",
+      "options": [
+        "The phenotype may be misclassified if the patient has a decreased-function or increased-function copy-number state; the limitation must be validated, stated, and an alternative method used when resolution matters.",
+        "CYP2D6 has no copy-number variation, so the result is automatically valid.",
+        "Normal metaboliser status is unaffected by assay design because phenotype is determined only by the patient's ancestry.",
+        "The laboratory should replace the genotype result with a clinical response assessment instead."
+      ],
+      "answerIndex": 0,
+      "explanation": "CYP2D6 copy-number variation and hybrid alleles can change the predicted phenotype substantially. An assay that cannot resolve them may misclassify a poor or ultrarapid metaboliser as normal. The laboratory should validate and document allele and copy-number coverage, state limitations on the report, and use an alternative method or report as indeterminate when the distinction matters.",
+      "sourceUrls": [
+        "https://www.fda.gov/medical-devices/precision-medicine/table-pharmacogenetic-associations",
+        "https://pubmed.ncbi.nlm.nih.gov/35034351/"
+      ],
+      "docIds": ["mol-pharmacogenomics"],
+      "tags": ["QA", "troubleshooting", "pharmacogenomics", "CYP2D6", "copy number", "assay validation"],
+      "verified": true,
+      "verificationNote": "Checked against FDA pharmacogenetic association language on CYP2D6 ultrarapid/intermediate/poor phenotypes and CPIC genotype-to-phenotype concepts; consistent with mol-pharmacogenomics sections 2 and 5 and troubleshooting."
+    }
+  ]
+}

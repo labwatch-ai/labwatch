@@ -1,0 +1,604 @@
+{
+  "version": "1.0",
+  "questions": [
+    {
+      "id": "q-bb-001",
+      "discipline": "Blood Banking & Transfusion Science",
+      "type": "mcq",
+      "difficulty": "foundational",
+      "question": "A patient's forward grouping shows A antigen, and the reverse grouping shows anti-B reactivity. Which ABO group is consistent with these findings?",
+      "options": [
+        "Group O",
+        "Group B",
+        "Group A",
+        "Group AB"
+      ],
+      "answerIndex": 2,
+      "explanation": "Group A red cells carry the A antigen, and the serum contains anti-B, so forward and reverse grouping agree. Group O would have neither A nor B antigen and both anti-A and anti-B. Group B would show B antigen and anti-A. Group AB would show both antigens with no expected anti-A or anti-B isohemagglutinins. Agreement between forward and reverse grouping is the basis for assigning ABO before compatibility testing.",
+      "sourceUrls": [
+        "https://www.transfusionguidelines.org/red-book/chapter-13-patient-testing-red-cell-immunohaematology/13-3-pre-transfusion-testing",
+        "https://www.ncbi.nlm.nih.gov/books/NBK2261/"
+      ],
+      "docIds": [
+        "bb-abo-rhd-typing-discrepancies"
+      ],
+      "tags": [
+        "ABO typing",
+        "forward grouping",
+        "reverse grouping",
+        "immunohematology"
+      ],
+      "verified": true,
+      "verificationNote": "Checked against JPAC Red Book 13.3 (ABO grouping) and NCBI 'Blood Groups and Red Cell Antigens'; mapped to bb-abo-rhd-typing-discrepancies."
+    },
+    {
+      "id": "q-bb-002",
+      "discipline": "Blood Banking & Transfusion Science",
+      "type": "mcq",
+      "difficulty": "intermediate",
+      "question": "Synthetic teaching scenario: A 78-year-old patient with pneumonia types as group A by forward grouping, but the reverse group is weak and difficult to interpret. The historical record shows group A. What is the most appropriate next step?",
+      "options": [
+        "Repeat the grouping on a fresh sample with enhanced reverse techniques, check for rouleaux and the historical record, and withhold group-specific units until the discrepancy is resolved.",
+        "Assign group A and issue A red cells because the forward result and history agree.",
+        "Assign group O because the reverse group is weak.",
+        "Report an unresolved ABO discrepancy and issue O RhD-positive red cells without further review."
+      ],
+      "answerIndex": 0,
+      "explanation": "Weak reverse grouping can occur in older or immunocompromised patients, but it still needs a documented resolution, such as a fresh sample, enhanced reverse grouping, rouleaux assessment, and historical correlation, before group-specific issue. Assigning A because forward and history agree treats a check as a substitute for testing. Assigning O from a weak reverse result is not supported. Routine issue of O RhD-positive blood without review confuses emergency release with resolution of the discrepancy.",
+      "sourceUrls": [
+        "https://www.transfusionguidelines.org/red-book/chapter-13-patient-testing-red-cell-immunohaematology/13-3-pre-transfusion-testing"
+      ],
+      "docIds": [
+        "bb-abo-rhd-typing-discrepancies"
+      ],
+      "tags": [
+        "ABO discrepancy",
+        "weak reverse grouping",
+        "elderly",
+        "resolution"
+      ],
+      "verified": true,
+      "verificationNote": "Checked against JPAC Red Book 13.3 (resolution of anomalous groups); mapped to bb-abo-rhd-typing-discrepancies."
+    },
+    {
+      "id": "q-bb-003",
+      "discipline": "Blood Banking & Transfusion Science",
+      "type": "mcq",
+      "difficulty": "advanced",
+      "question": "Synthetic teaching scenario: A patient with markedly elevated plasma globulins shows unexpected agglutination in the reverse ABO grouping. Saline replacement removes the agglutination. What is the most likely explanation?",
+      "options": [
+        "A2 subgroup",
+        "Cold agglutinin",
+        "Weak D phenotype",
+        "Rouleaux from elevated plasma proteins"
+      ],
+      "answerIndex": 3,
+      "explanation": "Rouleaux is stacking of red cells caused by elevated globulins or fibrinogen and disperses with saline replacement or washing, which distinguishes it from true antigen-antibody agglutination. A2 subgroup affects forward grouping and antigen expression rather than disappearing with saline replacement. Cold agglutinins typically persist at lower temperatures and may cause spontaneous agglutination. Weak D affects RhD typing, not ABO reverse grouping.",
+      "sourceUrls": [
+        "https://www.transfusionguidelines.org/red-book/chapter-13-patient-testing-red-cell-immunohaematology/13-3-pre-transfusion-testing",
+        "https://www.ncbi.nlm.nih.gov/books/NBK2261/"
+      ],
+      "docIds": [
+        "bb-abo-rhd-typing-discrepancies"
+      ],
+      "tags": [
+        "ABO discrepancy",
+        "rouleaux",
+        "saline replacement",
+        "immunohematology"
+      ],
+      "verified": true,
+      "verificationNote": "Checked against JPAC Red Book 13.3 and NCBI blood group reference; mapped to bb-abo-rhd-typing-discrepancies."
+    },
+    {
+      "id": "q-bb-004",
+      "discipline": "Blood Banking & Transfusion Science",
+      "type": "mcq",
+      "difficulty": "foundational",
+      "question": "Which sequence best describes routine pretransfusion testing for a patient without a known antibody history?",
+      "options": [
+        "ABO/RhD typing, antibody screen, and crossmatch when indicated",
+        "Antibody screen, crossmatch, then ABO/RhD typing",
+        "Crossmatch, antibody screen, then ABO/RhD typing",
+        "ABO/RhD typing, crossmatch, then antibody screen"
+      ],
+      "answerIndex": 0,
+      "explanation": "Pretransfusion testing generally begins with ABO/RhD typing, followed by antibody screening, with compatibility testing when needed; a valid group and negative current screen are prerequisites for electronic issue. Placing compatibility or screening ahead of the ABO/RhD result is unsafe because ABO identity is the foundation of compatibility. Crossmatching before the antibody screen would defer a positive screen until after compatibility testing had already been performed.",
+      "sourceUrls": [
+        "https://www.transfusionguidelines.org/red-book/chapter-13-patient-testing-red-cell-immunohaematology/13-3-pre-transfusion-testing",
+        "https://onlinelibrary.wiley.com/doi/full/10.1111/tme.70010"
+      ],
+      "docIds": [
+        "bb-antibody-screen-identification"
+      ],
+      "tags": [
+        "pretransfusion testing",
+        "antibody screen",
+        "crossmatch",
+        "workflow"
+      ],
+      "verified": true,
+      "verificationNote": "Checked against JPAC Red Book 13.3 and the Transfusion Medicine pretransfusion-testing meta-analysis (open access); mapped to bb-antibody-screen-identification."
+    },
+    {
+      "id": "q-bb-005",
+      "discipline": "Blood Banking & Transfusion Science",
+      "type": "mcq",
+      "difficulty": "intermediate",
+      "question": "Synthetic teaching scenario: A patient with a history of transfusion has a positive antibody screen. All panel cells react, the autocontrol is positive, and the direct antiglobulin test is positive. What is the most appropriate next step?",
+      "options": [
+        "Select group O units and issue urgently without further work-up.",
+        "Report the pattern as anti-D and select D-negative units.",
+        "Recognize a possible warm autoantibody and consult the reference laboratory for adsorption or elution studies to detect a masked alloantibody.",
+        "Repeat the screen on the same sample until it becomes negative."
+      ],
+      "answerIndex": 2,
+      "explanation": "Panreactivity with a positive autocontrol and DAT suggests a warm autoantibody, which can mask a clinically significant alloantibody; adsorption or elution studies and specialist review are needed before units are selected. Assuming panreactivity is harmless and issuing group O units risks overlooking a dangerous alloantibody. The pattern does not specifically indicate anti-D. Repeating the screen on the same sample cannot resolve the underlying antibody and may delay safe transfusion.",
+      "sourceUrls": [
+        "https://www.transfusionguidelines.org/red-book/chapter-13-patient-testing-red-cell-immunohaematology/13-3-pre-transfusion-testing",
+        "https://onlinelibrary.wiley.com/doi/full/10.1111/tme.70010"
+      ],
+      "docIds": [
+        "bb-antibody-screen-identification"
+      ],
+      "tags": [
+        "antibody identification",
+        "warm autoantibody",
+        "adsorption",
+        "DAT",
+        "reference laboratory"
+      ],
+      "verified": true,
+      "verificationNote": "Checked against JPAC Red Book 13.3 (complex antibody work-up) and the pretransfusion testing review; mapped to bb-antibody-screen-identification."
+    },
+    {
+      "id": "q-bb-006",
+      "discipline": "Blood Banking & Transfusion Science",
+      "type": "mcq",
+      "difficulty": "intermediate",
+      "question": "Synthetic teaching scenario: A patient with sickle cell disease and multiple prior transfusions has a newly positive antibody screen, and an alloantibody is identified. Which approach best reduces the risk of further alloimmunization and delayed hemolytic transfusion reactions?",
+      "options": [
+        "Use group-specific units only and ignore red cell phenotype.",
+        "Select units negative for the identified antibody's antigen, add extended antigen matching (for example Rh and K) per local policy, and perform compatibility testing.",
+        "Issue unmatched units through electronic issue to avoid delays.",
+        "Use only units less than seven days old; antigen matching is unnecessary."
+      ],
+      "answerIndex": 1,
+      "explanation": "Antigen-negative units prevent the specific antibody from reacting, and extended phenotype matching beyond ABO/RhD, commonly Rh and K per local policy, reduces new alloimmunization in patients with sickle cell disease and repeated transfusions; compatibility testing still applies. Group-specific units alone or unmatched electronic issue increases the risk of hemolytic reactions. Storage age is not a substitute for antigen matching; fresh units do not replace phenotype-matched, antigen-negative blood.",
+      "sourceUrls": [
+        "https://www.transfusionguidelines.org/red-book/chapter-13-patient-testing-red-cell-immunohaematology/13-3-pre-transfusion-testing",
+        "https://onlinelibrary.wiley.com/doi/full/10.1111/tme.70010"
+      ],
+      "docIds": [
+        "bb-antibody-screen-identification"
+      ],
+      "tags": [
+        "alloantibody",
+        "antigen matching",
+        "sickle cell disease",
+        "alloimmunization"
+      ],
+      "verified": true,
+      "verificationNote": "Checked against JPAC Red Book 13.3 and the pretransfusion testing review; mapped to bb-antibody-screen-identification."
+    },
+    {
+      "id": "q-bb-007",
+      "discipline": "Blood Banking & Transfusion Science",
+      "type": "mcq",
+      "difficulty": "intermediate",
+      "question": "Synthetic teaching scenario: A preoperative patient has a negative antibody screen and a valid type and screen, but the antiglobulin crossmatch with the selected units is incompatible. A repeat sample confirms the finding. What should happen next?",
+      "options": [
+        "Issue the units because the antibody screen was negative.",
+        "Investigate and identify the antibody, select antigen-negative units, and document the finding; if surgery is urgent, communicate the expected delay.",
+        "Repeat the crossmatch with the same unit until it becomes compatible.",
+        "Switch to electronic issue to bypass the incompatible crossmatch."
+      ],
+      "answerIndex": 1,
+      "explanation": "An incompatible crossmatch stops issue of that unit even when the screen was negative; the laboratory should review the sample and ABO group, identify the antibody, and select antigen-negative units. The negative screen does not override a direct compatibility signal. Repeating the crossmatch cannot remove a genuine incompatibility, and electronic issue is unsafe when a current incompatibility is unresolved. If surgery is urgent, the clinical team needs an honest explanation of the delay.",
+      "sourceUrls": [
+        "https://www.transfusionguidelines.org/red-book/chapter-13-patient-testing-red-cell-immunohaematology/13-3-pre-transfusion-testing",
+        "https://www.aabb.org/docs/default-source/default-document-library/resources/circular-of-information-watermark.pdf"
+      ],
+      "docIds": [
+        "bb-crossmatch-pretransfusion-testing"
+      ],
+      "tags": [
+        "crossmatch",
+        "incompatibility",
+        "antibody identification",
+        "communication"
+      ],
+      "verified": true,
+      "verificationNote": "Checked against JPAC Red Book 13.3 and the AABB Circular of Information; mapped to bb-crossmatch-pretransfusion-testing."
+    },
+    {
+      "id": "q-bb-008",
+      "discipline": "Blood Banking & Transfusion Science",
+      "type": "mcq",
+      "difficulty": "intermediate",
+      "question": "Which patient is the best candidate for electronic issue of red cells?",
+      "options": [
+        "A patient with a valid current ABO/RhD type, a negative current antibody screen, no historical antibodies, and eligibility under local policy",
+        "A patient with a positive antibody screen and no prior history",
+        "A patient with an unknown blood group and active bleeding",
+        "A patient whose serological crossmatch is incompatible"
+      ],
+      "answerIndex": 0,
+      "explanation": "Electronic issue relies on a validated information system and defined eligibility criteria, typically a valid current ABO/RhD type, a negative antibody screen, and no historical antibodies. A positive antibody screen requires identification and antigen-negative selection. An unknown blood group with active bleeding requires emergency release rather than electronic issue. An incompatible crossmatch is a reason not to issue that unit; the incompatibility must be investigated, not bypassed.",
+      "sourceUrls": [
+        "https://www.transfusionguidelines.org/red-book/chapter-13-patient-testing-red-cell-immunohaematology/13-3-pre-transfusion-testing",
+        "https://www.aabb.org/docs/default-source/default-document-library/resources/circular-of-information-watermark.pdf"
+      ],
+      "docIds": [
+        "bb-crossmatch-pretransfusion-testing"
+      ],
+      "tags": [
+        "electronic issue",
+        "eligibility",
+        "pretransfusion testing",
+        "safety"
+      ],
+      "verified": true,
+      "verificationNote": "Checked against JPAC Red Book 13.3 and the AABB Circular; mapped to bb-crossmatch-pretransfusion-testing."
+    },
+    {
+      "id": "q-bb-009",
+      "discipline": "Blood Banking & Transfusion Science",
+      "type": "mcq",
+      "difficulty": "foundational",
+      "question": "A pretransfusion specimen label carries the patient's name but a different MRN from the order. What is the most appropriate action?",
+      "options": [
+        "Correct the label to match the order so testing can proceed.",
+        "Process the sample because the name matches.",
+        "Use the historical blood group to override the discrepancy.",
+        "Do not process the specimen; quarantine it, investigate a possible wrong-blood-in-tube event, and obtain a properly identified new sample."
+      ],
+      "answerIndex": 3,
+      "explanation": "At least two patient identifiers must agree, and a name match does not cancel an MRN mismatch; the specimen should be quarantined, not relabeled or tested, and a new sample collected with correct identification. Correcting the label conceals the discrepancy and is prohibited. A name match alone ignores the identity requirement. A historical group cannot substitute for specimen identity and risks issuing blood based on an unverified sample.",
+      "sourceUrls": [
+        "https://www.transfusionguidelines.org/red-book/chapter-13-patient-testing-red-cell-immunohaematology/13-3-pre-transfusion-testing",
+        "https://www.aabb.org/docs/default-source/default-document-library/resources/circular-of-information-watermark.pdf"
+      ],
+      "docIds": [
+        "bb-crossmatch-pretransfusion-testing"
+      ],
+      "tags": [
+        "patient identification",
+        "wrong blood in tube",
+        "specimen acceptance",
+        "safety"
+      ],
+      "verified": true,
+      "verificationNote": "Checked against JPAC 13.3 sample requirements and the AABB Circular; mapped to bb-crossmatch-pretransfusion-testing; aligned with LW-ID-002 v1.4 and LW-REF-007 v1.2."
+    },
+    {
+      "id": "q-bb-010",
+      "discipline": "Blood Banking & Transfusion Science",
+      "type": "mcq",
+      "difficulty": "intermediate",
+      "question": "What does an antiglobulin (AHG) crossmatch detect that an immediate-spin crossmatch does not?",
+      "options": [
+        "ABO incompatibility only",
+        "The patient's RhD antigen status",
+        "Antibodies that react at the antiglobulin phase, including non-agglutinating IgG antibodies",
+        "Bacterial contamination of the unit"
+      ],
+      "answerIndex": 2,
+      "explanation": "Immediate-spin crossmatching primarily detects ABO incompatibility, while the AHG phase detects antibodies that do not agglutinate at room temperature, including clinically significant IgG antibodies. ABO incompatibility relates to the immediate-spin component, and RhD status is determined by RhD typing rather than crossmatching. Bacterial contamination is assessed by visual inspection and culture, not by compatibility testing.",
+      "sourceUrls": [
+        "https://www.transfusionguidelines.org/red-book/chapter-13-patient-testing-red-cell-immunohaematology/13-3-pre-transfusion-testing",
+        "https://www.aabb.org/docs/default-source/default-document-library/resources/circular-of-information-watermark.pdf"
+      ],
+      "docIds": [
+        "bb-crossmatch-pretransfusion-testing"
+      ],
+      "tags": [
+        "crossmatch",
+        "immediate spin",
+        "antiglobulin phase",
+        "IgG"
+      ],
+      "verified": true,
+      "verificationNote": "Checked against JPAC Red Book 13.3 and the AABB Circular; mapped to bb-crossmatch-pretransfusion-testing."
+    },
+    {
+      "id": "q-bb-011",
+      "discipline": "Blood Banking & Transfusion Science",
+      "type": "mcq",
+      "difficulty": "foundational",
+      "question": "Which storage condition is appropriate for a platelet component before issue?",
+      "options": [
+        "1-6 degrees Celsius without agitation",
+        "20-24 degrees Celsius with continuous agitation",
+        "Frozen at -18 degrees Celsius or colder",
+        "37 degrees Celsius in an incubator"
+      ],
+      "answerIndex": 1,
+      "explanation": "Platelets are typically stored at 20-24 degrees Celsius with agitation to maintain function, and they have a short shelf life; the unit label and local policy define specifics. The 1-6 degrees Celsius range is for red cells and would impair platelet function. Frozen storage applies to plasma and cryoprecipitate. Incubation at 37 degrees Celsius is not a storage condition and would promote bacterial growth and platelet activation.",
+      "sourceUrls": [
+        "https://www.aabb.org/docs/default-source/default-document-library/resources/circular-of-information-watermark.pdf",
+        "https://www.transfusionguidelines.org/red-book/chapter-7.pdf"
+      ],
+      "docIds": [
+        "bb-components-storage-administration"
+      ],
+      "tags": [
+        "platelets",
+        "storage",
+        "agitation",
+        "component handling"
+      ],
+      "verified": true,
+      "verificationNote": "Checked against the AABB Circular of Information and JPAC Red Book Chapter 7; mapped to bb-components-storage-administration."
+    },
+    {
+      "id": "q-bb-012",
+      "discipline": "Blood Banking & Transfusion Science",
+      "type": "mcq",
+      "difficulty": "foundational",
+      "question": "A red cell unit is started at 14:00. Under the Circular of Information's administration expectation, by what time should the transfusion normally be completed?",
+      "options": [
+        "24:00",
+        "16:00",
+        "20:00",
+        "18:00"
+      ],
+      "answerIndex": 3,
+      "explanation": "The Circular of Information expects a transfusion to be completed within four hours of starting; 14:00 plus four hours is 18:00. The unit must also be started before its expiry time. Finishing at 24:00 or 20:00 exceeds the four-hour expectation. Finishing at 16:00 would take two hours, which is acceptable only if the faster infusion is clinically appropriate and tolerated; the requirement is not to exceed four hours.",
+      "sourceUrls": [
+        "https://www.aabb.org/docs/default-source/default-document-library/resources/circular-of-information-watermark.pdf"
+      ],
+      "docIds": [
+        "bb-components-storage-administration"
+      ],
+      "tags": [
+        "transfusion administration",
+        "four-hour rule",
+        "timing",
+        "calculation"
+      ],
+      "verified": true,
+      "verificationNote": "Checked against the AABB Circular of Information (transfusion completed within four hours); mapped to bb-components-storage-administration."
+    },
+    {
+      "id": "q-bb-013",
+      "discipline": "Blood Banking & Transfusion Science",
+      "type": "mcq",
+      "difficulty": "intermediate",
+      "question": "Synthetic teaching scenario: At the bedside, a nurse notices that the patient name on the red cell unit's compatibility label does not match the patient's wristband. The transfusion has not started. What is the most appropriate action?",
+      "options": [
+        "Do not start the transfusion; retain the unit and labels, notify the blood bank, recheck patient identity, and investigate per the local incident process.",
+        "Start the transfusion slowly and call the blood bank once the first 15 minutes have passed.",
+        "Cross out the name on the compatibility label and initial the correction.",
+        "Return the unit to stock without documenting the discrepancy."
+      ],
+      "answerIndex": 0,
+      "explanation": "A label-patient mismatch is a stop condition even before infusion; the unit must not be started, retained for investigation, and the blood bank and clinical team notified. Starting slowly exposes the patient to a potentially incompatible unit. Altering a compatibility label conceals the problem. Returning the unit without documentation loses the evidence needed to determine whether a wrong-blood-in-tube or labeling error occurred and whether the unit can be safely returned to stock.",
+      "sourceUrls": [
+        "https://www.aabb.org/docs/default-source/default-document-library/resources/circular-of-information-watermark.pdf",
+        "https://www.shotuk.org/chapter-1-foreword-2025/"
+      ],
+      "docIds": [
+        "bb-components-storage-administration"
+      ],
+      "tags": [
+        "patient identification",
+        "bedside check",
+        "near miss",
+        "safety"
+      ],
+      "verified": true,
+      "verificationNote": "Checked against the AABB Circular (bedside identity and compatibility checks) and SHOT 2025 findings; mapped to bb-components-storage-administration; aligned with LW-ID-002 v1.4."
+    },
+    {
+      "id": "q-bb-014",
+      "discipline": "Blood Banking & Transfusion Science",
+      "type": "mcq",
+      "difficulty": "intermediate",
+      "question": "A red cell unit is returned to the blood bank after two hours outside controlled refrigeration. It was not entered and looks normal. What is the best action?",
+      "options": [
+        "Return it to the refrigerator and reissue it automatically.",
+        "Discard it immediately without review.",
+        "Quarantine the unit and assess elapsed time, temperature exposure, and appearance under local policy before deciding whether it can be reissued or must be discarded.",
+        "Leave it at room temperature until the next shift."
+      ],
+      "answerIndex": 2,
+      "explanation": "Returning a unit to stock requires an authorized assessment of how long it was out, temperature exposure, and visual appearance; the decision and rationale must be documented. Automatic reissue bypasses the review and could reissue a compromised unit. Immediate discard without review may waste a unit that local policy permits to be reissued. Leaving it at room temperature allows further warming and bacterial growth and is not acceptable storage.",
+      "sourceUrls": [
+        "https://www.aabb.org/docs/default-source/default-document-library/resources/circular-of-information-watermark.pdf",
+        "https://www.transfusionguidelines.org/red-book/chapter-7.pdf"
+      ],
+      "docIds": [
+        "bb-components-storage-administration"
+      ],
+      "tags": [
+        "storage",
+        "returned unit",
+        "temperature",
+        "wastage"
+      ],
+      "verified": true,
+      "verificationNote": "Checked against the AABB Circular and JPAC component specifications; mapped to bb-components-storage-administration."
+    },
+    {
+      "id": "q-bb-015",
+      "discipline": "Blood Banking & Transfusion Science",
+      "type": "mcq",
+      "difficulty": "advanced",
+      "question": "Synthetic teaching scenario: Two hours into a red cell transfusion, a patient develops dyspnea and hypertension, with raised jugular venous pressure and a positive fluid balance. Which reaction is most likely?",
+      "options": [
+        "Transfusion-related acute lung injury (TRALI)",
+        "Anaphylaxis",
+        "Acute hemolytic transfusion reaction",
+        "Transfusion-associated circulatory overload (TACO)"
+      ],
+      "answerIndex": 3,
+      "explanation": "Dyspnea with hypertension, elevated jugular venous pressure, and positive fluid balance during or shortly after transfusion points to circulatory overload; TACO is a clinical diagnosis supported by the fluid-overload picture. TRALI is non-cardiogenic pulmonary injury and typically lacks fluid overload and hypertension, though the two can be difficult to separate. Anaphylaxis would feature hypotension, urticaria, or airway compromise. Acute hemolysis would suggest fever, pain, hypotension, or hemoglobinuria rather than isolated volume overload.",
+      "sourceUrls": [
+        "https://transfusionguidelines.org/document-library/documents/guidelines-for-the-identification-and-treatment-of-acute-transfusion-reactions",
+        "https://www.aabb.org/blood-biotherapies/blood/transfusion-medicine/hemovigilance/recipient-hemovigilance"
+      ],
+      "docIds": [
+        "bb-transfusion-reactions-hemovigilance"
+      ],
+      "tags": [
+        "TACO",
+        "TRALI",
+        "transfusion reaction",
+        "differential diagnosis"
+      ],
+      "verified": true,
+      "verificationNote": "Checked against JPAC acute transfusion reaction guidance and AABB recipient hemovigilance resources; mapped to bb-transfusion-reactions-hemovigilance."
+    },
+    {
+      "id": "q-bb-016",
+      "discipline": "Blood Banking & Transfusion Science",
+      "type": "mcq",
+      "difficulty": "intermediate",
+      "question": "A patient develops fever and chills during a red cell transfusion. What is the most appropriate first response by the clinical and laboratory team?",
+      "options": [
+        "Complete the unit quickly so the reaction can be assessed afterwards.",
+        "Stop the transfusion, maintain intravenous access, assess the patient, retain the unit and tubing, and notify the blood bank.",
+        "Discard the unit and tubing before notifying the blood bank.",
+        "Start a different unit immediately without assessment or notification."
+      ],
+      "answerIndex": 1,
+      "explanation": "The immediate priorities are patient safety and containment: stop the transfusion, maintain access, assess the patient, and retain the unit and administration set for the clerical check and laboratory investigation; the blood bank should be notified early. Completing the unit continues the exposure. Discarding the unit and tubing destroys evidence. Starting another component before assessment exposes the patient again; the clinical team decides on further transfusion after evaluation.",
+      "sourceUrls": [
+        "https://transfusionguidelines.org/document-library/documents/guidelines-for-the-identification-and-treatment-of-acute-transfusion-reactions",
+        "https://www.aabb.org/blood-biotherapies/blood/transfusion-medicine/hemovigilance/recipient-hemovigilance"
+      ],
+      "docIds": [
+        "bb-transfusion-reactions-hemovigilance"
+      ],
+      "tags": [
+        "transfusion reaction",
+        "first response",
+        "containment",
+        "fever"
+      ],
+      "verified": true,
+      "verificationNote": "Checked against JPAC acute transfusion reaction guidance and AABB hemovigilance resources; mapped to bb-transfusion-reactions-hemovigilance."
+    },
+    {
+      "id": "q-bb-017",
+      "discipline": "Blood Banking & Transfusion Science",
+      "type": "mcq",
+      "difficulty": "advanced",
+      "question": "Synthetic teaching scenario: Seven days after transfusion, a patient develops unexplained anemia and jaundice, and a new alloantibody is detected. What is the most appropriate next step?",
+      "options": [
+        "Recognize a possible delayed hemolytic transfusion reaction; review the antibody and transfused units, initiate a look-back and report per policy, and communicate with the clinical team.",
+        "Attribute the findings to iron deficiency and take no laboratory action.",
+        "Repeat the type and screen only after six months.",
+        "Report the event as TACO."
+      ],
+      "answerIndex": 0,
+      "explanation": "Delayed hemolytic transfusion reactions can present days to weeks after transfusion with anemia, jaundice, and a newly detectable alloantibody; the blood bank should review the antibody and transfused units, initiate look-back where relevant, and report for hemovigilance. Attributing the findings to iron deficiency misses a serious reaction. Delaying repeat testing for six months is inappropriate, and TACO is a volume-overload event with dyspnea and hypertension, not a delayed hemolytic picture.",
+      "sourceUrls": [
+        "https://transfusionguidelines.org/document-library/documents/guidelines-for-the-identification-and-treatment-of-acute-transfusion-reactions",
+        "https://www.cdc.gov/nhsn/biovigilance/blood-safety/index.html"
+      ],
+      "docIds": [
+        "bb-transfusion-reactions-hemovigilance"
+      ],
+      "tags": [
+        "delayed hemolytic reaction",
+        "alloantibody",
+        "look-back",
+        "hemovigilance"
+      ],
+      "verified": true,
+      "verificationNote": "Checked against JPAC reaction guidance, AABB recipient hemovigilance resources, and the CDC NHSN Hemovigilance Module; mapped to bb-transfusion-reactions-hemovigilance."
+    },
+    {
+      "id": "q-bb-018",
+      "discipline": "Blood Banking & Transfusion Science",
+      "type": "mcq",
+      "difficulty": "foundational",
+      "question": "Which red cell component is the usual default for emergency release before the patient's ABO and RhD status is known?",
+      "options": [
+        "Group AB RhD-positive red cells",
+        "Group A RhD-positive red cells",
+        "Group O RhD-negative red cells",
+        "Holding red cells until a historical blood group can be confirmed"
+      ],
+      "answerIndex": 2,
+      "explanation": "Group O red cells avoid ABO incompatibility, and RhD-negative units are generally prioritized when the patient's RhD status is unknown, especially for women of childbearing potential; local policy may permit O RhD-positive units in specific exsanguinating adults. Group AB and group A red cells carry A or B antigens that could be incompatible with the patient's antibodies. Holding units to confirm a historical group would delay emergency support when no validated current type is available.",
+      "sourceUrls": [
+        "https://www.isbtweb.org/isbt-working-parties/clinical-transfusion/resources/patient-blood-management-resources/6-massive-bleeding-protocols.html",
+        "https://www.who.int/southeastasia/publications/i/item/9789240033733"
+      ],
+      "docIds": [
+        "bb-massive-transfusion-emergency"
+      ],
+      "tags": [
+        "emergency release",
+        "uncrossmatched blood",
+        "group O",
+        "RhD"
+      ],
+      "verified": true,
+      "verificationNote": "Checked against ISBT massive bleeding protocol guidance and WHO clinical use of blood modules; mapped to bb-massive-transfusion-emergency."
+    },
+    {
+      "id": "q-bb-019",
+      "discipline": "Blood Banking & Transfusion Science",
+      "type": "mcq",
+      "difficulty": "advanced",
+      "question": "During a massive transfusion protocol, which set of laboratory parameters is most appropriate to monitor and communicate?",
+      "options": [
+        "Hemoglobin alone",
+        "Platelet count alone",
+        "Serum sodium alone",
+        "Hemoglobin, platelet count, coagulation parameters including fibrinogen, ionized calcium, potassium, pH, and temperature as indicated"
+      ],
+      "answerIndex": 3,
+      "explanation": "Massive transfusion can produce dilutional coagulopathy, hypocalcemia from citrate, hyperkalemia, acidosis, and hypothermia, so monitoring and communicating a panel of parameters helps guide support and detect complications. Hemoglobin alone cannot assess coagulopathy or citrate effects; platelet count alone ignores coagulation and calcium; and sodium alone is not the central issue. The exact monitoring frequency should follow protocol and the clinical trajectory.",
+      "sourceUrls": [
+        "https://www.isbtweb.org/isbt-working-parties/clinical-transfusion/resources/patient-blood-management-resources/6-massive-bleeding-protocols.html",
+        "https://pubmed.ncbi.nlm.nih.gov/36859355/"
+      ],
+      "docIds": [
+        "bb-massive-transfusion-emergency"
+      ],
+      "tags": [
+        "massive transfusion",
+        "monitoring",
+        "ionized calcium",
+        "coagulopathy"
+      ],
+      "verified": true,
+      "verificationNote": "Checked against the ISBT massive bleeding protocol resource and the European trauma major bleeding guideline; mapped to bb-massive-transfusion-emergency."
+    },
+    {
+      "id": "q-bb-020",
+      "discipline": "Blood Banking & Transfusion Science",
+      "type": "mcq",
+      "difficulty": "intermediate",
+      "question": "Which element is most important for a defensible massive transfusion protocol?",
+      "options": [
+        "Activating the protocol only after all crossmatches are complete",
+        "Defined activation criteria, standard packs, a communication channel, traceability, de-escalation, and after-action review",
+        "Avoiding documentation during the emergency to save time",
+        "Continuing the protocol until all thawed products are used"
+      ],
+      "answerIndex": 1,
+      "explanation": "A safe massive transfusion protocol is a governed system: clear activation criteria, agreed packs, communication between blood bank and clinical teams, traceability of components, a plan for de-escalation, and review after the event. Waiting for all crossmatches would delay life-saving support. Avoiding documentation creates unacceptable safety and accountability gaps. Continuing until every thawed product is used ignores reassessment and can cause unnecessary transfusion and wastage.",
+      "sourceUrls": [
+        "https://www.isbtweb.org/isbt-working-parties/clinical-transfusion/resources/patient-blood-management-resources/6-massive-bleeding-protocols.html",
+        "https://www.who.int/southeastasia/publications/i/item/9789240033733"
+      ],
+      "docIds": [
+        "bb-massive-transfusion-emergency"
+      ],
+      "tags": [
+        "massive transfusion protocol",
+        "governance",
+        "communication",
+        "audit"
+      ],
+      "verified": true,
+      "verificationNote": "Checked against the ISBT massive bleeding protocol resource and WHO clinical use of blood modules; mapped to bb-massive-transfusion-emergency."
+    }
+  ]
+}

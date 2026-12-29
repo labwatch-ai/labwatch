@@ -1,0 +1,646 @@
+{
+  "discipline": "Quality Control, Quality Assurance & Accreditation",
+  "documents": [
+    {
+      "id": "qa-westgard-investigation",
+      "title": "Westgard Multi-Rule QC: Investigating a Rejected Run",
+      "subtitle": "Containment, cause-finding and documented recovery when a control rule fails",
+      "level": "all",
+      "summary": "A rejected internal quality control (IQC) run is a stop-and-verify signal, not a nuisance to be repeated away. This document explains what common Westgard-style rules mean, how to contain the run and assess patient impact, how to investigate the cause before repeating controls, and how to verify recovery and document the decision. It also highlights a limitation: statistical QC detects shifts and drift in a stable process, but may not detect errors that affect only individual specimens. Local policy, manufacturer instructions and the laboratory's validated QC plan always take precedence.",
+      "sections": [
+        {
+          "heading": "What the rules mean",
+          "body": "Westgard-style multirule QC uses a combination of decision criteria to judge whether an analytical run is in control. The familiar shorthand describes single measurements or consecutive measurements: 1-2s is a warning that one control exceeds the mean by two standard deviations; 1-3s rejects a run when one control exceeds three standard deviations; 2-2s rejects when two consecutive measurements exceed the same two-standard-deviation limit; R-4s rejects when one measurement exceeds plus two standard deviations and another exceeds minus two in the same run; 4-1s and 10x detect smaller persistent shifts. A 2s warning alone is not a rejection. Random error tends to produce isolated scatter; systematic error tends to produce shifts or trends. Rule choice should fit the method's precision, the clinical requirements and the number of control measurements available."
+        },
+        {
+          "heading": "Contain the run before looking for causes",
+          "body": "When a rejection rule is triggered, stop releasing patient results from the affected run unless a documented, authorised process permits otherwise. Place pending and newly arrived specimens on hold, list every result already produced from the run, and decide whether any already-released result needs review, correction or notification. A silent repeat of the control is not an acceptable response. A repeat that passes without an identified and corrected cause does not establish that the original run was valid, and selectively repeating only the failing level can hide a real shift. Tell the clinical team that results are delayed and why; an urgent request changes the priority of communication, not the release standard."
+        },
+        {
+          "heading": "Investigate the pattern",
+          "body": "Review the control measurement itself: level, lot, reconstitution, storage, freeze-thaw history, stability, evaporation and placement on the analyser. Check the analyser for alarms, calibration status, recent maintenance, reagent lot and expiry, probe or tubing integrity, bubbles, clots, temperature and mixing. Look at the QC history for shifts, trends or repeated warnings, and check whether other levels or analytes are affected. Recent changes - a new reagent lot, maintenance event, software update, new operator - are useful leads. Form a plausible explanation and test it with a specific check. An out-of-control event may reflect a condition that persists across runs, not a single bad control. CLSI C24 reminds laboratories that some errors affect individual specimens - viscosity, carryover, interference, preanalytical problems - and may not be caught by statistical QC at all."
+        },
+        {
+          "heading": "Correct, verify recovery and release",
+          "body": "Once a cause is identified and corrected, verify recovery with fresh controls at all required levels, under the same conditions as patient testing. Both levels should return within the documented limits and remain stable across the required repeat, with no unexplained flags. Only then may held specimens be re-run and released under the local procedure. If the cause cannot be found, escalate rather than releasing results. If results were already reported, review whether they may have been affected, notify the appropriate clinician, and document the decision."
+        },
+        {
+          "heading": "Document and learn",
+          "body": "The record should show the failed control, level, rule triggered, containment actions, investigation steps, the identified or suspected cause, corrective action, recovery controls, who authorised release and when. Where the event reveals a systemic weakness - incomplete maintenance, a rushed lot change, a handover gap, ambiguous instructions - open a corrective action and check whether the QC plan, training or workflow needs to change. Review QC trends at management review and treat events as learning opportunities rather than occasions for blame."
+        }
+      ],
+      "key_points": [
+        "A rejection rule places the analytical run under hold until an authorised investigation and recovery are documented.",
+        "Repeating a failed control until it passes, without finding and fixing a cause, does not establish a valid run.",
+        "Recovery requires fresh controls at every required level, run under the same conditions as patient specimens.",
+        "Statistical QC detects shifts and drift, but specimen-specific and preanalytical errors may need other checks.",
+        "Urgent clinical needs call for transparent communication and escalation, not a lower release standard."
+      ],
+      "red_flags": [
+        "Patient results released from a run with an unresolved QC rejection.",
+        "Selective repeat of only the failing control level with no investigation.",
+        "An unknown cause, multiple failed analytes, or evidence that results were already reported."
+      ],
+      "troubleshooting": [
+        {
+          "problem": "One control level is outside the rejection limit while the other level is within limits and the analyser shows no alarm.",
+          "checks": [
+            "Confirm the control level, lot, expiry, reconstitution, storage and placement on the analyser",
+            "Review recent QC history for a shift or trend and check recent calibration, maintenance and reagent lot changes",
+            "Inspect reagent volume, bubbles, clots, probe and tubing integrity and analyser flags",
+            "Repeat both levels under documented conditions after the review, with a fresh control vial if handling is suspect"
+          ],
+          "escalate_if": "The cause cannot be identified and corrected, the analyte is critical, or any patient result from the run may already have been released."
+        },
+        {
+          "problem": "A control passes on repeat but the original failure has no explanation.",
+          "checks": [
+            "A passing repeat by itself does not show that the original run was acceptable",
+            "Re-check control handling, analyser status and all levels in the run",
+            "Review whether a lot change, maintenance event or environmental change coincided with the failure",
+            "Consider a fresh control vial and inspect the QC history for earlier warnings"
+          ],
+          "escalate_if": "The failure remains unexplained, or the repeat result does not fit the earlier QC pattern."
+        }
+      ],
+      "common_errors": [
+        "Repeating only the failed control and proceeding once it passes.",
+        "Releasing urgent specimens because the clinical need feels more important than the QC hold.",
+        "Resetting or widening control limits to make a failing result fit.",
+        "Recording 'QC repeated, acceptable' without documenting containment, cause or authorisation."
+      ],
+      "teaching_case": {
+        "prompt": "Synthetic teaching case: An urgent glucose result is waiting. The low-level glucose control is more than 3 standard deviations above its mean; the normal-level control is within limits and the analyser shows no alarm. The low control was reconstituted four days ago and has been left on the bench; the package insert specifies a shorter stability. What should happen next?",
+        "analysis": "The low-level result triggers a rejection rule and the run must be held, regardless of the urgent request. The control handling record points to a degraded or evaporated control as the likely cause, but that must be verified, not assumed. Prepare a fresh low-level control, repeat both levels, and confirm recovery before releasing patient results. Review whether earlier results from the period of control use could have been affected, and document the event, the cause and the authorisation to release.",
+        "lessons": [
+          "One rejection-rule failure is sufficient to hold the run.",
+          "An acceptable second level does not override a rejection triggered by the first.",
+          "Control handling and stability are common, checkable causes and must be documented."
+        ]
+      },
+      "citations": [
+        {
+          "title": "Westgard Rules and Multirules",
+          "publisher": "Westgard QC",
+          "url": "https://www.westgard.com/lessons/westgard-rules/westgard-rules/mltirule.html",
+          "accessed": "2026-12-28",
+          "supports": "Definitions and interpretation of common Westgard-style control rules, including 1-3s, 1-2s, 2-2s, R-4s, 4-1s and 10x, and the logic of multirule QC."
+        },
+        {
+          "title": "C24: Statistical Quality Control for Quantitative Measurement Procedures: Principles and Definitions, 4th Edition",
+          "publisher": "Clinical and Laboratory Standards Institute",
+          "url": "https://clsi.org/shop/standards/c24/",
+          "accessed": "2026-12-28",
+          "supports": "Principles for designing a statistical QC strategy, recovering from out-of-control conditions, identifying and correcting reported erroneous results, and the limits of statistical QC for specimen-specific errors."
+        },
+        {
+          "title": "Laboratory quality management system: handbook",
+          "publisher": "World Health Organization",
+          "url": "https://www.who.int/publications/i/item/9789241548274",
+          "accessed": "2026-12-28",
+          "supports": "General quality-management principles for controlling testing processes, handling nonconformities and documenting corrective action in laboratories."
+        }
+      ],
+      "tags": ["quality control", "Westgard", "1-3s", "corrective action", "root cause", "hold", "documentation", "escalation"],
+      "version": "1.0.0",
+      "updated": "2026-12-28",
+      "review_status": "educator-review-required",
+      "disclaimer": "Educational training summary. Not a clinical protocol, accredited standard, or substitute for the local laboratory's validated procedures and qualified review."
+    },
+    {
+      "id": "qa-iqc-eqa-proficiency",
+      "title": "Internal QC, External Quality Assessment and Proficiency Testing",
+      "subtitle": "Daily controls and independent challenges test different parts of the measurement system",
+      "level": "intermediate",
+      "summary": "Internal quality control (IQC) and external quality assessment (EQA), including proficiency testing (PT), ask different questions about a testing process. IQC asks whether the process is stable and within defined limits today; EQA and PT ask how the laboratory's results compare with other laboratories or a reference value. Passing one does not guarantee the other. This document explains how to design IQC from performance and risk, how EQA and PT should be handled, and how to investigate and document a PT failure without treating it as a purely administrative problem.",
+      "sections": [
+        {
+          "heading": "Two different questions",
+          "body": "IQC uses control materials analysed alongside patient specimens, usually in every run or at a defined interval, to check that the measurement process is stable and within its established limits. EQA and PT use external materials supplied periodically, with results compared against peer laboratories or an assigned value. IQC is designed by the laboratory around its own method and performance; PT is designed by an external provider and is often linked to regulatory requirements. In the United States, CLIA requires laboratories to enrol and participate in approved PT for regulated analytes, and accreditation organisations such as CAP offer PT programmes with their own requirements. EQA can be educational as well as evaluative. Both are quality-system activities, but neither can substitute for the other."
+        },
+        {
+          "heading": "Designing IQC that fits the method",
+          "body": "The choice of control materials, levels, target values, standard deviations, number of measurements and frequency should follow from the method's precision, the clinical requirements and the risk of harm from an undetected error. CLSI C24 describes a risk-based approach in which QC frequency and schedules are part of the strategy, not an afterthought. Controls should be stable, appropriate to the specimen matrix and independent of the calibrators. A laboratory should not calibrate against its controls or adjust targets to make results look acceptable. Many analytes are better served by two or more levels, because a method can fail at one end of the measuring interval while looking fine at another. Reviewing QC data for trends and shifts, alongside calibration, maintenance and patient data, is more informative than checking only whether a flag appeared."
+        },
+        {
+          "heading": "EQA and PT in practice",
+          "body": "EQA and PT materials should be handled as much like patient specimens as possible: same preparation, same analysers, same staff, same reporting routes. Special treatment, extra repeats or discussion of results before submission undermines the purpose, and referral of PT materials to another laboratory is prohibited where PT is used for regulatory assessment. Laboratories should check units, report format and deadlines, preserve records of the handling and submission, and review the evaluation report carefully. An unacceptable result should be treated as a quality signal: investigate whether the result reflects a genuine difference, a handling or transcription error, or a problem with the material's commutability for the method. CAP provides extensive PT resources and programmes, and CMS publishes the requirements for approved PT providers."
+        },
+        {
+          "heading": "When IQC and PT disagree",
+          "body": "A laboratory can have acceptable IQC and still fail PT, or vice versa. If IQC is acceptable but PT fails, the first checks are administrative and preanalytical: was the correct material used, was it handled and stored correctly, were units and result codes right? If those are excluded, compare the method with the peer group and with patient-sample comparisons to distinguish a true method bias from a peer-group or material effect. EQA materials may behave differently from patient specimens, especially near the limits of the measuring interval. Do not change a method on the basis of a single PT event without understanding the cause, but do not dismiss the failure either. If IQC fails while PT is acceptable, the PT result may simply have been collected during a different period or may not challenge the failing part of the process; the local problem still needs investigation."
+        },
+        {
+          "heading": "Learning and governance",
+          "body": "PT and EQA results belong in the quality record: enrolment and participation, handling records, evaluation reports, investigation of unacceptable performance, corrective actions and evidence of effectiveness. Trends across events and analytes can reveal bias, calibration drift or training gaps. Quality indicators, management review and internal audit provide additional views that single PT events cannot. Near misses and near-acceptable results are also worth reviewing, because they can predict future failures. Staff should understand how their daily QC and their handling of EQA materials connect to the laboratory's accreditation and to patient safety, and should feel able to raise concerns when a PT result looks wrong for reasons they can identify."
+        }
+      ],
+      "key_points": [
+        "IQC and EQA or PT answer different questions; passing one does not guarantee the other.",
+        "No special handling, repeats or referral of PT materials; treat them as patient specimens.",
+        "A PT failure needs a documented investigation, even when IQC is acceptable.",
+        "EQA material commutability and peer-group effects can cause apparent failures; evaluate before changing a method.",
+        "IQC design should be based on method performance, clinical requirements and risk, not a fixed generic rule set."
+      ],
+      "red_flags": [
+        "PT samples referred to another laboratory or handled differently from patient specimens.",
+        "A PT failure dismissed as a provider problem without investigation.",
+        "IQC accepted but never reviewed for trends or shifts.",
+        "Enrolment lapses for a regulated analyte."
+      ],
+      "troubleshooting": [
+        {
+          "problem": "A PT event fails while the laboratory's IQC is acceptable.",
+          "checks": [
+            "Confirm the material, storage, reconstitution, units, report codes and submission details",
+            "Compare the result with the method peer group and review the evaluation report",
+            "Run patient-sample comparisons or a bias check against the method's calibration",
+            "Review recent lot changes, calibration and maintenance and document the findings"
+          ],
+          "escalate_if": "A true bias is confirmed, multiple analytes fail, or the failure may have affected patient results."
+        },
+        {
+          "problem": "IQC fails around the time an EQA or PT material is analysed.",
+          "checks": [
+            "Review EQA material storage, reconstitution, run order and matrix effects",
+            "Repeat IQC with fresh control material and inspect the analyser for the cause",
+            "Check whether other analytes or levels were affected at the same time",
+            "Document the sequence of events and the resolution"
+          ],
+          "escalate_if": "An analyser or process problem is found, or patient results may have been affected."
+        }
+      ],
+      "common_errors": [
+        "Treating PT materials specially or discussing results before submission.",
+        "Using EQA material to calibrate or set control limits.",
+        "Assuming a PT pass means the method meets clinical needs.",
+        "Blaming the provider or peer group without investigating the laboratory's own result."
+      ],
+      "teaching_case": {
+        "prompt": "Synthetic teaching case: A chemistry laboratory fails a creatinine PT event at the low end of the measuring interval, while its daily IQC is acceptable. The laboratory's method is different from the largest peer group, and a recent calibration had been accepted without review. What should happen?",
+        "analysis": "The first steps are to confirm that the PT material was handled and reported correctly and to review the peer group and evaluation. If no preanalytical or transcription explanation is found, the laboratory should compare patient samples and calibration against the method's previous performance to look for low-end bias. A calibration problem or a method-specific difference at low concentrations are plausible explanations. The laboratory should document the investigation, correct the cause if found, verify with QC and patient comparison, and review whether patient results may have been affected. A single PT event should not trigger an unexplained method change.",
+        "lessons": [
+          "PT failure with acceptable IQC requires a structured investigation, not an assumption of provider error.",
+          "Low-end bias may not be visible at the control levels used every day.",
+          "Peer-group choice and material commutability must be considered when interpreting PT results."
+        ]
+      },
+      "citations": [
+        {
+          "title": "C24: Statistical Quality Control for Quantitative Measurement Procedures: Principles and Definitions, 4th Edition",
+          "publisher": "Clinical and Laboratory Standards Institute",
+          "url": "https://clsi.org/shop/standards/c24/",
+          "accessed": "2026-12-28",
+          "supports": "Risk-based QC planning, selection of control materials and levels, QC frequency and schedules, and evaluation of QC strategy performance."
+        },
+        {
+          "title": "Proficiency Testing Program Requirements: General & Cytology",
+          "publisher": "Centers for Medicare & Medicaid Services",
+          "url": "https://www.cms.gov/medicare/health-safety-standards/clinical-laboratory-improvement-amendments-clia/clia-regulations-compliance/proficiency-testing-program-requirements-general-cytology",
+          "accessed": "2026-12-28",
+          "supports": "CLIA proficiency testing requirements, the purpose of PT, and resources on PT referral and approved providers."
+        },
+        {
+          "title": "Proficiency Testing",
+          "publisher": "College of American Pathologists",
+          "url": "https://www.cap.org/laboratory-quality-solutions/proficiency-testing/",
+          "accessed": "2026-12-28",
+          "supports": "Overview of CAP proficiency testing programmes, resources and performance review for accredited laboratories."
+        }
+      ],
+      "tags": ["internal quality control", "external quality assessment", "proficiency testing", "EQA", "PT", "CLIA", "CAP", "bias"],
+      "version": "1.0.0",
+      "updated": "2026-12-28",
+      "review_status": "educator-review-required",
+      "disclaimer": "Educational training summary. Not a clinical protocol, accredited standard, or substitute for the local laboratory's validated procedures and qualified review."
+    },
+    {
+      "id": "qa-verification-validation",
+      "title": "Verification, Validation and Method Comparison Before Go-Live",
+      "subtitle": "Showing that a method performs in your hands, not only in the package insert",
+      "level": "intermediate",
+      "summary": "Before a measurement procedure is used for patient care, the laboratory must show that it performs as expected in its own hands. For an FDA-cleared or approved method used as intended, that usually means verification of the manufacturer's claims; for an in-house, modified or otherwise novel method, it means a fuller validation. This document explains the difference, how CLSI protocols such as EP15 and EP09 support precision, bias and method comparison studies, how to evaluate results against predefined criteria, and how to maintain performance after go-live.",
+      "sections": [
+        {
+          "heading": "Verification or validation?",
+          "body": "Verification is the process of confirming that a method already established by its manufacturer performs as claimed in the laboratory's environment, with its staff, specimens and workflows. Validation is the process of establishing performance for a method that has no prior established claims - typically a laboratory-developed test or a substantially modified commercial method. Under CLIA, laboratories must verify performance specifications for tests they introduce, and the exact scope depends on the test category and applicable requirements. For quantitative methods, relevant characteristics usually include precision, bias or accuracy, reportable range and reference intervals; for qualitative methods, limit of detection, analytical specificity and cross-reactivity are central. The laboratory should know which regulatory pathway applies and document its decision before starting the study."
+        },
+        {
+          "heading": "Designing precision and bias studies",
+          "body": "CLSI EP15 provides a protocol for user verification of precision and estimation of bias within about five days, using a defined design and at least 25 measurements for bias estimation. It is designed to verify manufacturer claims, not to establish performance from scratch, and it has relatively limited power to reject a claim. It should not be replaced by a single day of replicates or by repeating the manufacturer's package-insert data. For fuller evaluations, EP05 (precision), EP06 (linearity), EP17 (limit of detection) and EP28 (reference intervals) are among the relevant CLSI documents. Samples should span the clinically relevant range and include concentrations near decision points, with different operators and days where appropriate. Outliers should be investigated, not silently removed, and the study design should be recorded before data collection."
+        },
+        {
+          "heading": "Method comparison and clinical agreement",
+          "body": "CLSI EP09 describes comparison of two measurement procedures using patient samples, with difference and scatter plots, regression approaches such as Deming or Passing-Bablok, bias estimates and confidence intervals, and evaluation of bias at clinical decision points. It is not intended for qualitative methods and does not assess random error or interference on its own. A high correlation coefficient is not evidence of agreement: two methods can correlate almost perfectly while differing by a clinically important bias. The study should include samples across the measuring interval, particularly near the decision points where a bias would change interpretation. If the new method's reference interval differs, it must be verified or established for the local population rather than borrowed from another laboratory or method."
+        },
+        {
+          "heading": "Predefined criteria and the go-live decision",
+          "body": "Acceptance criteria should be written before the data are collected. They may be based on the manufacturer's claims, a total allowable error or clinical decision limits. Statistical significance is not the same as clinical acceptability: a small bias may be statistically detectable but clinically unimportant, while a modest bias at a decision point may matter greatly. If the study fails, the laboratory should investigate before deciding: check calibration, controls, sample handling, outliers and the statistical method, and consider whether the study design was adequate. A method should not be released for patient testing until the criteria are met and the results are reviewed and signed off by an authorised person. The report should state the scope of the study, the criteria, the results and any limitations."
+        },
+        {
+          "heading": "After go-live",
+          "body": "Verification is not a one-off event. Ongoing checks include IQC, EQA or PT, calibration verification, lot-to-lot comparisons and review of performance after instrument, reagent, software or sample-type changes. Material changes to a validated method may require additional verification or a new validation, depending on the nature of the change and the regulatory requirements. Quality indicators, complaint and incident review, and periodic re-evaluation help detect drift that a single verification study could not capture. Records of the original study, any re-verification and the decision-making should be retained and available for audit. Competency assessment and clear SOPs support consistent use, and staff should know what to do when a performance check fails."
+        }
+      ],
+      "key_points": [
+        "Verify cleared methods against the manufacturer's claims; validate modified or in-house methods; know which applies.",
+        "CLSI EP15 verifies precision and estimates bias; it is not a full validation and has limited power.",
+        "Method comparison should span the clinically relevant range and examine bias at decision points, not just correlation.",
+        "Acceptance criteria should be defined before data collection.",
+        "Reference intervals are method-, population- and laboratory-specific and must be verified or established locally."
+      ],
+      "red_flags": [
+        "Correlation coefficient used as the sole evidence of agreement between methods.",
+        "Verification samples limited to the normal range or to a single day.",
+        "No predefined acceptance criteria or sign-off before patient testing.",
+        "A significant method or reagent change made without re-verification."
+      ],
+      "troubleshooting": [
+        {
+          "problem": "The precision estimate from an EP15-style study exceeds the manufacturer's claim.",
+          "checks": [
+            "Review the study design, sample materials, replicates, days and operators for deviations",
+            "Inspect outliers, analyser maintenance, calibration and reagent handling",
+            "Repeat the experiment with fresh materials and check for interfering conditions",
+            "Consider whether a fuller precision study or manufacturer investigation is needed"
+          ],
+          "escalate_if": "Imprecision persists, the method cannot meet clinical requirements, or the failure suggests a defective lot or instrument."
+        },
+        {
+          "problem": "The method comparison shows bias at a clinical decision point.",
+          "checks": [
+            "Review the sample range, outliers, regression approach and confidence intervals",
+            "Check calibration, standardisation and sample handling for both methods",
+            "Assess the clinical impact of the bias at the decision point",
+            "Do not implement the method until the bias is resolved or accepted with justification"
+          ],
+          "escalate_if": "Bias exceeds the predefined clinical acceptance limit or cannot be corrected."
+        }
+      ],
+      "common_errors": [
+        "Using the manufacturer's precision data as the laboratory's verification.",
+        "Treating a high correlation coefficient as proof of agreement.",
+        "Choosing only normal-range samples and missing bias at decision points.",
+        "Ignoring bias at clinical decision thresholds because the overall average looks acceptable."
+      ],
+      "teaching_case": {
+        "prompt": "Synthetic teaching case: A laboratory plans to introduce a new HbA1c method. The EP15 precision study meets the manufacturer's claim, but the EP09 comparison shows a positive bias of about 0.5 percentage points near the clinical decision threshold, with a confidence interval that excludes zero. The vendor says the correlation is excellent. What should happen?",
+        "analysis": "The precision study supports the manufacturer's claim, but the comparison shows a clinically important bias near the decision threshold despite good correlation. The laboratory should not implement the method as-is. It should review the study design, calibration, standardisation and sample handling, confirm the bias with an independent comparison, and ask the manufacturer for investigation or recalibration. If the bias cannot be resolved, the laboratory should consider an alternative method. The go-live decision should be documented against predefined clinical acceptance criteria.",
+        "lessons": [
+          "Precision and agreement are different questions; passing one does not settle the other.",
+          "A high correlation can coexist with clinically important bias.",
+          "Bias at a decision point can matter more than average bias across the range."
+        ]
+      },
+      "citations": [
+        {
+          "title": "EP15: User Verification of Precision and Estimation of Bias, 3rd Edition",
+          "publisher": "Clinical and Laboratory Standards Institute",
+          "url": "https://clsi.org/shop/standards/ep15/",
+          "accessed": "2026-12-28",
+          "supports": "Protocol for verifying a manufacturer's precision claims and estimating bias within about five days, and the distinction between verification and establishment of performance."
+        },
+        {
+          "title": "EP09: Measurement Procedure Comparison and Bias Estimation Using Patient Samples, 3rd Edition",
+          "publisher": "Clinical and Laboratory Standards Institute",
+          "url": "https://clsi.org/shop/standards/ep09/",
+          "accessed": "2026-12-28",
+          "supports": "Design and analysis of patient-sample method comparisons, including difference plots, regression, confidence intervals and bias evaluation at clinical decision points."
+        },
+        {
+          "title": "State Operations Manual Appendix C: Survey Procedures and Interpretive Guidelines for Laboratories and Laboratory Services",
+          "publisher": "Centers for Medicare & Medicaid Services",
+          "url": "https://qsep.cms.gov/data/128/CLIABasicAccessible.pdf",
+          "accessed": "2026-12-28",
+          "supports": "CLIA survey procedures and interpretive guidance for laboratories, including requirements for establishing and verifying method performance specifications."
+        }
+      ],
+      "tags": ["method verification", "method validation", "method comparison", "CLSI EP15", "CLSI EP09", "bias", "precision", "CLIA"],
+      "version": "1.0.0",
+      "updated": "2026-12-28",
+      "review_status": "educator-review-required",
+      "disclaimer": "Educational training summary. Not a clinical protocol, accredited standard, or substitute for the local laboratory's validated procedures and qualified review."
+    },
+    {
+      "id": "qa-accreditation-readiness",
+      "title": "Becoming and Staying Accredited: ISO 15189, CAP and CLIA",
+      "subtitle": "Turning standards into everyday evidence, not a last-minute paper exercise",
+      "level": "intermediate",
+      "summary": "Accreditation is a structured, external confirmation that a laboratory's quality system and technical competence meet defined requirements. In the United States, CLIA certification is the baseline and accreditation organisations such as CAP can be deemed authorities; internationally, ISO 15189:2022 sets requirements for quality and competence in medical laboratories. This document outlines how these frameworks relate, what ISO 15189:2022 expects in practice, and how to prepare and sustain accreditation through everyday evidence rather than last-minute paperwork.",
+      "sections": [
+        {
+          "heading": "The regulatory and accreditation landscape",
+          "body": "In the United States, CLIA establishes federal requirements for laboratories that test human specimens, and laboratories may meet those requirements through a certificate or through accreditation by an approved organisation. CAP operates a laboratory accreditation programme with checklists and inspections, and for many laboratories this functions as a deemed authority route. ISO 15189:2022 is an international standard specifying requirements for quality and competence in medical laboratories; it is used by accreditation bodies around the world and is sometimes required by national programmes. For example, NHS screening laboratories in England are required to be accredited to ISO 15189:2022 through UKAS assessment. These frameworks overlap but are not identical, so the laboratory must know which requirements apply to its services, scope and jurisdiction."
+        },
+        {
+          "heading": "What ISO 15189:2022 expects",
+          "body": "ISO 15189:2022 takes a process-based, risk-aware approach to quality and competence. It expects the laboratory to understand patient and user needs, plan and control preanalytical, analytical and postanalytical processes, provide competent staff and suitable facilities, equipment and information systems, and operate a management system that includes document and record control, nonconformity and corrective action, internal audit, management review and continual improvement. Risk management is woven through the standard rather than confined to a single clause. The 2022 revision replaced the 2012 edition and prompted laboratories to review their quality manual, processes and evidence; accreditation bodies managed a transition period. The standard does not prescribe a particular QC rule or document template; it requires the laboratory to show that its arrangements are effective."
+        },
+        {
+          "heading": "Readiness that holds up",
+          "body": "Readiness begins with a gap assessment against the requirements that apply, covering the full scope of testing including point-of-care, referral and outsourced work. Typical workstreams include the quality manual and document architecture, competency and training records, method verification and validation, IQC and EQA or PT participation, equipment calibration and maintenance, specification and evaluation of reagents and suppliers, records and reports, safety, quality indicators, internal audits, management review and corrective action. Assign owners and dates, and prioritise patient-safety and high-risk gaps. A mock inspection or vertical audit, tracing a few specimens from request to report, often reveals weaknesses that a document review misses. If a test is new, do not rush it into the scope before verification and competency are complete."
+        },
+        {
+          "heading": "During and after the assessment",
+          "body": "Assessors gather evidence through interviews, observation, record review and tracing. They may ask staff to explain how they perform a task, what they do when a control fails, or how a result was verified. Candour and consistency matter: staff should know their own procedures and be able to explain deviations. Findings are usually classified by significance, and the laboratory must investigate the cause, take corrective action, verify effectiveness and provide evidence within agreed timelines. Common findings include uncontrolled documents, missed competency assessments, incomplete method verification, lapses in PT enrolment, incomplete records and quality indicators that are collected but not acted on. If a serious problem is identified, contain any patient risk first and then investigate. Accreditation is not a game of hiding gaps; assessors are more likely to trust a laboratory that knows its weaknesses and has a credible plan."
+        },
+        {
+          "heading": "Sustaining accreditation",
+          "body": "After the certificate is issued, the work continues. Accreditation bodies typically use a cycle that includes surveillance and reassessment, so the evidence must be current every year, not assembled only before a visit. A sustainable system includes an annual audit programme, scheduled management reviews, regular review of quality indicators and risk, change control, competency assessment, EQA and PT review, supplier and referral-laboratory oversight, and timely corrective actions. Point-of-care testing and any tests performed outside the main laboratory need the same governance. Leadership should receive clear quality data and act on it. The aim is not to satisfy an assessor but to make the standard the way the laboratory works every day, so that good practice survives staff changes, new tests and busy periods."
+        }
+      ],
+      "key_points": [
+        "CLIA, CAP accreditation and ISO 15189:2022 are related but distinct; know which requirements apply.",
+        "ISO 15189:2022 emphasises quality and competence across the whole process and a risk-aware management system.",
+        "Readiness comes from routine evidence: audits, reviews, competency, verification and EQA or PT.",
+        "Findings need root-cause investigation and verified corrective action, not just paperwork.",
+        "Accreditation is sustained continuously through surveillance and reassessment."
+      ],
+      "red_flags": [
+        "Records that appear to have been completed or backdated just before an assessment.",
+        "Competency assessments signed without observation or evidence.",
+        "Lapsed PT enrolment or unresolved PT failures.",
+        "An internal audit programme that has not been carried out."
+      ],
+      "troubleshooting": [
+        {
+          "problem": "A major nonconformity or patient-safety risk is identified during preparation or assessment.",
+          "checks": [
+            "Understand the requirement and the evidence, and contain any immediate patient risk",
+            "Investigate the root cause and implement interim controls",
+            "Develop a corrective action plan with owners, dates and evidence of effectiveness",
+            "Communicate transparently with leadership and the accreditation body"
+          ],
+          "escalate_if": "Patient safety is affected or the laboratory's accreditation or scope is at risk."
+        },
+        {
+          "problem": "An assessment is approaching and significant gaps remain.",
+          "checks": [
+            "Prioritise patient-safety and high-risk requirements and document an honest gap list",
+            "Assign owners and dates, and avoid fabricating or backdating records",
+            "Consider whether the scope or timing of the assessment needs to be adjusted",
+            "Brief leadership on what is achievable and what is not"
+          ],
+          "escalate_if": "A requirement cannot be met in time; delaying or narrowing the scope may be safer than proceeding."
+        }
+      ],
+      "common_errors": [
+        "Preparing only the quality manual and forgetting front-line evidence.",
+        "Treating competency assessment as a signature-collection exercise.",
+        "Ignoring PT failures or quality indicators until an assessment is due.",
+        "Adding signatures or entries after the fact to cover a gap."
+      ],
+      "teaching_case": {
+        "prompt": "Synthetic teaching case: A laboratory has six weeks before an accreditation assessment. It discovers that a newly introduced assay was never formally verified, two staff members are overdue for competency assessment, and no internal audit has been performed this year. The manager proposes to 'finish the paperwork' quietly. What should happen?",
+        "analysis": "Fabricating or backdating records would be dishonest and would undermine the laboratory's quality system. The laboratory should pause patient reporting from the unverified assay until verification is complete, schedule the overdue competency assessments with real observation and documentation, and conduct an honest internal audit focused on high-risk processes. It should inform leadership of the gaps and the plan, and consider whether the assessment scope or date should be adjusted if key requirements cannot be met in time. The corrective actions should address why these gaps developed.",
+        "lessons": [
+          "Accreditation evidence must reflect real work, not retrofitted paperwork.",
+          "Unverified tests and overdue competency are patient-safety issues, not administrative details.",
+          "Transparent gap management is safer than concealment."
+        ]
+      },
+      "citations": [
+        {
+          "title": "ISO 15189:2022 Medical laboratories - Requirements for quality and competence",
+          "publisher": "International Organization for Standardization",
+          "url": "https://www.iso.org/standard/15189",
+          "accessed": "2026-12-28",
+          "supports": "Scope and general requirements of ISO 15189:2022, including quality and competence requirements for medical laboratories and their use by accreditation bodies."
+        },
+        {
+          "title": "Antenatal and newborn screening: laboratory quality assurance - Introduction",
+          "publisher": "NHS England / GOV.UK",
+          "url": "https://www.gov.uk/government/publications/antenatal-and-newborn-screening-laboratory-quality-assurance/introduction",
+          "accessed": "2026-12-28",
+          "supports": "Example of ISO 15189:2022 accreditation through UKAS, including the four-year assessment cycle, surveillance and reassessment, and management of nonconformities."
+        },
+        {
+          "title": "Accreditation",
+          "publisher": "College of American Pathologists",
+          "url": "https://www.cap.org/laboratory-quality-solutions/accreditation/",
+          "accessed": "2026-12-28",
+          "supports": "Overview of the CAP laboratory accreditation programme, its checklists, inspection process and resources for accredited laboratories."
+        }
+      ],
+      "tags": ["accreditation", "ISO 15189", "CAP", "CLIA", "quality management system", "internal audit", "management review", "readiness"],
+      "version": "1.0.0",
+      "updated": "2026-12-28",
+      "review_status": "educator-review-required",
+      "disclaimer": "Educational training summary. Not a clinical protocol, accredited standard, or substitute for the local laboratory's validated procedures and qualified review."
+    },
+    {
+      "id": "qa-document-control-audits",
+      "title": "Document Control, Records and Internal Audits",
+      "subtitle": "If it is not controlled, current and reviewable, it did not happen",
+      "level": "beginner",
+      "summary": "Documents tell staff what to do; records prove what was done. If either is uncontrolled, missing or altered after the fact, the laboratory cannot demonstrate that testing was performed correctly or that results are trustworthy. This document explains document control, records and data integrity, how to write usable SOPs, and how to run internal audits that trace real work through the pathway. It is a practical overview for training and self-assessment, not a substitute for the laboratory's own policies and the applicable standards.",
+      "sections": [
+        {
+          "heading": "Documents and records are different",
+          "body": "Documents describe what should be done: policies, standard operating procedures, work instructions, forms, labels and job aids. Records are the evidence of what was actually done: worksheets, instrument logs, QC records, training files, reports, audits and meeting minutes. Both need control, but in different ways. A controlled document has a unique identifier, a version, an approval, an effective date, a review date, a change history and a defined distribution. Obsolete versions must be removed from use so only the current version is available. Records should be attributable, legible, contemporaneous, original and accurate - principles often summarised as data integrity. When documents and records are well controlled, a reviewer can trace a result back to the order, the specimen, the method, the operator and the QC that supported it."
+        },
+        {
+          "heading": "Writing usable SOPs",
+          "body": "A good SOP is written for the person doing the task. It states the purpose and scope, who is responsible, the materials and equipment, the steps in order, the acceptance criteria, the limitations and the records to be completed. It uses plain language, avoids ambiguity, and matches what actually happens on the bench. Staff should be involved in writing and reviewing it, because a procedure that looks tidy on paper but does not reflect practice will be ignored or worked around. The approval and effective date should be visible, and training on the new version should be documented before use. Manufacturer instructions should be incorporated appropriately rather than copied wholesale, and any local adaptations should be described and justified. Forms that accompany the SOP should collect the data the SOP requires, no more and no less."
+        },
+        {
+          "heading": "Records, corrections and data integrity",
+          "body": "Records should be made at the time of the activity, or as soon as practicable, and should show who did what and when. Corrections should preserve the original entry: a single line through the error, the correct value, the date, the initials of the person making the correction and, where required, the reason. Erasing, overwriting, using correction fluid or backdating is not acceptable. Electronic records need access controls, audit trails and backup, and the laboratory should be able to produce a complete record in the event of a system outage. Retention periods depend on the record type, applicable regulations and the laboratory's policy, and records must remain retrievable for the required period. Privacy requirements apply throughout, and access should be limited to those with a legitimate need."
+        },
+        {
+          "heading": "Internal audits that find things",
+          "body": "Internal audits are a planned, independent check that the quality system is working. Auditors should not audit their own work, and the audit programme should cover all processes over a defined cycle, prioritising higher-risk areas. Each audit needs a scope, criteria, schedule and competent auditor, and should gather evidence through interviews, observation and record review. A vertical audit - tracing one or more specimens from request through collection, testing, QC, reporting and storage - is often the most revealing method because it crosses departmental boundaries. Findings should be classified consistently, reported clearly and linked to corrective action. The value of an audit is not the number of findings; it is whether the laboratory learns from them and verifies that the fixes worked."
+        },
+        {
+          "heading": "Common failure modes and controls",
+          "body": "Frequent problems include obsolete SOP copies remaining at the bench, verbal changes that are never written down, records completed at the end of a shift from memory, signatures added after the fact, uncontrolled spreadsheets used for calculations or QC, missing review dates and audit findings closed without evidence. Controls include a single source of truth for controlled documents, point-of-use access to the current version, removal of superseded copies, structured forms, audit-trail review, scheduled review dates and clear ownership. Quality indicators and management review help keep document and record issues visible. A just culture encourages staff to report errors and near misses in documentation, so that the system can be fixed rather than the person blamed."
+        }
+      ],
+      "key_points": [
+        "Documents say what to do; records prove it was done; both need control.",
+        "Corrections must preserve the original entry and show who changed what and why.",
+        "Audits should be independent, risk-based and trace real work through the pathway.",
+        "Findings are useful only when linked to root cause and verified corrective action.",
+        "Review cycles, change control and point-of-use access keep documents current."
+      ],
+      "red_flags": [
+        "Two versions of an SOP in use at the same time.",
+        "Backdating or pre-signing records.",
+        "Audit findings closed without evidence of implementation or effectiveness.",
+        "Uncontrolled spreadsheets used for QC or calculations."
+      ],
+      "troubleshooting": [
+        {
+          "problem": "An obsolete version of an SOP is found in use at the bench.",
+          "checks": [
+            "Identify the version, effective date and when the current version was issued",
+            "Quarantine the old copy and check which staff were trained on which version",
+            "Assess whether practice differed between versions and whether results were affected",
+            "Retrain staff, correct distribution and document the corrective action"
+          ],
+          "escalate_if": "The obsolete instructions affected patient testing or reporting."
+        },
+        {
+          "problem": "Records for a period are incomplete or missing.",
+          "checks": [
+            "Determine the scope: which tests, dates, staff and records are affected",
+            "Do not backfill or reconstruct records as if they were contemporaneous",
+            "Assess whether patient results or QC decisions can be supported from other valid records",
+            "Identify the root cause and implement a control to prevent recurrence"
+          ],
+          "escalate_if": "Patient results cannot be supported, or the gap suggests a systemic record-keeping failure."
+        }
+      ],
+      "common_errors": [
+        "Backdating or completing records after the fact.",
+        "Using uncontrolled spreadsheets for calculations, QC or reports.",
+        "Auditing only one's own work or treating the audit as a paperwork exercise.",
+        "Closing audit findings at the report stage without verification."
+      ],
+      "teaching_case": {
+        "prompt": "Synthetic teaching case: During a vertical audit, a scientist is seen following version 3 of the coagulation SOP, while version 4 has been the approved version for two weeks. Version 4 removed an unnecessary repeat step. The old copy is still in the bench folder. What should happen?",
+        "analysis": "The first question is whether practice differed in a way that affects results. The laboratory should identify the affected period, check whether the repeat step was omitted or performed, review the affected QC and patient results, and confirm that the current version is available at the point of use. Staff should be retrained on version 4, superseded copies removed from all locations, and the distribution process reviewed so the problem does not recur. The audit finding should be investigated for root cause rather than treated as an individual failure.",
+        "lessons": [
+          "Document control fails when obsolete copies remain accessible.",
+          "The effect on practice and patient results must be assessed, not just the paperwork.",
+          "Audits should trace actual work and drive system fixes."
+        ]
+      },
+      "citations": [
+        {
+          "title": "Laboratory quality management system: handbook",
+          "publisher": "World Health Organization",
+          "url": "https://www.who.int/publications/i/item/9789241548274",
+          "accessed": "2026-12-28",
+          "supports": "Quality-system guidance on documentation, records, internal audits, nonconformities and corrective action in laboratories."
+        },
+        {
+          "title": "ISO 15189:2022 Medical laboratories - Requirements for quality and competence",
+          "publisher": "International Organization for Standardization",
+          "url": "https://www.iso.org/standard/15189",
+          "accessed": "2026-12-28",
+          "supports": "Requirements for quality and competence in medical laboratories, including the management-system context for document control, records, audits and improvement."
+        },
+        {
+          "title": "State Operations Manual Appendix C: Survey Procedures and Interpretive Guidelines for Laboratories and Laboratory Services",
+          "publisher": "Centers for Medicare & Medicaid Services",
+          "url": "https://qsep.cms.gov/data/128/CLIABasicAccessible.pdf",
+          "accessed": "2026-12-28",
+          "supports": "CLIA survey procedures and interpretive guidance on laboratory records, reports, quality systems and documentation expectations."
+        }
+      ],
+      "tags": ["document control", "records", "data integrity", "internal audit", "SOP", "quality management system", "accreditation"],
+      "version": "1.0.0",
+      "updated": "2026-12-28",
+      "review_status": "educator-review-required",
+      "disclaimer": "Educational training summary. Not a clinical protocol, accredited standard, or substitute for the local laboratory's validated procedures and qualified review."
+    },
+    {
+      "id": "qa-root-cause-capa",
+      "title": "Nonconformities, Root-Cause Analysis and Corrective Action",
+      "subtitle": "Fixing the system, not just the specimen, and proving the fix worked",
+      "level": "intermediate",
+      "summary": "A nonconformity is a signal that a process can fail. The immediate priority is to contain the problem, but the lasting fix comes from understanding why the system allowed it and changing the system so it is less likely to recur. This document explains the difference between correction and corrective action, how to use root-cause methods without stopping at 'human error', how preanalytical quality indicators can reveal hidden problems, and how to close corrective actions only when their effectiveness has been demonstrated.",
+      "sections": [
+        {
+          "heading": "From event to nonconformity",
+          "body": "A nonconformity is a failure to meet a requirement, whether that requirement comes from a procedure, a standard, a regulation or the laboratory's own policy. The immediate response is containment: stop the activity if necessary, protect patients, secure records and specimens, and correct the immediate problem. Correction fixes the specific occurrence - for example, re-labelling a mislabelled tube, re-running a failed test or amending a report. Corrective action addresses the underlying cause so that the same problem is less likely to happen again. Preventive action addresses a potential problem before it occurs. Risk-based triage helps decide how deep an investigation needs to go: a near miss in a high-risk process may deserve more attention than a minor documentation slip. Recurring events, incidents with patient harm and failures of critical controls should always be investigated."
+        },
+        {
+          "heading": "Root-cause methods",
+          "body": "Root-cause analysis is a structured way of asking why an event happened and what in the system allowed it. The 'five whys' approach keeps asking why until the answer moves from describing what happened to explaining the conditions that made it possible. A fishbone or cause-and-effect diagram helps explore categories such as people, process, equipment, materials, environment, measurement and management. Process mapping can reveal where steps, handoffs or interruptions created risk, and data stratification - by shift, staff group, specimen type or location - can show whether the problem is concentrated. Human factors are often central: workload, interruptions, unclear labels, poorly designed forms, reliance on memory and authority gradients. 'Human error' is usually a starting point, not an endpoint; the next question is why the system made that error easy or likely."
+        },
+        {
+          "heading": "Writing and implementing corrective action",
+          "body": "A strong corrective action starts with a clear problem statement supported by data, a defensible root cause and a set of actions that address that cause. Each action needs an owner, a due date and a way to verify it was done. Actions may involve redesigning a workflow, changing a form or label, adding a check, improving equipment or environment, revising an SOP, or providing targeted training - but training alone is rarely sufficient when the system invites error. Interim controls may be needed while a permanent fix is implemented. Communicate changes to the people who do the work, and record the decision, the rationale and the evidence. If the root cause turns out to be different from the first hypothesis, update the analysis rather than forcing the actions to fit."
+        },
+        {
+          "heading": "Preanalytical quality indicators as a detection tool",
+          "body": "Many of the problems that reach the laboratory begin before testing. The IFCC Working Group on Laboratory Errors and Patient Safety has developed a Model of Quality Indicators spanning preanalytical, analytical and postanalytical phases. Preanalytical examples include patient or specimen misidentification, wrong tube type, insufficient volume, haemolysis, inappropriate transport or storage, and rejected specimens; postanalytical examples include delayed critical-result notification and corrected reports. Indicators work best when they have clear definitions, a numerator and denominator, and a consistent collection method. Stratifying them by shift, ward, collector or test type can reveal patterns that aggregate rates hide. The point is not to publish a dashboard but to detect problems early, prioritise improvement and monitor whether a corrective action actually reduced the problem over time."
+        },
+        {
+          "heading": "Effectiveness and closure",
+          "body": "Corrective action is complete only when its effectiveness has been verified. That means checking that the actions were implemented as intended and then looking at data to see whether the problem has improved. Evidence might include a run of quality indicator data, audit results, QC trends, observation of practice or feedback from staff and users. If the problem recurs or the measure does not change, the root cause was probably incomplete or the action was not strong enough; reopen the investigation. Management review, internal audit and quality indicators provide oversight, and learning from one area should be shared with others that could be affected. Close the action with a documented rationale and retain the evidence. A just culture supports honest reporting and learning, while still holding people accountable for reckless behaviour."
+        }
+      ],
+      "key_points": [
+        "Correction fixes the immediate problem; corrective action fixes the system.",
+        "Root cause should explain why the system allowed the error; 'human error' is usually a starting point.",
+        "Preanalytical quality indicators make hidden system problems visible and measurable.",
+        "CAPA closure requires evidence of implementation and effectiveness.",
+        "Just culture supports honest reporting while keeping accountability for reckless behaviour."
+      ],
+      "red_flags": [
+        "Retraining staff cited as the only corrective action for a system problem.",
+        "Corrective actions closed without an effectiveness check.",
+        "The same issue recurring after a CAPA was closed.",
+        "A problem statement with no data or no clear scope."
+      ],
+      "troubleshooting": [
+        {
+          "problem": "Specimen labelling errors keep recurring despite repeated retraining.",
+          "checks": [
+            "Stratify the events by shift, collector, location, specimen type and time of day",
+            "Observe the labelling workflow and identify interruptions, batch processing and design issues",
+            "Check whether labels are applied at the point of collection with a two-identifier check",
+            "Redesign the workflow and monitor a labelling quality indicator for several months"
+          ],
+          "escalate_if": "A wrong-blood-in-tube event is possible or a patient may have received a result from a misidentified specimen."
+        },
+        {
+          "problem": "CAPA actions are recorded as complete but the problem persists.",
+          "checks": [
+            "Verify that each action was actually implemented and sustained in practice",
+            "Re-examine the root cause and whether important contributing factors were missed",
+            "Review the effectiveness measure and the data collection method",
+            "Reopen the CAPA, revise the analysis and escalate if needed"
+          ],
+          "escalate_if": "The issue affects patient safety or previous closure decisions were not evidence-based."
+        }
+      ],
+      "common_errors": [
+        "Stopping the investigation at 'human error' or 'need more training'.",
+        "Treating retraining as a complete corrective action.",
+        "Assigning actions without owners, dates or resources.",
+        "Closing a CAPA without measuring whether the problem improved."
+      ],
+      "teaching_case": {
+        "prompt": "Synthetic teaching case: A chemistry laboratory records three mislabelled specimens in one month. The first corrective action is 'retrain all phlebotomists'. Two weeks later, a fourth mislabelled specimen is found. A deeper review shows that labels are printed in a central office, tubes are batched for collection, and collectors are frequently interrupted; there is no two-identifier check at the bedside. What should happen?",
+        "analysis": "Retraining did not address the conditions that produced the errors. The laboratory should treat the recurring event as a system problem: revise the collection workflow so labels are applied at the point of collection, require a two-identifier check, reduce batching and interruptions, and engage the collectors in designing the change. It should monitor a labelling quality indicator and audit practice over several months, document the root cause and the corrective actions, and verify effectiveness before closing the CAPA. If a misidentified specimen could have produced a reported result, a look-back and clinician notification may be needed.",
+        "lessons": [
+          "Training alone rarely fixes a workflow that invites error.",
+          "Data stratification and observation reveal system causes that incident counts hide.",
+          "Effectiveness must be measured over time before closing the action."
+        ]
+      },
+      "citations": [
+        {
+          "title": "Laboratory quality management system: handbook",
+          "publisher": "World Health Organization",
+          "url": "https://www.who.int/publications/i/item/9789241548274",
+          "accessed": "2026-12-28",
+          "supports": "Quality-system guidance on nonconformities, corrective and preventive action, root-cause analysis, audits and continual improvement."
+        },
+        {
+          "title": "Quality Indicators in Laboratory Medicine: IFCC Working Group on Laboratory Errors and Patient Safety (WG-LEPS) project",
+          "publisher": "International Federation of Clinical Chemistry and Laboratory Medicine",
+          "url": "https://ifcc.org/ifcc-education-division/working-groups-special-projects/wg-leps/quality-indicators-project/",
+          "accessed": "2026-12-28",
+          "supports": "The IFCC Model of Quality Indicators for preanalytical, analytical and postanalytical activities, designed to identify risks and support improvement in laboratory testing."
+        },
+        {
+          "title": "Patient safety incident reporting and learning systems: technical report and guidance",
+          "publisher": "World Health Organization",
+          "url": "https://www.who.int/publications/i/item/9789240010338",
+          "accessed": "2026-12-28",
+          "supports": "Guidance on the purpose, strengths and limitations of incident reporting and on using incident data for learning and improvement."
+        }
+      ],
+      "tags": ["root cause analysis", "corrective action", "CAPA", "nonconformity", "quality indicators", "preanalytical", "patient safety", "just culture"],
+      "version": "1.0.0",
+      "updated": "2026-12-28",
+      "review_status": "educator-review-required",
+      "disclaimer": "Educational training summary. Not a clinical protocol, accredited standard, or substitute for the local laboratory's validated procedures and qualified review."
+    }
+  ]
+}

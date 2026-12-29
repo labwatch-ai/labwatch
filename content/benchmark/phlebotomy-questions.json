@@ -1,0 +1,624 @@
+{
+  "version": "1.0",
+  "questions": [
+    {
+      "id": "q-phleb-001",
+      "discipline": "Phlebotomy & Specimen Handling",
+      "type": "mcq",
+      "difficulty": "foundational",
+      "question": "Which pair of identifiers is acceptable for confirming patient identity before blood collection?",
+      "options": [
+        "Bed number and room number",
+        "Diagnosis and treating clinician",
+        "Test name and collection time",
+        "Full name and date of birth (with a medical record number where available)"
+      ],
+      "answerIndex": 3,
+      "explanation": "At least two patient-specific identifiers should be used and actively verified against the request and identification wristband; full name and date of birth, with a medical record number where available, meet this standard. Bed and room numbers are location details rather than identifiers, and diagnosis, clinician, test name and collection time do not identify the patient. The laboratory should have a written policy for positive identification and specimen integrity from collection through reporting.",
+      "sourceUrls": [
+        "https://www.ecfr.gov/current/title-42/section-493.1232",
+        "https://www.shotuk.org/chapter-16a-near-miss-wrong-blood-in-tube-wbit-2025/"
+      ],
+      "docIds": [
+        "phleb-patient-identification"
+      ],
+      "tags": [
+        "patient-identification",
+        "two-identifiers",
+        "recall",
+        "safety"
+      ],
+      "verified": true,
+      "verificationNote": "Two-identifier requirement checked against 42 CFR 493.1232 and SHOT WBIT data; aligns with phleb-patient-identification."
+    },
+    {
+      "id": "q-phleb-002",
+      "discipline": "Phlebotomy & Specimen Handling",
+      "type": "mcq",
+      "difficulty": "foundational",
+      "question": "When blood cultures and other blood tubes are ordered, which should be collected first?",
+      "options": [
+        "Blood culture bottles",
+        "Sodium citrate coagulation tube",
+        "EDTA tube",
+        "Sodium fluoride/potassium oxalate tube"
+      ],
+      "answerIndex": 0,
+      "explanation": "The CLSI order of draw places blood culture tubes or bottles first, followed by sodium citrate, serum, heparin, EDTA and finally the glycolytic inhibitor tube. Blood cultures come first to avoid contamination from other additives and to protect the culture from traces of anticoagulant. Citrate must precede serum, heparin and EDTA to protect coagulation results, and the glycolytic inhibitor is last. The same sequence applies when blood is collected by syringe or through a tube holder.",
+      "sourceUrls": [
+        "https://clsi.org/resources/insights-blog/order-of-blood-draw-tubes-and-additives/",
+        "https://www.who.int/publications/i/item/9789241599221"
+      ],
+      "docIds": [
+        "phleb-order-of-draw"
+      ],
+      "tags": [
+        "order-of-draw",
+        "blood-culture",
+        "recall",
+        "specimen-collection"
+      ],
+      "verified": true,
+      "verificationNote": "Venous order of draw checked against CLSI order-of-draw guidance and WHO phlebotomy guidelines; aligns with phleb-order-of-draw."
+    },
+    {
+      "id": "q-phleb-003",
+      "discipline": "Phlebotomy & Specimen Handling",
+      "type": "mcq",
+      "difficulty": "foundational",
+      "question": "What is the standard blood-to-anticoagulant ratio for a sodium citrate coagulation tube?",
+      "options": [
+        "4:1",
+        "9:1",
+        "1:1",
+        "9:2"
+      ],
+      "answerIndex": 1,
+      "explanation": "Sodium citrate tubes are designed for a blood-to-anticoagulant ratio of about 9:1, using 3.2% sodium citrate, and must be filled to the marked volume. Underfilling leaves excess citrate, which binds calcium and falsely prolongs clotting times; overfilling can also alter the ratio. The other ratios would produce substantially different citrate concentrations and are not the standard for coagulation testing.",
+      "sourceUrls": [
+        "https://clsi.org/resources/insights-blog/order-of-blood-draw-tubes-and-additives/",
+        "https://www.who.int/publications/i/item/9789241599221"
+      ],
+      "docIds": [
+        "phleb-order-of-draw",
+        "hem-coagulation-pt-aptt"
+      ],
+      "tags": [
+        "citrate",
+        "coagulation",
+        "fill-volume",
+        "recall"
+      ],
+      "verified": true,
+      "verificationNote": "9:1 citrate ratio and fill-volume effect checked against CLSI order-of-draw guidance and WHO phlebotomy guidelines; aligns with phleb-order-of-draw and hem-coagulation-pt-aptt."
+    },
+    {
+      "id": "q-phleb-004",
+      "discipline": "Phlebotomy & Specimen Handling",
+      "type": "mcq",
+      "difficulty": "foundational",
+      "question": "Which additive is present in a lavender-top tube and acts by chelating calcium?",
+      "options": [
+        "Sodium citrate",
+        "Lithium heparin",
+        "EDTA",
+        "Sodium fluoride with potassium oxalate"
+      ],
+      "answerIndex": 2,
+      "explanation": "EDTA is the anticoagulant in lavender-top tubes and acts by chelating calcium; it is used mainly for hematology, blood films and some molecular tests. Sodium citrate also binds calcium but is used in light-blue coagulation tubes, lithium heparin acts through antithrombin, and sodium fluoride with potassium oxalate inhibits glycolysis for glucose and lactate testing. Closure colors vary between manufacturers, so the label and local tube guide should always be checked.",
+      "sourceUrls": [
+        "https://clsi.org/resources/insights-blog/order-of-blood-draw-tubes-and-additives/",
+        "https://www.who.int/publications/i/item/9241545305"
+      ],
+      "docIds": [
+        "phleb-anticoagulants-capillary",
+        "phleb-order-of-draw"
+      ],
+      "tags": [
+        "edta",
+        "additives",
+        "anticoagulants",
+        "recall"
+      ],
+      "verified": true,
+      "verificationNote": "Additive roles checked against CLSI order-of-draw guidance and WHO Manual of Basic Techniques; aligns with phleb-anticoagulants-capillary and phleb-order-of-draw."
+    },
+    {
+      "id": "q-phleb-005",
+      "discipline": "Phlebotomy & Specimen Handling",
+      "type": "mcq",
+      "difficulty": "foundational",
+      "question": "Which site is most appropriate for a capillary fingerstick in an adult?",
+      "options": [
+        "The center of the fingertip pad",
+        "The tip of the nail bed",
+        "The palmar crease",
+        "The side of the fingertip"
+      ],
+      "answerIndex": 3,
+      "explanation": "Capillary fingerstick is performed on the palmar surface of the distal phalanx toward the side of the fingertip, where blood flow is good and the puncture is less painful. The center of the fingertip pad, the nail bed and the palmar crease are not appropriate sites. The site should be warm, clean and dry, the first drop wiped away according to WHO guidance, and excessive squeezing avoided because it dilutes the sample with tissue fluid and can cause hemolysis.",
+      "sourceUrls": [
+        "https://www.who.int/publications/i/item/9789241599221",
+        "https://clsi.org/shop/standards/gp42/"
+      ],
+      "docIds": [
+        "phleb-anticoagulants-capillary"
+      ],
+      "tags": [
+        "capillary-sampling",
+        "fingerstick",
+        "site-selection",
+        "recall"
+      ],
+      "verified": true,
+      "verificationNote": "Capillary site selection, first-drop handling and avoidance of squeezing checked against WHO phlebotomy guidelines and CLSI GP42; aligns with phleb-anticoagulants-capillary."
+    },
+    {
+      "id": "q-phleb-006",
+      "discipline": "Phlebotomy & Specimen Handling",
+      "type": "mcq",
+      "difficulty": "foundational",
+      "question": "A patient is drowsy and the wristband is missing; the request form is available. What is the most appropriate action?",
+      "options": [
+        "Collect the blood and label the tubes from the request form",
+        "Do not collect until identity is confirmed with the record, wristband or responsible clinician, and document the discrepancy",
+        "Use the bed number as the second identifier",
+        "Ask another patient in the bay to confirm the name"
+      ],
+      "answerIndex": 1,
+      "explanation": "A drowsy patient and a missing wristband mean identity cannot be actively confirmed. The phlebotomist should not collect or label tubes from the request form alone; they should check the medical record, obtain or replace the wristband and involve the responsible nurse or clinician, documenting the discrepancy. A bed number is not an identifier, and another patient is not a reliable source of identification. Collecting first and resolving identity later is the pattern that produces wrong-blood-in-tube events.",
+      "sourceUrls": [
+        "https://www.ecfr.gov/current/title-42/section-493.1232",
+        "https://www.who.int/publications/i/item/9789241599221"
+      ],
+      "docIds": [
+        "phleb-patient-identification"
+      ],
+      "tags": [
+        "patient-identification",
+        "wrong-blood-in-tube",
+        "escalation",
+        "safety"
+      ],
+      "verified": true,
+      "verificationNote": "Identification and specimen-integrity requirements checked against 42 CFR 493.1232 and WHO phlebotomy guidelines; aligns with phleb-patient-identification; synthetic scenario."
+    },
+    {
+      "id": "q-phleb-007",
+      "discipline": "Phlebotomy & Specimen Handling",
+      "type": "mcq",
+      "difficulty": "intermediate",
+      "question": "A phlebotomist is asked to collect blood from an inpatient. The request form says Robert J. Smith, date of birth 14 March 1952. The wristband says Robert J. Smith, date of birth 14 March 1953. The patient is drowsy and says his name is Robert Smith. What should the phlebotomist do?",
+      "options": [
+        "Stop and resolve the discrepancy with the medical record and responsible clinician before collecting",
+        "Collect the blood and label the tubes at the bedside using the request form",
+        "Use the bed number to confirm identity because the name matches",
+        "Ask the patient to sign the request form and proceed"
+      ],
+      "answerIndex": 0,
+      "explanation": "The date of birth does not match, so the two identifiers do not agree and identity is not confirmed. Agreeing to a name is not sufficient when the second identifier differs, especially in a drowsy patient. The phlebotomist should stop, check the record and wristband again, and clarify with the responsible clinician; if the discrepancy cannot be resolved, the collection should wait. Proceeding on the request form, the bed number or a signature would risk misattributing the results to the wrong patient.",
+      "sourceUrls": [
+        "https://www.shotuk.org/chapter-16a-near-miss-wrong-blood-in-tube-wbit-2025/",
+        "https://www.ecfr.gov/current/title-42/section-493.1232"
+      ],
+      "docIds": [
+        "phleb-patient-identification"
+      ],
+      "tags": [
+        "patient-identification",
+        "wrong-blood-in-tube",
+        "safety",
+        "synthetic-case"
+      ],
+      "verified": true,
+      "verificationNote": "WBIT causes and two-identifier verification checked against SHOT WBIT data and 42 CFR 493.1232; aligns with phleb-patient-identification; synthetic vignette."
+    },
+    {
+      "id": "q-phleb-008",
+      "discipline": "Phlebotomy & Specimen Handling",
+      "type": "mcq",
+      "difficulty": "intermediate",
+      "question": "Why should a plastic serum tube containing a clot activator not be drawn before a sodium citrate coagulation tube?",
+      "options": [
+        "It will dilute the citrate sample with serum",
+        "It will chelate calcium in the citrate tube",
+        "Clot activator may carry over and interfere with coagulation testing",
+        "It will cause hemolysis and lower potassium"
+      ],
+      "answerIndex": 2,
+      "explanation": "CLSI guidance notes that plastic serum tubes containing a clot activator may interfere with coagulation testing if drawn before the citrate tube, so only blood culture tubes, glass nonadditive serum tubes or plastic serum tubes without a clot activator may be collected before the coagulation tube. The concern is additive carryover and interference, not dilution of the citrate sample, calcium chelation or hemolysis. In the standard venous sequence, citrate is drawn before serum tubes.",
+      "sourceUrls": [
+        "https://clsi.org/resources/insights-blog/order-of-blood-draw-tubes-and-additives/"
+      ],
+      "docIds": [
+        "phleb-order-of-draw"
+      ],
+      "tags": [
+        "order-of-draw",
+        "clot-activator",
+        "coagulation",
+        "error-sources"
+      ],
+      "verified": true,
+      "verificationNote": "Clot-activator carryover exception checked directly against CLSI order-of-draw guidance; aligns with phleb-order-of-draw."
+    },
+    {
+      "id": "q-phleb-009",
+      "discipline": "Phlebotomy & Specimen Handling",
+      "type": "mcq",
+      "difficulty": "intermediate",
+      "question": "A sodium citrate tube is filled to only about half of the marked volume. Which effect is most likely?",
+      "options": [
+        "Falsely prolonged PT and aPTT",
+        "Falsely shortened PT and aPTT",
+        "No effect because the tube still contains anticoagulant",
+        "Falsely low potassium"
+      ],
+      "answerIndex": 0,
+      "explanation": "Underfilling leaves excess citrate relative to plasma, so more calcium is bound and clotting times are falsely prolonged. The tube must be filled to the marked volume, and a short sample should be recollected rather than reported. A falsely shortened result, no effect or a falsely low potassium do not follow from excess citrate; potassium is not the analyte affected by the citrate ratio.",
+      "sourceUrls": [
+        "https://clsi.org/resources/insights-blog/order-of-blood-draw-tubes-and-additives/",
+        "https://www.who.int/publications/i/item/9789241599221"
+      ],
+      "docIds": [
+        "phleb-order-of-draw",
+        "hem-coagulation-pt-aptt"
+      ],
+      "tags": [
+        "citrate",
+        "fill-volume",
+        "preanalytical",
+        "error-sources",
+        "troubleshooting"
+      ],
+      "verified": true,
+      "verificationNote": "Citrate underfill effect checked against CLSI order-of-draw guidance and WHO phlebotomy guidelines; aligns with phleb-order-of-draw and hem-coagulation-pt-aptt."
+    },
+    {
+      "id": "q-phleb-010",
+      "discipline": "Phlebotomy & Specimen Handling",
+      "type": "mcq",
+      "difficulty": "intermediate",
+      "question": "A chemistry panel from a 66-year-old adult (synthetic case) shows potassium 6.5 mmol/L, calcium 1.9 mmol/L and magnesium 0.4 mmol/L; renal function is normal and there is no hemolysis. The lavender-top EDTA tube was drawn before the gold-top serum tube. What is the most likely explanation?",
+      "options": [
+        "True hyperkalemia from renal failure",
+        "In vitro hemolysis",
+        "Citrate contamination from a coagulation tube",
+        "EDTA contamination from the earlier tube"
+      ],
+      "answerIndex": 3,
+      "explanation": "The combination of high potassium with low calcium and magnesium in a patient with normal renal function and no hemolysis points to EDTA contamination. EDTA chelates calcium and magnesium and carries potassium, and the tube was drawn in the wrong order. Citrate can lower calcium but does not add potassium in this pattern, hemolysis was not present and renal failure is not supported. The sample should be recollected in the correct order.",
+      "sourceUrls": [
+        "https://clsi.org/resources/insights-blog/order-of-blood-draw-tubes-and-additives/",
+        "https://www.who.int/publications/i/item/9241545305"
+      ],
+      "docIds": [
+        "phleb-order-of-draw",
+        "chem-electrolytes-acid-base"
+      ],
+      "tags": [
+        "edta",
+        "contamination",
+        "order-of-draw",
+        "error-sources",
+        "synthetic-case"
+      ],
+      "verified": true,
+      "verificationNote": "EDTA carryover pattern checked against CLSI order-of-draw guidance, WHO Manual of Basic Techniques and the electrolyte interference principles in chem-electrolytes-acid-base; synthetic vignette."
+    },
+    {
+      "id": "q-phleb-011",
+      "discipline": "Phlebotomy & Specimen Handling",
+      "type": "mcq",
+      "difficulty": "intermediate",
+      "question": "An 81-year-old frail adult (synthetic case) who is dehydrated needs blood tests. Two antecubital attempts have failed and a small hematoma has formed. The patient asks whether you can try again. What is the most appropriate action?",
+      "options": [
+        "Attempt a third antecubital puncture immediately to avoid delay",
+        "Stop, apply pressure to the hematoma, reassess and escalate to a senior phlebotomist or vascular access team",
+        "Switch to an arterial puncture to obtain blood",
+        "Apply a tighter tourniquet and probe with the needle"
+      ],
+      "answerIndex": 1,
+      "explanation": "After two failed attempts and a hematoma in a frail, dehydrated older adult, the priority is to stop, apply pressure, reassess and escalate rather than continue trauma. A senior phlebotomist or vascular access team may consider warming, positioning, an alternative site such as the forearm, or ultrasound guidance. Arterial puncture is not a routine alternative, and a tighter tourniquet with probing increases pain, hematoma and nerve-injury risk. The urgency of the request should be discussed with the clinical team.",
+      "sourceUrls": [
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC13027773/",
+        "https://www.who.int/publications/i/item/9789241599221"
+      ],
+      "docIds": [
+        "phleb-venipuncture-technique"
+      ],
+      "tags": [
+        "difficult-venous-access",
+        "hematoma",
+        "escalation",
+        "safety",
+        "synthetic-case"
+      ],
+      "verified": true,
+      "verificationNote": "Difficult-access strategies and escalation checked against the PMC difficult venous access meta-analysis and WHO phlebotomy guidelines; aligns with phleb-venipuncture-technique; synthetic vignette."
+    },
+    {
+      "id": "q-phleb-012",
+      "discipline": "Phlebotomy & Specimen Handling",
+      "type": "mcq",
+      "difficulty": "intermediate",
+      "question": "During venipuncture, a patient reports sharp, electric pain shooting down the forearm. What should the phlebotomist do?",
+      "options": [
+        "Advance the needle slightly to see whether the pain resolves",
+        "Withdraw the needle and immediately attempt the same site again",
+        "Withdraw the needle, release the tourniquet, assess the patient and escalate/document the event",
+        "Continue the draw quickly and tell the patient it is normal"
+      ],
+      "answerIndex": 2,
+      "explanation": "Sharp, electric pain radiating down the arm may indicate nerve irritation. The phlebotomist should stop, withdraw the needle, release the tourniquet, assess the patient and escalate and document the event according to policy. Advancing or probing the needle, immediately reattempting the same site or continuing the draw risks further nerve injury. The patient should be advised how to seek follow-up if symptoms persist.",
+      "sourceUrls": [
+        "https://www.who.int/publications/i/item/9789241599221",
+        "https://www.osha.gov/bloodborne-pathogens"
+      ],
+      "docIds": [
+        "phleb-venipuncture-technique"
+      ],
+      "tags": [
+        "nerve-injury",
+        "complication",
+        "escalation",
+        "safety",
+        "synthetic-case"
+      ],
+      "verified": true,
+      "verificationNote": "Complication recognition and immediate response checked against WHO phlebotomy guidelines and OSHA bloodborne pathogens guidance; aligns with phleb-venipuncture-technique; synthetic scenario."
+    },
+    {
+      "id": "q-phleb-013",
+      "discipline": "Phlebotomy & Specimen Handling",
+      "type": "mcq",
+      "difficulty": "advanced",
+      "question": "A heparinized blood gas syringe arrives 45 minutes after collection at room temperature; the sample contains visible air bubbles. What is the most appropriate laboratory response?",
+      "options": [
+        "Recognize that delay and air bubbles can alter pH, pCO2 and pO2, and evaluate the sample against acceptance criteria before reporting",
+        "Report the result unchanged because the syringe is heparinized",
+        "Refrigerate the sample for 1 hour, then analyze it",
+        "Remove the bubbles and report the result as verified without comment"
+      ],
+      "answerIndex": 0,
+      "explanation": "Delay before analysis and air bubbles can change pH, carbon dioxide and oxygen measurements, so the sample should be assessed against the laboratory's acceptance criteria and the result reported only with appropriate caveats or after recollection. Heparinization does not prevent these changes; refrigeration does not restore an already delayed sample; removing bubbles does not correct the effects of delay. The laboratory should follow its blood gas rejection and comment policy.",
+      "sourceUrls": [
+        "https://medlineplus.gov/lab-tests/arterial-blood-gas-abg-test/",
+        "https://www.who.int/publications/i/item/9789241599221"
+      ],
+      "docIds": [
+        "phleb-preanalytical-errors"
+      ],
+      "tags": [
+        "blood-gas",
+        "preanalytical",
+        "delayed-analysis",
+        "troubleshooting",
+        "synthetic-case"
+      ],
+      "verified": true,
+      "verificationNote": "Blood gas sample handling and acceptance principles checked against MedlinePlus ABG and WHO phlebotomy guidance; aligns with phleb-preanalytical-errors; synthetic scenario."
+    },
+    {
+      "id": "q-phleb-014",
+      "discipline": "Phlebotomy & Specimen Handling",
+      "type": "mcq",
+      "difficulty": "intermediate",
+      "question": "A capillary EDTA microtainer from a 3-year-old (synthetic case) is half-filled and a clot is visible. What is the best action?",
+      "options": [
+        "Centrifuge the tube and analyze the supernatant",
+        "Report the results with a comment that the sample was short and clotted",
+        "Reject the sample and recollect with a new lancet and an adequately filled microtainer",
+        "Add saline to bring the tube to the fill line and mix"
+      ],
+      "answerIndex": 2,
+      "explanation": "A clotted, underfilled EDTA microtainer is not acceptable for a full blood count because the clot and inadequate anticoagulant volume can invalidate the count and morphology. The sample should be rejected with the reason documented and recollected with a new lancet, adequate blood flow and gentle mixing. Centrifuging, diluting with saline or reporting a compromised result risks misleading clinical decisions. The child's comfort and the number of attempts should guide the collection, with escalation if access is difficult.",
+      "sourceUrls": [
+        "https://www.who.int/publications/i/item/9789241599221",
+        "https://clsi.org/shop/standards/gp42/"
+      ],
+      "docIds": [
+        "phleb-anticoagulants-capillary",
+        "phleb-preanalytical-errors"
+      ],
+      "tags": [
+        "capillary-sampling",
+        "microtainer",
+        "clot",
+        "troubleshooting",
+        "synthetic-case"
+      ],
+      "verified": true,
+      "verificationNote": "Capillary fill, mixing and rejection principles checked against WHO phlebotomy guidelines and CLSI GP42; aligns with phleb-anticoagulants-capillary and phleb-preanalytical-errors; synthetic vignette."
+    },
+    {
+      "id": "q-phleb-015",
+      "discipline": "Phlebotomy & Specimen Handling",
+      "type": "mcq",
+      "difficulty": "intermediate",
+      "question": "A glucose sample collected in a tube without a glycolytic inhibitor is left at room temperature for 3 hours before separation. How is the glucose result most likely affected?",
+      "options": [
+        "Falsely increased because hemolysis releases glucose",
+        "Unchanged because glucose is stable in whole blood at room temperature",
+        "Falsely increased because cells consume water",
+        "Falsely decreased because cells continue to metabolize glucose"
+      ],
+      "answerIndex": 3,
+      "explanation": "Red cells and other cells continue to metabolize glucose in unseparated whole blood, so the measured concentration falls over time at room temperature. Prompt separation of plasma or collection in a sodium fluoride/potassium oxalate tube inhibits glycolysis. Hemolysis does not release glucose in a way that raises the result, glucose is not stable in whole blood at room temperature, and cells consuming water does not explain the change.",
+      "sourceUrls": [
+        "https://www.who.int/publications/i/item/9789241599221",
+        "https://www.who.int/publications/i/item/9241545305"
+      ],
+      "docIds": [
+        "phleb-anticoagulants-capillary",
+        "phleb-preanalytical-errors"
+      ],
+      "tags": [
+        "glucose",
+        "glycolysis",
+        "preanalytical",
+        "error-sources",
+        "synthetic-case"
+      ],
+      "verified": true,
+      "verificationNote": "Glycolysis and glycolytic-inhibitor principles checked against WHO phlebotomy guidelines and WHO Manual of Basic Techniques; aligns with phleb-anticoagulants-capillary and phleb-preanalytical-errors; synthetic scenario."
+    },
+    {
+      "id": "q-phleb-016",
+      "discipline": "Phlebotomy & Specimen Handling",
+      "type": "mcq",
+      "difficulty": "intermediate",
+      "question": "An adult peripheral blood culture set contains 6 mL total (3 mL in each bottle). What is the most appropriate interpretation and action?",
+      "options": [
+        "The volume is sufficient because two bottles were inoculated",
+        "The set is underfilled relative to the 20 to 30 mL adult target; collect additional sets and document the volumes",
+        "The culture should be rejected automatically because it is underfilled",
+        "Add sterile saline to each bottle to reach 10 mL"
+      ],
+      "answerIndex": 1,
+      "explanation": "CDC guidance describes an adult blood culture set as 20 to 30 mL, with a typical target of 10 mL per bottle and at least two sets collected within 24 hours. A 6 mL set is underfilled, which reduces sensitivity; additional peripheral sets should be collected when possible and the volumes and sites documented. Two bottles do not make the volume sufficient, the decision to reject or accept should follow local policy rather than being automatic, and adding saline is not an acceptable way to make up volume.",
+      "sourceUrls": [
+        "https://www.cdc.gov/lab-quality/php/preventing-adult-blood-culture-contamination/collect.html"
+      ],
+      "docIds": [
+        "phleb-blood-culture-special"
+      ],
+      "tags": [
+        "blood-culture",
+        "volume",
+        "underfill",
+        "troubleshooting",
+        "synthetic-case"
+      ],
+      "verified": true,
+      "verificationNote": "Adult blood culture volume targets and documentation checked against CDC collection guidance; aligns with phleb-blood-culture-special; synthetic scenario."
+    },
+    {
+      "id": "q-phleb-017",
+      "discipline": "Phlebotomy & Specimen Handling",
+      "type": "mcq",
+      "difficulty": "intermediate",
+      "question": "An adult with two blood culture sets collected within 24 hours has coagulase-negative staphylococcus growing in one set only; the other set is negative. What is the best interpretation?",
+      "options": [
+        "True bacteremia is confirmed and the patient needs immediate antibiotics",
+        "The result is definitely a laboratory error",
+        "This is a probable skin contaminant; report with a comment that clinical correlation is required",
+        "The culture should be ignored because coagulase-negative staphylococcus is never a pathogen"
+      ],
+      "answerIndex": 2,
+      "explanation": "A skin commensal such as coagulase-negative staphylococcus growing in only one of two or more sets collected within 24 hours is a probable contaminant, and CDC recommends a comment explaining that clinical correlation is required. It is not definite laboratory error, and coagulase-negative staphylococcus can be a true pathogen in settings such as intravascular catheters or prosthetic material, so it should not be dismissed outright. Antibiotic decisions belong to the clinical team, not the laboratory report.",
+      "sourceUrls": [
+        "https://www.cdc.gov/lab-quality/php/prevent-adult-blood-culture-contamination/primary-measure.html",
+        "https://www.cdc.gov/lab-quality/php/preventing-adult-blood-culture-contamination/collect.html"
+      ],
+      "docIds": [
+        "phleb-blood-culture-special"
+      ],
+      "tags": [
+        "blood-culture",
+        "contamination",
+        "interpretation",
+        "synthetic-case"
+      ],
+      "verified": true,
+      "verificationNote": "Probable-contaminant definition and reporting comment checked against CDC primary measure and collection guidance; aligns with phleb-blood-culture-special; synthetic vignette."
+    },
+    {
+      "id": "q-phleb-018",
+      "discipline": "Phlebotomy & Specimen Handling",
+      "type": "mcq",
+      "difficulty": "advanced",
+      "question": "A 79-year-old adult (synthetic case) with suspected sepsis has blood cultures ordered. One set is drawn from a peripherally inserted central catheter (10 mL in each bottle) and one from a peripheral vein (6 mL aerobic and 4 mL anaerobic). What is the most appropriate next step?",
+      "options": [
+        "Accept both sets as equivalent because both contain two bottles",
+        "Obtain additional peripheral sets, document the volumes and sites, and interpret line-drawn cultures cautiously",
+        "Discard the peripheral set because the line set has more blood",
+        "Wait 24 hours and collect another line set only"
+      ],
+      "answerIndex": 1,
+      "explanation": "The peripheral set is underfilled relative to the 20 to 30 mL adult target, and line draws are more prone to contamination and may not reflect bloodstream infection as reliably as peripheral blood. Additional peripheral sets should be obtained when possible, ideally before antibiotics, and the volumes and sites documented so the laboratory can interpret the results in context. The sets are not equivalent, the peripheral set should not be discarded, and collecting only a line set after 24 hours would delay diagnosis and compound the problem.",
+      "sourceUrls": [
+        "https://www.cdc.gov/lab-quality/php/preventing-adult-blood-culture-contamination/collect.html",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC13027773/"
+      ],
+      "docIds": [
+        "phleb-blood-culture-special",
+        "phleb-venipuncture-technique"
+      ],
+      "tags": [
+        "blood-culture",
+        "line-draw",
+        "volume",
+        "escalation",
+        "safety",
+        "synthetic-case"
+      ],
+      "verified": true,
+      "verificationNote": "Peripheral versus line collection, volume targets and difficult-access escalation checked against CDC collection guidance and the PMC difficult venous access meta-analysis; aligns with phleb-blood-culture-special; synthetic vignette."
+    },
+    {
+      "id": "q-phleb-019",
+      "discipline": "Phlebotomy & Specimen Handling",
+      "type": "mcq",
+      "difficulty": "advanced",
+      "question": "A 52-year-old adult (synthetic case) has potassium 6.8 mmol/L, hemolysis index 3+, LDH 520 U/L and AST 90 U/L. Renal function is normal; the sample was drawn with a 25-gauge needle after a prolonged tourniquet and arrived 2 hours after collection. What is the most appropriate action?",
+      "options": [
+        "Report the potassium as a confirmed critical value without further review",
+        "Reject the whole sample and cancel all tests without contacting anyone",
+        "Repeat the potassium on the same tube and release if it is unchanged",
+        "Regard the results as possibly affected by in vitro hemolysis, communicate the concern, and repeat potassium on a properly collected fresh sample"
+      ],
+      "answerIndex": 3,
+      "explanation": "The high hemolysis index, raised LDH and AST, small needle, prolonged tourniquet and delayed receipt together suggest in vitro hemolysis as a cause of spurious hyperkalemia. The laboratory should communicate the concern to the clinical team, verify the potassium on a properly collected fresh sample and apply the critical-result process if it is confirmed. Releasing the first result as confirmed, silently cancelling all tests or repeating the same hemolyzed tube are not acceptable; repeating the same tube does not remove interference.",
+      "sourceUrls": [
+        "https://www.ouh.nhs.uk/immunology",
+        "https://pubmed.ncbi.nlm.nih.gov/42982763/"
+      ],
+      "docIds": [
+        "phleb-preanalytical-errors",
+        "chem-preanalytical-analytical-qc"
+      ],
+      "tags": [
+        "hemolysis",
+        "potassium",
+        "preanalytical",
+        "troubleshooting",
+        "safety",
+        "synthetic-case"
+      ],
+      "verified": true,
+      "verificationNote": "Hemolysis interference, sample acceptance and preanalytical interventions checked against OUH criteria and the PubMed hemolysis meta-analysis; aligns with phleb-preanalytical-errors and chem-preanalytical-analytical-qc; synthetic vignette."
+    },
+    {
+      "id": "q-phleb-020",
+      "discipline": "Phlebotomy & Specimen Handling",
+      "type": "mcq",
+      "difficulty": "advanced",
+      "question": "A microbiology laboratory reviews 500 eligible adult blood culture sets collected in a month; 15 sets grow a skin commensal in only one of two sets collected within 24 hours. What is the approximate blood culture contamination rate and the most appropriate response?",
+      "options": [
+        "3%; review collection practice, skin antisepsis, volume and line draws, and feed back to collectors",
+        "3%; this confirms a 3% true bacteremia rate",
+        "0.3%; no action is needed",
+        "30%; immediately stop collecting blood cultures"
+      ],
+      "answerIndex": 0,
+      "explanation": "The contamination rate is the number of eligible sets with a skin commensal in only one of multiple sets divided by all eligible sets, multiplied by 100: 15/500 x 100 = 3%. This is a quality measure of probable contamination, not a true bacteremia rate; 0.3% and 30% are arithmetic errors. CDC encourages at least monthly review, with attention to skin antisepsis, adequate volume, peripheral rather than line draws and feedback to collectors. The rate should prompt quality improvement, not stopping blood cultures.",
+      "sourceUrls": [
+        "https://www.cdc.gov/lab-quality/php/prevent-adult-blood-culture-contamination/primary-measure.html",
+        "https://www.cdc.gov/lab-quality/php/preventing-adult-blood-culture-contamination/collect.html"
+      ],
+      "docIds": [
+        "phleb-blood-culture-special"
+      ],
+      "tags": [
+        "blood-culture",
+        "contamination-rate",
+        "calculation",
+        "qa",
+        "interpretation"
+      ],
+      "verified": true,
+      "verificationNote": "Contamination rate calculation independently verified (15/500 = 3%) and checked against CDC primary measure and collection guidance; aligns with phleb-blood-culture-special."
+    }
+  ]
+}

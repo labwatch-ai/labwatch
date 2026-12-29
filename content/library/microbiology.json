@@ -1,0 +1,666 @@
+{
+  "discipline": "Microbiology & Parasitology",
+  "documents": [
+    {
+      "id": "micro-specimen-collection-culture-basics",
+      "title": "Specimen Collection, Transport, and Culture Basics",
+      "subtitle": "The preanalytical chain that decides what a culture can prove",
+      "level": "beginner",
+      "summary": "Culture results are only as trustworthy as the specimen and the journey it takes to the plate. This document covers site selection, timing, containers and transport media, labeling, rejection criteria, and the first steps of culture set-up, emphasising how preanalytical choices shape what the laboratory can honestly report. Local procedures and manufacturer instructions remain authoritative.",
+      "sections": [
+        {
+          "heading": "The specimen is the test",
+          "body": "For culture, the specimen is the analytical sample and the preanalytical step is inseparable from the result. A sample taken from a site where organisms are normal flora, collected with a swab that reaches only surface material, or obtained after antimicrobial exposure may grow something, but that growth may not answer the clinical question. Collect from the site most likely to represent the infection, use the method the laboratory specifies for that site, and record the source, method, time, and collector. When a specimen cannot represent the site, the laboratory should say so rather than let a report imply more certainty than the sample supports."
+        },
+        {
+          "heading": "Matching container and transport to the organism",
+          "body": "Different organism groups survive under different conditions, so transport is organism-directed rather than one-size-fits-all. Sterile fluids and tissues generally go in sterile, leak-proof containers; swabs suit mucosal or cutaneous sites but are poor substitutes for aspirate or tissue when deep infection is suspected. Some specimens need transport media to maintain viability and limit overgrowth, while others must not be refrigerated because cold-sensitive organisms may die. Anaerobic specimens require exclusion of air and are best collected as aspirated fluid or tissue. Blood cultures use specialized bottles containing anticoagulant and media. Follow the local collection manual and manufacturer instructions for every container."
+        },
+        {
+          "heading": "What the laboratory checks on receipt",
+          "body": "Receipt is a triage point, not a rubber stamp. The laboratory verifies at least two patient identifiers, the source, collection time, container type, volume, appearance, and transport conditions, and checks for leakage, contamination risk, delay, and label-to-order agreement. Specimens that fail local acceptance criteria should be rejected promptly, with the reason documented and the collector notified so a replacement can be obtained without guessing. Rejection is a safety action: a result from an unacceptable specimen can mislead as easily as no result at all. For sterile-site specimens, discuss borderline issues rather than reject silently."
+        },
+        {
+          "heading": "Culture set-up and the first read",
+          "body": "Primary culture aims to recover viable organisms while suppressing irrelevant flora enough to reveal pathogens. Media are chosen for the site and the organisms sought: non-selective media support most bacteria, while selective and differential media separate groups and highlight suspect colonies. Incubation temperature, atmosphere, and duration follow the local procedure; carbon dioxide is common for respiratory and sterile-site specimens, while anaerobic media need an oxygen-free atmosphere. The first read compares colony morphology with the direct smear and plate type. Mixed growth of flora from a non-sterile site is expected; the skill is deciding which growth, if any, is clinically meaningful."
+        },
+        {
+          "heading": "Reporting, feedback, and quality",
+          "body": "A culture report should distinguish preliminary from final results and connect the organism to the specimen and method. Critical or unexpected findings, such as growth from a normally sterile site or a resistant phenotype, need prompt, documented communication. Specimen-quality comments belong in the report when they affect interpretation. Laboratories should also monitor rejection rates and reasons, turnaround times, and collector feedback; sustained preanalytical problems are system problems rather than individual failings. This feedback loop, more than any single plate, determines whether the microbiology service is trusted."
+        }
+      ],
+      "key_points": [
+        "Specimen quality sets the ceiling on culture accuracy; a perfect plate cannot repair a poor sample.",
+        "Collect before antimicrobials when safe, and document site, method, time, and collector.",
+        "Match container, transport medium, and temperature to the organism group and local collection manual.",
+        "Rejection must be timely, documented, and communicated so a replacement can be collected.",
+        "Direct smear, culture, and clinical context belong together; do not let one stand for the whole."
+      ],
+      "red_flags": [
+        "A sterile-site specimen (blood, cerebrospinal fluid, tissue) arrives with missing identifiers, unclear source, or transport conditions that compromise viability",
+        "A critical culture finding has no documented callback or escalation"
+      ],
+      "troubleshooting": [
+        {
+          "problem": "A specimen arrives without a usable collection time or an ambiguous source",
+          "checks": [
+            "Compare the label with the order and the collection log",
+            "Contact the collector to reconcile the source and time without guessing",
+            "Apply local acceptance criteria and document any limitation on interpretation"
+          ],
+          "escalate_if": "The specimen is from a sterile site or a critically ill patient, the source cannot be reconciled, or the ambiguity could change how a positive result is interpreted."
+        },
+        {
+          "problem": "A culture grows a mixture of organisms that does not fit the specimen site",
+          "checks": [
+            "Review the collection method and site to judge whether surface flora was sampled",
+            "Check transport time and temperature and compare with the direct smear",
+            "Request a fresh specimen if the result could change care"
+          ],
+          "escalate_if": "A sterile-site specimen grows several organisms, a rare pathogen may be overgrown, or the patient is immunocompromised."
+        }
+      ],
+      "common_errors": [
+        "Accepting a superficial swab when tissue or aspirate was needed for a deep-site or anaerobic culture",
+        "Refrigerating cold-sensitive specimens or delaying transport until viability is lost",
+        "Rejecting a specimen without notifying the collector or documenting the reason",
+        "Reporting a culture without noting that the growth reflects normal flora or contamination"
+      ],
+      "teaching_case": {
+        "prompt": "Synthetic teaching case: A sputum sample collected after three days of antimicrobial therapy arrives at the laboratory six hours after collection at room temperature. The Gram stain shows many squamous epithelial cells, a few neutrophils, and mixed morphotypes. What should the laboratory do?",
+        "analysis": "The film suggests oropharyngeal contamination rather than a representative lower-respiratory specimen, and the delay plus recent antimicrobial exposure further reduce the chance that culture will answer the clinical question. The laboratory should apply its sputum acceptance criteria, document the findings, and contact the collector to request a properly collected specimen, while noting the prior therapy. The smear can still be reported with an explicit quality caveat. The laboratory does not decide on treatment; it provides an honest assessment of specimen adequacy and what the result can support.",
+        "lessons": [
+          "Squamous epithelial cells on a sputum smear are a specimen-quality signal, not a result.",
+          "Recent antimicrobials and transport delay change how a negative culture should be interpreted.",
+          "Prompt, specific feedback to the collector is part of the diagnostic process."
+        ]
+      },
+      "citations": [
+        {
+          "title": "Toolkit of standard operating procedures for bacteriology, mycology and antimicrobial susceptibility testing",
+          "publisher": "World Health Organization",
+          "url": "https://iris.who.int/handle/10665/388085",
+          "accessed": "2026-12-28",
+          "supports": "Workflow from specimen collection and transport through culture, identification, susceptibility testing, quality control, and biosafety."
+        },
+        {
+          "title": "A Guide to Utilization of the Microbiology Laboratory for Diagnosis of Infectious Diseases: 2013 Recommendations by IDSA and ASM",
+          "publisher": "Infectious Diseases Society of America / American Society for Microbiology (PubMed record)",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/23845951/",
+          "accessed": "2026-12-28",
+          "supports": "Guidance on selecting and collecting appropriate specimens and matching laboratory testing to the suspected infectious syndrome."
+        },
+        {
+          "title": "UK Standards for Microbiology Investigations B 41: Investigation of urine",
+          "publisher": "UK Health Security Agency",
+          "url": "https://www.rcpath.org/static/de4a6639-b118-46ea-9d3b8a0be4014944/uk-smi-b-41i88-investigation-of-urine-december-2025pdf.pdf",
+          "accessed": "2026-12-28",
+          "supports": "Urine collection, transport, culture conditions, and reporting principles that illustrate specimen-quality requirements."
+        }
+      ],
+      "tags": [
+        "specimen collection",
+        "transport",
+        "culture",
+        "preanalytical",
+        "specimen rejection",
+        "microbiology"
+      ],
+      "version": "1.0.0",
+      "updated": "2026-12-28",
+      "review_status": "educator-review-required",
+      "disclaimer": "Educational training summary. Not a clinical protocol, accredited standard, or substitute for the local laboratory's validated procedures and qualified review."
+    },
+    {
+      "id": "micro-direct-microscopy-gram-stain",
+      "title": "Direct Microscopy and the Gram Stain",
+      "subtitle": "Reading the smear before the culture speaks",
+      "level": "beginner",
+      "summary": "Direct microscopy is the fastest reproducible information the microbiology laboratory produces, and the Gram stain is its workhorse. This document explains what the Gram stain can and cannot prove, how smear quality and decolorisation affect interpretation, and where blood, stool, and sterile-site microscopy fit alongside malaria and parasitology testing.",
+      "sections": [
+        {
+          "heading": "Why direct microscopy matters",
+          "body": "A direct smear can be prepared and read within minutes, long before a culture identifies anything. It gives early morphology, assesses specimen quality, and guides which media and tests to prioritize. It is a preliminary observation, not a species identification: organisms may be scanty, non-viable, or hidden by debris, and staining characteristics are not unique. A negative smear never excludes infection, and a positive smear must be interpreted with the site and host. Reporting should say what was seen and what it may represent, with the understanding that culture, molecular tests, and clinical context complete the picture."
+        },
+        {
+          "heading": "The Gram stain principle and technique",
+          "body": "The Gram stain separates bacteria by cell-wall structure. Crystal violet stains all cells, iodine mordants the dye, an alcohol-acetone decolorizer removes it from Gram-negative cells, and a counterstain such as safranin or carbol fuchsin colors what remains. Thick smears, uneven decolorization, old cultures, and excessive heat can distort results: over-decolorization makes Gram-positive organisms look negative, while under-decolorization does the reverse. Known control strains and consistent technique are part of the examination, not optional extras. Report the morphology and arrangement seen, for example Gram-positive cocci in clusters, rather than naming a species from the stain alone."
+        },
+        {
+          "heading": "Specimen quality and host cells",
+          "body": "The background of a smear often tells as much as the organisms. In sputum, many squamous epithelial cells suggest oropharyngeal contamination, whereas numerous neutrophils with few epithelial cells suggest a more representative sample. In urine, bacteria with white cells support infection, while bacteria without a host response may reflect contamination or asymptomatic colonization. Sterile-site specimens are different: any organism on a smear from cerebrospinal fluid, joint fluid, or normally sterile tissue carries high urgency and needs immediate communication. Blood smears for parasites, and stool smears for ova and parasites, use their own staining and concentration methods and should be evaluated in that dedicated pathway."
+        },
+        {
+          "heading": "Beyond Gram: AFB, KOH, and parasite smears",
+          "body": "Acid-fast staining highlights mycobacteria that resist decolorization, but smear sensitivity is limited and a negative result does not exclude tuberculosis. Fungal elements may be seen on potassium hydroxide or calcofluor preparations, though culture and molecular methods are often needed because yeasts and moulds can be confused with debris. For malaria, thick smears concentrate parasites for detection while thin smears allow species identification and parasitaemia estimation; specimens should be collected and examined promptly, and repeated smears are needed when suspicion remains high because parasite density can be low early in infection. Rapid antigen tests and nucleic acid tests complement, but do not replace, smear review."
+        },
+        {
+          "heading": "Reporting, QC, and pitfalls",
+          "body": "Microscopy results should be descriptive, timely, and tied to the specimen. Include the smear quality, the predominant cells, and the organisms seen, and avoid etiological claims that the stain cannot support. Critical findings from sterile sites need a documented callback. Quality assurance includes known controls, competency assessment, periodic review of slides, and correlation with culture and molecular results. Common pitfalls include calling all bacteria Gram-negative after over-decolorization, mistaking stain precipitate or debris for organisms, reporting a smear as sterile when no organisms were seen, and failing to note that prior antimicrobials lower the yield of both smear and culture."
+        }
+      ],
+      "key_points": [
+        "Direct microscopy provides rapid morphology and specimen-quality information but is not a species-level identification.",
+        "Smear thickness and decolorization are common causes of misleading Gram reactions.",
+        "Host cells and background flora help judge whether a specimen represents the site of infection.",
+        "Sterile-site smears with organisms require immediate, documented communication.",
+        "Malaria thick and thin smears serve different purposes and may need repeat collection."
+      ],
+      "red_flags": [
+        "Organisms seen on a cerebrospinal fluid, joint, or other sterile-site smear with no urgent callback",
+        "Acid-fast bacilli reported on a smear without prompt notification and infection-control review"
+      ],
+      "troubleshooting": [
+        {
+          "problem": "The Gram stain looks uniformly Gram-negative or otherwise inconsistent with the control",
+          "checks": [
+            "Review the control slide and the decolorization step",
+            "Check smear thickness and whether the culture was old or poorly fixed",
+            "Repeat the stain on a fresh, thin smear and compare with culture and rapid tests"
+          ],
+          "escalate_if": "The specimen is from a sterile site or a critically ill patient and no reliable direct result can be produced."
+        },
+        {
+          "problem": "A sputum smear is dominated by squamous epithelial cells",
+          "checks": [
+            "Apply the laboratory's specimen-quality criteria and review collection instructions",
+            "Report the quality limitation and request a properly collected or induced specimen",
+            "Consider whether a molecular or culture result from the current sample can still be interpreted"
+          ],
+          "escalate_if": "The patient is immunocompromised or severely ill and timely lower-respiratory sampling is difficult."
+        }
+      ],
+      "common_errors": [
+        "Reporting a species identification from Gram-stain morphology alone",
+        "Treating 'no organisms seen' as proof of a sterile specimen",
+        "Ignoring squamous epithelial cells when interpreting a respiratory smear",
+        "Failing to document and call a critical sterile-site smear finding"
+      ],
+      "teaching_case": {
+        "prompt": "Synthetic teaching case: A cerebrospinal fluid smear shows many neutrophils and Gram-negative diplococci. The culture is still incubating. What should the laboratory do next?",
+        "analysis": "This is a critical preliminary finding from a sterile site. The laboratory should verify the smear, review the specimen and staining quality, and call the result promptly to the responsible clinical team using the local critical-result policy. The report should state the morphology seen and that cultures and confirmatory testing are pending. The laboratory should not name a species from the smear alone or delay communication until identification is complete; it also should not let the preliminary result be treated as final. The clinician uses the preliminary information in context while the laboratory completes identification and susceptibility testing.",
+        "lessons": [
+          "A sterile-site smear with organisms is a critical result requiring immediate communication.",
+          "Preliminary morphology guides early decisions but does not replace identification.",
+          "Verification of smear quality and stain controls precedes the callback."
+        ]
+      },
+      "citations": [
+        {
+          "title": "Core Microbiology Skills: How to Perform a Gram Stain",
+          "publisher": "Centers for Disease Control and Prevention",
+          "url": "https://reach.cdc.gov/sites/default/files/video-transcripts/How%20to%20Perform%20a%20Gram%20Stain.pdf",
+          "accessed": "2026-12-28",
+          "supports": "Reagents, principle, and interpretation of the Gram stain as a differential staining technique."
+        },
+        {
+          "title": "Evaluation and Diagnosis of Malaria",
+          "publisher": "Centers for Disease Control and Prevention",
+          "url": "https://www.cdc.gov/malaria/hcp/clinical-guidance/evaluation-and-diagnosis.html",
+          "accessed": "2026-12-28",
+          "supports": "Thick and thin smear purposes, repeat-smear guidance, parasitaemia estimation, and the role of rapid antigen and nucleic acid tests."
+        },
+        {
+          "title": "Diagnosis of Parasitic Diseases",
+          "publisher": "Centers for Disease Control and Prevention",
+          "url": "https://www.cdc.gov/parasites/testing-diagnosis/",
+          "accessed": "2026-12-28",
+          "supports": "Stool ova-and-parasite testing, multiple-specimen collection, preservative use, and blood-smear diagnosis of blood parasites."
+        }
+      ],
+      "tags": [
+        "Gram stain",
+        "microscopy",
+        "diagnostic smear",
+        "AFB",
+        "malaria",
+        "parasitology"
+      ],
+      "version": "1.0.0",
+      "updated": "2026-12-28",
+      "review_status": "educator-review-required",
+      "disclaimer": "Educational training summary. Not a clinical protocol, accredited standard, or substitute for the local laboratory's validated procedures and qualified review."
+    },
+    {
+      "id": "micro-aerobic-anaerobic-culture-id",
+      "title": "Aerobic and Anaerobic Culture, Identification, and Rapid Tests",
+      "subtitle": "From primary media to a defensible organism name",
+      "level": "intermediate",
+      "summary": "Culture remains the reference method for many bacterial infections, but the path from a primary plate to an identification is a sequence of judgment calls. This document covers media selection, atmospheres, anaerobic collection and handling, identification methods including MALDI-TOF mass spectrometry, and how rapid antigen tests complement rather than replace culture.",
+      "sections": [
+        {
+          "heading": "Media, atmosphere, and incubation",
+          "body": "Primary culture is designed to recover the organisms that matter for a given site while making them visible against background flora. Non-selective blood-containing media support most pathogens; selective media suppress competing organisms; differential media use color or precipitation to separate groups. Incubation temperature, atmosphere, and duration follow the local procedure and the organisms sought. Carbon dioxide-enriched air suits many respiratory and sterile-site specimens, whereas anaerobic jars or chambers require an oxygen-free atmosphere. Plates are read at intervals, commonly at 24 and 48 hours and sometimes longer for slow growers. "
+        },
+        {
+          "heading": "Anaerobes: the collection problem",
+          "body": "Anaerobic bacteria are common in deep abscesses, tissue, and bites but are also normal flora on mucosal surfaces, so the specimen determines whether an anaerobic culture is meaningful. Deep aspirates or tissue are preferred over superficial swabs because air exposure and surface flora destroy or obscure anaerobes. Specimens should be transported in a way that excludes oxygen and should be processed without delay. Culture uses anaerobic media and an oxygen-free atmosphere, and identification may combine colony morphology, Gram stain, biochemical tests, and MALDI-TOF. Not every anaerobe from every site needs full identification; reporting decisions should reflect the site, the number of organisms, and whether the isolate is likely to be a pathogen."
+        },
+        {
+          "heading": "Identification beyond morphology",
+          "body": "Colony appearance and Gram stain narrow the possibilities, but identification usually needs more. Conventional biochemical panels, enzymatic tests, serotyping, and automated systems remain useful, while MALDI-TOF mass spectrometry identifies many bacteria and yeasts rapidly from a colony by comparing a protein spectrum with a database. MALDI-TOF is fast and accurate when the database covers the organism and the spectrum is of good quality, but it can give low-confidence or absent matches for unusual or novel organisms. Molecular sequencing and reference laboratories solve selected problems. Every identification should be consistent with the specimen, the direct smear, and the growth rate; discordance is a reason to confirm, not to choose whichever answer seems more useful."
+        },
+        {
+          "heading": "Rapid antigen and molecular tests",
+          "body": "Rapid antigen tests detect pathogen proteins directly and return results within minutes, which makes them attractive in clinics and emergency settings. Their performance varies by pathogen, specimen, and disease stage: a negative rapid group A streptococcal antigen test may prompt throat culture, while rapid influenza tests can miss infection and negative results do not exclude it. Molecular panels detect nucleic acid with higher sensitivity but may also detect colonization or residual material, so a positive result is not automatically disease. Culture remains valuable for recovering an isolate, confirming susceptibility, and supporting public health typing. The best use of rapid tests is a defined algorithm that specifies when culture, molecular testing, or repeat sampling is required."
+        },
+        {
+          "heading": "Reporting and stewardship",
+          "body": "The laboratory report is an interpretation, not a data dump. Report the significant organism, the site, the method, and susceptibility results in the form the local policy specifies; avoid presenting mixed flora as a pathogen without comment. Critical or unexpected identifications should be communicated promptly. Rapid tests should carry their limitations and a clear note when confirmation is pending. Laboratories can support stewardship by reporting selectively, suppressing contaminants, and providing cumulative antibiograms and comments that help clinicians distinguish colonization from infection. "
+        }
+      ],
+      "key_points": [
+        "Primary media and incubation conditions are selected to recover likely pathogens while controlling normal flora.",
+        "Anaerobic culture is only as good as the specimen; deep aspirates or tissue are preferred over swabs.",
+        "MALDI-TOF gives rapid identification but needs a good spectrum, database coverage, and consistency with morphology.",
+        "Rapid antigen and molecular tests have different sensitivity and specificity trade-offs; negative results often need culture confirmation.",
+        "Reporting should connect organism, site, and method, and should suppress likely contaminants."
+      ],
+      "red_flags": [
+        "MALDI-TOF or biochemical identification that conflicts with the direct smear, growth rate, or specimen site without confirmation",
+        "A rapid antigen result reported as definitive without its limitations or the planned confirmatory test"
+      ],
+      "troubleshooting": [
+        {
+          "problem": "MALDI-TOF gives a low-confidence or no identification",
+          "checks": [
+            "Repeat the extraction from a fresh, well-isolated colony and check the target quality",
+            "Compare the result with colony morphology and Gram stain",
+            "Send the isolate for sequencing or to a reference laboratory when it matters clinically"
+          ],
+          "escalate_if": "The isolate is from a sterile site, is a potential outbreak organism, or the identification would change therapy or infection control."
+        },
+        {
+          "problem": "A urine culture grows mixed organisms with no clear pathogen",
+          "checks": [
+            "Review collection method, direct Gram stain, and colony count",
+            "Check for delay, contamination, or recent antimicrobial exposure",
+            "Apply local reporting criteria and request a repeat specimen when appropriate"
+          ],
+          "escalate_if": "The patient is pregnant, immunocompromised, or systemically unwell, or the specimen is from an invasive collection."
+        }
+      ],
+      "common_errors": [
+        "Sending a superficial swab for anaerobic culture and treating the result as meaningful",
+        "Accepting a low-confidence MALDI-TOF identification without reviewing morphology or confirming",
+        "Reporting a rapid antigen result as a rule-out when the assay is known to be insensitive",
+        "Identifying every colony in a mixed culture instead of focusing on the clinically relevant organism"
+      ],
+      "teaching_case": {
+        "prompt": "Synthetic teaching case: A young adult with a sore throat has a negative rapid group A streptococcal antigen test. The clinic asks whether the result rules out streptococcal pharyngitis. What should the laboratory advise?",
+        "analysis": "The rapid antigen test is fast but less sensitive than culture, so a negative result does not exclude group A Streptococcus. The laboratory should explain the test's limitation and follow the local algorithm, which commonly includes a throat culture after a negative rapid test in selected patients. If culture is performed, the laboratory reports the organism and its susceptibility only as clinically appropriate. The laboratory does not decide whether antimicrobials are needed; it clarifies what the negative rapid result can and cannot establish so the clinician can make an informed decision.",
+        "lessons": [
+          "A negative rapid antigen test is not always a rule-out, especially for group A Streptococcus.",
+          "Local algorithms should define when culture follows a negative rapid test.",
+          "Rapid tests and culture answer different questions; the report should make that clear."
+        ]
+      },
+      "citations": [
+        {
+          "title": "Toolkit of standard operating procedures for bacteriology, mycology and antimicrobial susceptibility testing",
+          "publisher": "World Health Organization",
+          "url": "https://iris.who.int/handle/10665/388085",
+          "accessed": "2026-12-28",
+          "supports": "Culture media, incubation conditions, identification methods including MALDI-TOF and biochemical tests, and reporting principles."
+        },
+        {
+          "title": "Testing for Strep Throat or Scarlet Fever",
+          "publisher": "Centers for Disease Control and Prevention",
+          "url": "https://www.cdc.gov/group-a-strep/testing/index.html",
+          "accessed": "2026-12-28",
+          "supports": "Rapid antigen testing and throat culture as the two main laboratory approaches to group A streptococcal pharyngitis."
+        },
+        {
+          "title": "Diagnosis for Flu",
+          "publisher": "Centers for Disease Control and Prevention",
+          "url": "https://www.cdc.gov/flu/testing/",
+          "accessed": "2026-12-28",
+          "supports": "Types of influenza tests, including rapid antigen tests, and their role and limitations in clinical testing."
+        }
+      ],
+      "tags": [
+        "aerobic culture",
+        "anaerobic culture",
+        "MALDI-TOF",
+        "bacterial identification",
+        "rapid antigen",
+        "molecular testing"
+      ],
+      "version": "1.0.0",
+      "updated": "2026-12-28",
+      "review_status": "educator-review-required",
+      "disclaimer": "Educational training summary. Not a clinical protocol, accredited standard, or substitute for the local laboratory's validated procedures and qualified review."
+    },
+    {
+      "id": "micro-ast-resistance-interpretation",
+      "title": "Antimicrobial Susceptibility Testing and Resistance Interpretation",
+      "subtitle": "Breakpoints, phenotypes, and the difference between a number and an answer",
+      "level": "advanced",
+      "summary": "Susceptibility testing converts a pure isolate into categories that guide therapy, but a category is only meaningful when the method, breakpoint standard, and organism are specified. This document reviews disk diffusion and MIC methods, how CLSI, EUCAST, and FDA breakpoints differ, how key resistance phenotypes are recognized, and how reports should communicate uncertainty.",
+      "sections": [
+        {
+          "heading": "What AST actually measures",
+          "body": "Susceptibility testing measures whether an organism grows in the presence of an antimicrobial under defined conditions. Disk diffusion relates the diameter of the inhibition zone to a category; broth microdilution and gradient strips estimate a minimum inhibitory concentration (MIC); automated systems combine these or similar principles. Results depend on inoculum density, medium, pH, cations, incubation time, and reading technique, so every method is standardized and controlled. Disk, MIC, and automated results are not directly interchangeable, and an MIC value does not by itself predict clinical outcome for every drug and site. The laboratory's method, quality control, and reporting rules are part of the result."
+        },
+        {
+          "heading": "Breakpoints are not universal",
+          "body": "A breakpoint is an interpretive threshold that links a measured zone or MIC to a category such as susceptible, intermediate or susceptible with increased exposure, or resistant. Different standards set different thresholds, and they revise them as evidence changes. CLSI publishes annual standards and breakpoint tables; EUCAST maintains its own tables, expected phenotypes, and expert rules; the FDA recognizes or sets susceptibility test interpretive criteria for marketed agents. A result cannot be compared across standards or methods without accounting for those differences. Reports should identify the standard and method used. When a breakpoint changes, historical results and automated interpretation rules must be reviewed and, where needed, revalidated."
+        },
+        {
+          "heading": "Recognizing resistance phenotypes",
+          "body": "Some resistance patterns are recognizable from the susceptibility profile and should trigger confirmatory or infection-control action. Methicillin-resistant Staphylococcus aureus, vancomycin-resistant enterococci, extended-spectrum beta-lactamase producers, AmpC producers, carbapenem-resistant Enterobacterales, and difficult-to-treat Pseudomonas aeruginosa all carry implications beyond the individual isolate. Confirmatory tests and molecular assays for specific resistance genes help, but not every mechanism is detected by a single test. Inducible resistance, such as inducible clindamycin resistance in some staphylococci, may require a specific test rather than routine reporting alone. The laboratory should report the phenotype clearly, follow its selective reporting policy, and notify relevant teams when a resistant organism has infection-control consequences."
+        },
+        {
+          "heading": "Molecular and rapid resistance detection",
+          "body": "Molecular tests can detect resistance genes within hours, which is valuable for urgently guiding therapy and infection control. However, genotype and phenotype do not always agree: an organism may carry a gene that is not expressed, or may be resistant through a mechanism the assay does not cover. A positive molecular result therefore needs to be interpreted alongside the phenotypic susceptibility profile, and a negative result does not exclude resistance. Whole-genome sequencing and reference laboratories are useful for outbreak investigation and unusual mechanisms. Reports should state the target detected and the limitations, and should avoid implying that a single molecular result defines the full susceptibility profile."
+        },
+        {
+          "heading": "Reporting, QC, and stewardship",
+          "body": "Good susceptibility reporting is selective and interpretive. The laboratory should test suitable pure isolates, apply the correct standard and method, report only drugs relevant to the organism and site, and suppress results that would encourage unnecessary or inappropriate therapy. Comments can explain resistance phenotypes, intrinsic resistance, and the need for consultation. Quality control, proficiency testing, and periodic review of breakpoints and software rules are essential because interpretive errors propagate silently. Cumulative antibiograms, turnaround time, and feedback from clinicians help the laboratory judge whether its reports support antimicrobial stewardship rather than merely listing results."
+        }
+      ],
+      "key_points": [
+        "AST results are method-dependent; zone diameters and MICs are not interchangeable across methods.",
+        "Breakpoints differ among CLSI, EUCAST, and FDA criteria and are revised over time; the standard used should be stated.",
+        "Key resistance phenotypes require confirmation, selective reporting, and sometimes infection-control notification.",
+        "Molecular resistance tests are rapid but do not capture every mechanism and must agree with phenotype.",
+        "Selective reporting and cumulative antibiograms are stewardship tools, not omissions."
+      ],
+      "red_flags": [
+        "A carbapenem-resistant Enterobacterales or difficult-to-treat Pseudomonas isolate reported without comment, referral, or infection-control communication",
+        "A susceptibility report that does not identify the method or breakpoint standard used"
+      ],
+      "troubleshooting": [
+        {
+          "problem": "A susceptibility result conflicts with the expected phenotype or prior results",
+          "checks": [
+            "Confirm isolate purity, inoculum, incubation, and quality-control performance",
+            "Repeat the test by the same and, if needed, a reference method",
+            "Review the breakpoint standard and software interpretation in use"
+          ],
+          "escalate_if": "The discrepancy persists, involves a high-priority resistant organism, or could change therapy or infection control."
+        },
+        {
+          "problem": "A breakpoint update changes how historical or current results should be interpreted",
+          "checks": [
+            "Verify the standard, edition, and interpretation table in use",
+            "Update and validate the analyzer or LIS interpretation rules",
+            "Notify clinical users and document the change"
+          ],
+          "escalate_if": "The change affects an organism-drug pair commonly used for serious infections or results already released under the old rule."
+        }
+      ],
+      "common_errors": [
+        "Comparing MICs or zone diameters from different methods as if they were equivalent",
+        "Reporting an organism's susceptibility without noting intrinsic resistance or method limitations",
+        "Failing to confirm or communicate a high-priority resistance phenotype",
+        "Using outdated breakpoint tables because the interpretation software was not updated"
+      ],
+      "teaching_case": {
+        "prompt": "Synthetic teaching case: A urine isolate of Escherichia coli is resistant to ceftriaxone and susceptible to several other agents. The laboratory's selective reporting policy suppresses some broad-spectrum agents. A clinician asks why not all results are shown. How should the laboratory respond?",
+        "analysis": "The laboratory should explain that the isolate shows a resistance pattern consistent with an extended-spectrum beta-lactamase phenotype, that this was confirmed according to local policy, and that selective reporting is designed to guide appropriate choices and avoid encouraging unnecessary broad-spectrum therapy. The report should include the organism, the relevant susceptibility results, the standard and method used, and any comment or infection-control notification required. The laboratory should not recommend a specific drug; it provides accurate, interpretable information and refers therapeutic decisions to the clinical team and stewardship resources.",
+        "lessons": [
+          "Selective reporting is an interpretive and stewardship function, not a data omission.",
+          "The method and breakpoint standard belong on the report.",
+          "Resistant phenotypes carry reporting and sometimes infection-control obligations."
+        ]
+      },
+      "citations": [
+        {
+          "title": "M100 Performance Standards for Antimicrobial Susceptibility Testing, 36th Edition",
+          "publisher": "Clinical and Laboratory Standards Institute",
+          "url": "https://clsi.org/shop/standards/m100/",
+          "accessed": "2026-12-28",
+          "supports": "Annual breakpoint tables, quality-control recommendations, and reporting standards for antimicrobial susceptibility testing."
+        },
+        {
+          "title": "IDSA 2026 Guidance on the Treatment of Antimicrobial Resistant Gram-Negative Infections",
+          "publisher": "Infectious Diseases Society of America",
+          "url": "https://www.idsociety.org/practice-guideline/amr-guidance/",
+          "accessed": "2026-12-28",
+          "supports": "Definitions and laboratory correlates for ESBL-producing, AmpC-producing, carbapenem-resistant, and difficult-to-treat gram-negative organisms."
+        },
+        {
+          "title": "Antibacterial Susceptibility Test Interpretive Criteria",
+          "publisher": "U.S. Food and Drug Administration",
+          "url": "https://www.fda.gov/drugs/development-resources/antibacterial-susceptibility-test-interpretive-criteria",
+          "accessed": "2026-12-28",
+          "supports": "FDA-recognized breakpoints and the regulatory framework for susceptibility test interpretive criteria."
+        }
+      ],
+      "tags": [
+        "antimicrobial susceptibility testing",
+        "breakpoints",
+        "CLSI",
+        "EUCAST",
+        "ESBL",
+        "carbapenem resistance",
+        "stewardship"
+      ],
+      "version": "1.0.0",
+      "updated": "2026-12-28",
+      "review_status": "educator-review-required",
+      "disclaimer": "Educational training summary. Not a clinical protocol, accredited standard, or substitute for the local laboratory's validated procedures and qualified review."
+    },
+    {
+      "id": "micro-blood-cultures-sepsis",
+      "title": "Blood Cultures and the Laboratory Response to Sepsis",
+      "subtitle": "Volume, sets, and speed: the levers that change bloodstream infection diagnosis",
+      "level": "intermediate",
+      "summary": "Blood cultures are among the highest-stakes tests in the laboratory: a positive result can change the entire course of care, while a contaminated or underfilled set can mislead for days. This document reviews collection sets and volume, skin antisepsis, incubation and monitoring, rapid identification, critical-result communication, and the quality metrics that keep the process trustworthy.",
+      "sections": [
+        {
+          "heading": "Sets, volume, and timing",
+          "body": "Blood culture yield depends heavily on how much blood is cultured and how many separate sets are collected. For adults with suspected bloodstream infection, guidance commonly calls for at least two sets, each with an aerobic and an anaerobic bottle and a combined volume of roughly 20 to 30 mL, collected by peripheral venipuncture from separate sites before antimicrobials when possible. Volume matters more than timing within the episode, but multiple sets are needed to distinguish true bacteraemia from a single contaminated bottle. Each set should be labeled with patient identifiers, collection time, site, method, and collector, and transported to the laboratory promptly. Local policy and the bottle system's instructions define the exact volumes and number of bottles."
+        },
+        {
+          "heading": "Contamination versus true bacteraemia",
+          "body": "Skin flora such as coagulase-negative staphylococci, Cutibacterium species, and Corynebacterium species are common blood culture contaminants, but they can also cause true infection, especially with intravascular devices or in immunocompromised patients. Skin antisepsis with an alcohol-containing agent, careful bottle-septum preparation, and trained collectors reduce contamination. The pattern matters: a single bottle positive with a typical skin organism, a long time to positivity, and no supporting clinical signs suggests contamination, whereas growth in multiple sets or rapid growth raises concern. The laboratory should report the organism and the collection context and should not silently dismiss a positive bottle; the clinical team decides significance."
+        },
+        {
+          "heading": "Incubation, detection, and rapid identification",
+          "body": "Automated blood culture systems monitor bottles continuously for growth and flag positives for immediate Gram stain and subculture. Incubation typically continues for several days, with the exact protocol set by the laboratory and bottle type. A positive Gram stain is a critical result: it should be verified, called promptly, and documented. Once growth is detected, the laboratory may use rapid identification methods, direct susceptibility testing, or molecular panels to shorten the interval to actionable information, while conventional culture and susceptibility testing continue as the reference. Results should distinguish preliminary from final and should state what remains pending."
+        },
+        {
+          "heading": "Critical results and sepsis communication",
+          "body": "Blood culture results only help if they reach the people who can act on them. The laboratory should have a clear critical-result policy with defined timeframes, read-back, and escalation when the responsible clinician cannot be reached. A Gram stain from a positive bottle, a rapid identification, and a confirmed susceptibility profile may each warrant communication, depending on the local policy and the patient's situation. The laboratory should communicate findings neutrally and avoid recommending therapy. It should also be ready to explain the difference between a preliminary and final result and to update the report as identification and susceptibility data mature."
+        },
+        {
+          "heading": "Quality metrics and stewardship",
+          "body": "Reliable blood culture performance can be measured. Useful indicators include contamination rate, blood volume per bottle, percentage of sets with adequate volume, time to positivity, time from positivity to Gram stain call, and documented critical-result notification. Sustained contamination above the local target should trigger review of collection practice rather than blame. Feedback to collectors, education, and audit of skin antisepsis are effective interventions. Laboratories can also support stewardship by commenting on likely contaminants, reporting susceptibilities selectively, and providing timely cumulative data. The goal is a result that is not only accurate but also genuinely usable."
+        }
+      ],
+      "key_points": [
+        "Adult blood culture yield depends on collecting multiple sets with adequate blood volume from separate peripheral sites.",
+        "Adequate skin antisepsis and bottle preparation reduce contamination but cannot eliminate it.",
+        "A positive Gram stain from a blood culture is a critical result requiring prompt, documented communication.",
+        "Single-bottle growth of typical skin flora may be contamination, but the laboratory should not dismiss it without context.",
+        "Contamination rate, volume, and time-to-call are actionable quality metrics."
+      ],
+      "red_flags": [
+        "A positive blood culture Gram stain with no documented callback or escalation",
+        "Blood culture contamination above the local target with no review of collection practice"
+      ],
+      "troubleshooting": [
+        {
+          "problem": "Only one bottle of a set grows an organism that is typical skin flora",
+          "checks": [
+            "Review the number of sets, collection sites, collection method, and time to positivity",
+            "Consider the patient's devices, immune status, and clinical picture",
+            "Check whether a repeat culture has been or should be collected"
+          ],
+          "escalate_if": "The patient has an intravascular device, is immunocompromised, or multiple bottles or sets show the same organism."
+        },
+        {
+          "problem": "A patient appears septic but blood cultures remain negative after one or two days",
+          "checks": [
+            "Check the volume collected, number of sets, and whether antimicrobials were given before collection",
+            "Review whether fastidious or anaerobic organisms are plausible and whether the right bottles were used",
+            "Consider additional sets and molecular testing in consultation with the clinical team"
+          ],
+          "escalate_if": "The patient is deteriorating, is immunocompromised, or has a suspected endovascular or deep-seated infection."
+        }
+      ],
+      "common_errors": [
+        "Collecting a single set or underfilling bottles, reducing the chance of detecting bacteraemia",
+        "Drawing blood cultures through an existing intravascular line without a peripheral set",
+        "Dismissing a positive culture as contamination without reviewing the collection and clinical context",
+        "Reporting a positive Gram stain without documentation of the callback"
+      ],
+      "teaching_case": {
+        "prompt": "Synthetic teaching case: Two sets of blood cultures collected from separate peripheral sites each grow Gram-positive cocci in clusters within 14 hours. The patient has a fever and a central venous catheter. What should the laboratory do?",
+        "analysis": "Growth in two separate sets within a short time is more consistent with true bacteraemia than contamination, and the central line makes Staphylococcus aureus or another significant pathogen plausible. The laboratory should promptly call the Gram stain, report the finding as a critical result with read-back, and expedite identification and susceptibility testing. It should record the collection sites and times and note what is still pending. The laboratory does not decide whether the line should be removed or which antimicrobial to use; it provides rapid, accurate information so the clinical team can act.",
+        "lessons": [
+          "Growth from multiple separate sets supports true bacteraemia rather than contamination.",
+          "Critical-result communication should be timely, documented, and updated as data mature.",
+          "The laboratory reports findings; therapeutic and line-management decisions belong to the clinical team."
+        ]
+      },
+      "citations": [
+        {
+          "title": "Collect Adult Blood Culture Sets",
+          "publisher": "Centers for Disease Control and Prevention",
+          "url": "https://www.cdc.gov/lab-quality/php/preventing-adult-blood-culture-contamination/collect.html",
+          "accessed": "2026-12-28",
+          "supports": "Recommended adult blood culture sets, blood volume targets, skin and bottle antisepsis, documentation, and collection before antimicrobials when possible."
+        },
+        {
+          "title": "American Society for Microbiology Evidence-Based Laboratory Medicine Practice Guidelines to Reduce Blood Culture Contamination Rates: A Systematic Review and Meta-Analysis",
+          "publisher": "American Society for Microbiology (Clinical Microbiology Reviews)",
+          "url": "https://journals.asm.org/doi/pdf/10.1128/cmr.00087-24",
+          "accessed": "2026-12-28",
+          "supports": "Evidence on interventions such as chlorhexidine skin antisepsis and collection practices that reduce blood culture contamination."
+        },
+        {
+          "title": "Prevent Adult Blood Culture Contamination",
+          "publisher": "Centers for Disease Control and Prevention",
+          "url": "https://www.cdc.gov/lab-quality/php/prevent-adult-blood-culture-contamination/index.html",
+          "accessed": "2026-12-28",
+          "supports": "Quality-measure approach to monitoring contamination and improving blood culture collection practice."
+        }
+      ],
+      "tags": [
+        "blood cultures",
+        "sepsis",
+        "contamination",
+        "critical results",
+        "rapid identification",
+        "collection volume"
+      ],
+      "version": "1.0.0",
+      "updated": "2026-12-28",
+      "review_status": "educator-review-required",
+      "disclaimer": "Educational training summary. Not a clinical protocol, accredited standard, or substitute for the local laboratory's validated procedures and qualified review."
+    },
+    {
+      "id": "micro-mycobacteria-fungi-specialized-identification",
+      "title": "Mycobacteria, Fungi, and Specialized Identification",
+      "subtitle": "Slower organisms, different rules, and the limits of rapid answers",
+      "level": "advanced",
+      "summary": "Mycobacteria and fungi follow a different diagnostic logic from routine bacteriology: growth is slow, smears are insensitive, and identification increasingly depends on molecular and mass-spectrometry methods. This document summarizes the stages of tuberculosis laboratory diagnosis, the principles of yeast and mould work-up, antifungal susceptibility reporting, and the caveats that keep rapid results honest.",
+      "sections": [
+        {
+          "heading": "Mycobacteriology: a multi-step pathway",
+          "body": "Diagnosis of tuberculosis relies on clinical assessment plus several laboratory layers, each answering a different question. Sputum specimens are collected at 8- to 24-hour intervals, with at least one early-morning sample, and examined by acid-fast smear, nucleic acid amplification, culture, and drug susceptibility testing. Smear is rapid but insensitive and cannot distinguish Mycobacterium tuberculosis complex from nontuberculous mycobacteria. Nucleic acid amplification tests detect M. tuberculosis complex quickly and may also identify mutations associated with rifampicin resistance. Culture remains the reference for confirmation and provides isolates for growth-based susceptibility testing. A negative smear or culture does not by itself exclude disease. Because of the risk of aerosol transmission, all work follows the local biosafety and containment requirements."
+        },
+        {
+          "heading": "Fungi: yeasts, moulds, and specialized identification",
+          "body": "Fungal diagnosis begins with direct microscopy and culture, but many laboratories rely on specialized methods for identification. Potassium hydroxide or calcofluor preparations can reveal hyphae or yeast cells, although they cannot reliably identify species. Culture morphology, MALDI-TOF mass spectrometry, biochemical tests, and molecular methods are combined according to the organism and the laboratory's capability. Candida auris illustrates the challenge: it can be misidentified by some phenotypic systems, MALDI-TOF is generally the most reliable routine method, and confirmation may require molecular testing or reference laboratory support. Dimorphic fungi and moulds often need a reference laboratory, and culture contamination must always be considered before a mould is reported as a pathogen."
+        },
+        {
+          "heading": "Antifungal susceptibility and reporting",
+          "body": "Antifungal susceptibility testing is more specialized than antibacterial testing. Methods and breakpoints are organism-specific, and some species have intrinsic resistance that makes certain agents predictably inactive. Breakpoints for yeasts and moulds are published by standards bodies and are updated as evidence changes. Not every laboratory performs antifungal susceptibility testing; many refer invasive or resistant isolates to reference laboratories. The report should identify the organism, the method, and the standard used, and should avoid implying that a susceptible result guarantees clinical response. For organisms such as C. auris, susceptibility results and infection-control communication are both important, and the laboratory should follow national or local guidance for confirmation and notification."
+        },
+        {
+          "heading": "Rapid and molecular tests in context",
+          "body": "Molecular assays and mass spectrometry have shortened the time to identification for mycobacteria and fungi, but they are tools within a pathway rather than replacements for it. A positive nucleic acid test may reflect viable organism, residual DNA, or contamination, and a negative test does not exclude infection when the pretest probability is high. Molecular detection of resistance mutations predicts some but not all resistance mechanisms and does not replace growth-based susceptibility testing. Rapid identification can guide isolation and early decisions, while culture and phenotypic testing remain necessary for confirmation, susceptibility, and typing. Reports should state the target, the specimen, and what is pending."
+        },
+        {
+          "heading": "Safety, quality, and communication",
+          "body": "Mycobacteria and moulds carry laboratory-acquisition and outbreak risks, so specimen handling, containment, and waste management follow a risk assessment and local biosafety manual. A positive acid-fast smear or a suspected C. auris isolate should be communicated promptly to the clinical team and, where required, infection prevention. Laboratories should participate in proficiency testing, review unusual or low-confidence identifications, and document referral pathways. When results are preliminary, the report should say so and explain what confirmation is awaited, so that rapid answers are useful without overstating certainty."
+        }
+      ],
+      "key_points": [
+        "Tuberculosis diagnosis combines smear, nucleic acid amplification, culture, and susceptibility testing; no single negative test excludes disease.",
+        "MALDI-TOF and molecular methods speed fungal identification but need confirmation for unusual or high-consequence organisms.",
+        "Antifungal breakpoints and testing methods are organism-specific and often require reference laboratory support.",
+        "Rapid molecular results can reflect residual nucleic acid or contamination and do not replace culture for all purposes.",
+        "Biosafety, infection-control notification, and clear preliminary reporting are integral to mycobacteriology and mycology."
+      ],
+      "red_flags": [
+        "Acid-fast bacilli seen on a smear without prompt notification and infection-control review",
+        "Suspected Candida auris or another high-consequence fungus reported without confirmation and infection-control communication"
+      ],
+      "troubleshooting": [
+        {
+          "problem": "A specimen is acid-fast smear positive but the nucleic acid amplification test is negative",
+          "checks": [
+            "Review specimen quality, staining, and whether the smear result is reproducible",
+            "Consider nontuberculous mycobacteria and the possibility of contamination or carryover",
+            "Repeat testing and culture, and consult the reference laboratory or public health program"
+          ],
+          "escalate_if": "The patient is symptomatic or immunosuppressed, the smear remains positive, or the result has public health or infection-control implications."
+        },
+        {
+          "problem": "A mould or unusual yeast is isolated but MALDI-TOF identification is low-confidence or absent",
+          "checks": [
+            "Confirm purity and adequate sporulation or growth before repeat testing",
+            "Send the isolate to a reference laboratory for morphological, molecular, or sequencing identification",
+            "Review the specimen and clinical context before reporting a mould as a pathogen"
+          ],
+          "escalate_if": "The isolate is from a sterile site or an immunocompromised patient, or the organism resembles a high-consequence pathogen."
+        }
+      ],
+      "common_errors": [
+        "Treating a negative acid-fast smear or a single negative nucleic acid test as exclusion of tuberculosis",
+        "Reporting a mould from a non-sterile specimen without considering contamination or colonization",
+        "Issuing an antifungal susceptibility result without identifying the method or the organism-specific breakpoint",
+        "Failing to notify infection prevention about a high-consequence fungal or mycobacterial finding"
+      ],
+      "teaching_case": {
+        "prompt": "Synthetic teaching case: An immunocompromised patient's sputum is acid-fast smear positive (2+) and a nucleic acid amplification test detects Mycobacterium tuberculosis complex with a mutation associated with rifampicin resistance. Culture is pending. What should the laboratory do?",
+        "analysis": "The laboratory should treat the smear and molecular findings as urgent, notify the clinical team and infection prevention promptly, and document the communication. The molecular result suggests rifampicin resistance but does not replace culture and growth-based or molecular drug susceptibility testing for the full profile. The laboratory should ensure the specimen is cultured and referred for comprehensive susceptibility testing, and should report the findings as preliminary. ",
+        "lessons": [
+          "A positive acid-fast smear or tuberculosis nucleic acid test requires prompt communication and infection-control action.",
+          "Molecular resistance detection is fast but needs confirmation and broader susceptibility testing.",
+          "Preliminary reports should state clearly what is confirmed and what remains pending."
+        ]
+      },
+      "citations": [
+        {
+          "title": "Clinical and Laboratory Diagnosis for Tuberculosis",
+          "publisher": "Centers for Disease Control and Prevention",
+          "url": "https://www.cdc.gov/tb/hcp/testing-diagnosis/clinical-and-laboratory-diagnosis.html",
+          "accessed": "2026-12-28",
+          "supports": "Sputum collection, AFB smear, nucleic acid amplification including Xpert MTB/RIF, culture, and drug susceptibility testing."
+        },
+        {
+          "title": "Laboratory Information for Candida auris",
+          "publisher": "Centers for Disease Control and Prevention",
+          "url": "https://www.cdc.gov/Candida-auris/hcp/laboratories/",
+          "accessed": "2026-12-28",
+          "supports": "Identification of C. auris by MALDI-TOF and molecular methods, confirmation, and antifungal susceptibility testing considerations."
+        },
+        {
+          "title": "Clinical breakpoint table for antifungal susceptibility testing (yeasts and moulds)",
+          "publisher": "European Committee on Antimicrobial Susceptibility Testing",
+          "url": "https://www.eucast.org/fungi-afst/clinical-breakpoints-and-interpretation/clinical-breakpoint-table/",
+          "accessed": "2026-12-28",
+          "supports": "Organism-specific antifungal breakpoints and interpretation documents for yeasts, moulds, and dermatophytes."
+        }
+      ],
+      "tags": [
+        "mycobacteria",
+        "tuberculosis",
+        "fungi",
+        "Candida auris",
+        "antifungal susceptibility",
+        "molecular diagnostics"
+      ],
+      "version": "1.0.0",
+      "updated": "2026-12-28",
+      "review_status": "educator-review-required",
+      "disclaimer": "Educational training summary. Not a clinical protocol, accredited standard, or substitute for the local laboratory's validated procedures and qualified review."
+    }
+  ]
+}
